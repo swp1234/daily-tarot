@@ -1,6 +1,6 @@
 /* Service Worker - PWA Offline Support */
 
-const CACHE_NAME = 'daily-tarot-v4-fortune-theme';
+const CACHE_NAME = 'daily-tarot-v4-fortune-theme-g1';
 const ASSETS_TO_CACHE = [
     '/',
     'index.html',
@@ -57,6 +57,7 @@ self.addEventListener('activate', event => {
 
 // Fetch event
 self.addEventListener('fetch', event => {
+    if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
     // Skip non-GET requests
     if (event.request.method !== 'GET') {
         return;
