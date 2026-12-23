@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark" data-dopabrain-theme="d" data-domain="fortune" data-tone="b">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
     <title>Daily Tarot Reading - Free 3-Card Spread | DopaBrain</title>
     <meta name="description" content="Draw from 22 Major Arcana tarot cards for a free daily reflection. Explore a 3-card spread, themed prompts, and shareable results.">
     <meta name="dateModified" content="2026-11-15">
-    <meta name="theme-color" content="#9b59b6">
+    <meta name="theme-color" content="#12291F">
     <meta name="keywords" content="타로 카드, 오늘의 운세, 타로 점, 카드 뽑기, 메이저 아르카나, 운세 카드, 무료 타로, 신비로운 카드">
     <script src="/portal/js/ad-loader.js"></script>
 
@@ -240,7 +240,7 @@
         </div>
 
         <!-- Header -->
-        <header class="app-header">
+        <header class="app-header dx-intro">
             <h1 data-i18n="header.title">🔮 Daily Tarot Reading</h1>
             <p class="tagline" data-i18n="header.tagline">Discover your daily destiny with tarot cards</p>
         </header>
@@ -259,13 +259,7 @@
                 <div class="reading-intro">
                     <div class="intro-card">
                         <!-- Hero: Floating Tarot Card -->
-                        <div class="hero-tarot-card">
-                            <div class="card-flip">
-                                <div class="card-face card-front">&#127183;</div>
-                                <div class="card-face card-back-face">&#11088;</div>
-                            </div>
-                        </div>
-
+                        <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180" decoding="async"></div>
                         <h2 data-i18n="reading.title">Today's Tarot Reading</h2>
                         <p class="hint" data-i18n="reading.hint">Focus on your question and draw three cards: Past, Present, Future</p>
 
@@ -595,17 +589,9 @@
     <section class="related-tests" aria-label="Related tests">
       <h3 class="related-tests__title" data-i18n="relatedTests.title">Related Tests</h3>
       <div class="related-tests__grid">
-        <a href="/numerology/" class="related-tests__card" style="--card-color:#9b59b6">
-          <span class="related-tests__icon">🔢</span>
-          <span class="related-tests__name" data-i18n="relatedTests.numerology">Numerology</span>
-        </a>
         <a href="/zodiac-match/" class="related-tests__card" style="--card-color:#e74c3c">
           <span class="related-tests__icon">♈</span>
           <span class="related-tests__name" data-i18n="relatedTests.zodiacMatch">Zodiac Match</span>
-        </a>
-        <a href="/fortune-cookie/" class="related-tests__card" style="--card-color:#f39c12">
-          <span class="related-tests__icon">🥠</span>
-          <span class="related-tests__name" data-i18n="relatedTests.fortuneCookie">Fortune Cookie</span>
         </a>
         <a href="/future-self/" class="related-tests__card" style="--card-color:#8e44ad">
           <span class="related-tests__icon">🔮</span>
