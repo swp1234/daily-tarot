@@ -30,7 +30,8 @@
     "copiedToClipboard": "Copiado para a área de transferência!",
     "summaryTemplate": "Passado: {past}\n\nPresente: {present}\n\nFuturo: {future}\n\nSeu dia está cheio de mensagens místicas. Reflita sobre o significado de cada carta.",
     "reversed": "(Invertida)",
-    "upright": "(Direita)"
+    "upright": "(Direita)",
+    "availableToday": "✓ Disponível hoje"
   },
   "category": {
     "title": "Escolha um Foco",

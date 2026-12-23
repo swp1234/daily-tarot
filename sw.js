@@ -1,6 +1,6 @@
 /* Service Worker - PWA Offline Support */
 
-const CACHE_NAME = 'daily-tarot-v5-fortune-theme-g1';
+const CACHE_NAME = 'daily-tarot-v6-fortune-theme-g1';
 const ASSETS_TO_CACHE = [
     '/',
     'index.html',

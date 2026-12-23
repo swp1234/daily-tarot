@@ -30,7 +30,8 @@
     "copiedToClipboard": "Panoya kopyalandı!",
     "summaryTemplate": "Geçmiş: {past}\n\nŞimdi: {present}\n\nGelecek: {future}\n\nGünün mistik mesajlarla dolu. Her kartın anlamını derin düşün.",
     "reversed": "(Ters)",
-    "upright": "(Düz)"
+    "upright": "(Düz)",
+    "availableToday": "✓ Bugün açık"
   },
   "category": {
     "title": "Bir Odak Seçin",

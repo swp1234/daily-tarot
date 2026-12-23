@@ -30,7 +30,8 @@
     "copiedToClipboard": "Disalin ke papan klip!",
     "summaryTemplate": "Masa lalu: {past}\n\nMasa kini: {present}\n\nMasa depan: {future}\n\nHari Anda penuh dengan pesan mistis. Renungkan makna setiap kartu.",
     "reversed": "(Terbalik)",
-    "upright": "(Tegak)"
+    "upright": "(Tegak)",
+    "availableToday": "✓ Tersedia hari ini"
   },
   "category": {
     "title": "Pilih Fokus",

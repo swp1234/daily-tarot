@@ -30,7 +30,8 @@
     "copiedToClipboard": "क्लिपबोर्ड में कॉपी किया गया!",
     "summaryTemplate": "अतीत: {past}\n\nवर्तमान: {present}\n\nभविष्य: {future}\n\nआपका आज रहस्यमय संदेशों से भरा हुआ है। प्रत्येक कार्ड के अर्थ को गहराई से सोचें।",
     "reversed": "(उल्टा)",
-    "upright": "(सीधा)"
+    "upright": "(सीधा)",
+    "availableToday": "✓ आज उपलब्ध"
   },
   "category": {
     "title": "फोकस चुनें",

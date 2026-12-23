@@ -30,7 +30,8 @@
     "copiedToClipboard": "In die Zwischenablage kopiert!",
     "summaryTemplate": "Vergangenheit: {past}\n\nGegenwart: {present}\n\nZukunft: {future}\n\nIhr Tag ist voller mystischer Botschaften. Denken Sie tief über die Bedeutung jeder Karte nach.",
     "reversed": "(Umgekehrt)",
-    "upright": "(Aufrecht)"
+    "upright": "(Aufrecht)",
+    "availableToday": "✓ Heute verfügbar"
   },
   "category": {
     "title": "Wählen Sie einen Fokus",

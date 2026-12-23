@@ -30,7 +30,8 @@
     "copiedToClipboard": "Copié dans le presse-papiers !",
     "summaryTemplate": "Passé: {past}\n\nPrésent: {present}\n\nAvenir: {future}\n\nVotre jour est rempli de messages mystiques. Réfléchissez profondément au sens de chaque carte.",
     "reversed": "(Renversée)",
-    "upright": "(Droit)"
+    "upright": "(Droit)",
+    "availableToday": "✓ Disponible aujourd’hui"
   },
   "category": {
     "title": "Choisissez un Domaine",

@@ -30,7 +30,8 @@
     "copiedToClipboard": "클립보드에 복사되었습니다!",
     "summaryTemplate": "과거: {past}\n\n현재: {present}\n\n미래: {future}\n\n당신의 오늘은 신비로운 메시지로 가득합니다. 각 카드의 의미를 깊이 생각해보세요.",
     "reversed": "(역방향)",
-    "upright": "(정방향)"
+    "upright": "(정방향)",
+    "availableToday": "✓ 오늘 뽑을 수 있어요"
   },
   "category": {
     "title": "운세 카테고리 선택",

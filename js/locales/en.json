@@ -30,7 +30,8 @@
     "copiedToClipboard": "Copied to clipboard!",
     "summaryTemplate": "Past: {past}\n\nPresent: {present}\n\nFuture: {future}\n\nYour day is filled with mystical messages. Reflect on the meaning of each card.",
     "reversed": "(Reversed)",
-    "upright": "(Upright)"
+    "upright": "(Upright)",
+    "availableToday": "✓ Available today"
   },
   "category": {
     "title": "Choose a Focus",

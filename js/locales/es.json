@@ -30,7 +30,8 @@
     "copiedToClipboard": "¡Copiado al portapapeles!",
     "summaryTemplate": "Pasado: {past}\n\nPresente: {present}\n\nFuturo: {future}\n\nTu día está lleno de mensajes místicos. Reflexiona sobre el significado de cada carta.",
     "reversed": "(Invertida)",
-    "upright": "(Derecha)"
+    "upright": "(Derecha)",
+    "availableToday": "✓ Disponible hoy"
   },
   "category": {
     "title": "Elige un Enfoque",
