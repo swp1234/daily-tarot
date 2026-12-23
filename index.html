@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="dark" data-dopabrain-theme="d" data-domain="fortune" data-tone="b">
+<html lang="en" data-theme="dark" data-dopabrain-theme="d" data-domain="fortune" data-tone="b">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,11 +11,10 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
 
-    <title data-i18n="head.title">오늘의 타로 운세 | DopaBrain</title>
-    <meta name="description" data-i18n="head.description" content="메이저 아르카나 22장으로 보는 3장 카드. 가입 없이 브라우저에서 무료로 이용할 수 있어요.">
+    <title data-i18n="head.title">Daily Tarot Reading - Free 3-Card Spread | DopaBrain</title>
+    <meta name="description" data-i18n="head.description" content="Draw from 22 Major Arcana tarot cards for a free daily reflection. Explore a 3-card spread, themed prompts, and shareable results.">
     <meta name="dateModified" content="2026-11-15">
     <meta name="theme-color" content="#12291F">
-    <meta name="keywords" content="타로 카드, 오늘의 운세, 타로 점, 카드 뽑기, 메이저 아르카나, 운세 카드, 무료 타로, 신비로운 카드">
     <script src="/portal/js/ad-loader.js"></script>
 
     <!-- Open Graph -->
@@ -27,8 +26,8 @@
     <meta property="og:image:width" content="512">
     <meta property="og:image:height" content="512">
     <meta property="og:image:type" content="image/svg+xml">
-    <meta property="og:locale" content="ko_KR">
-    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ko_KR">
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:locale:alternate" content="zh_CN">
     <meta property="og:locale:alternate" content="hi_IN">
@@ -46,19 +45,8 @@
     <meta name="twitter:site" content="@dopabrain">
     <link rel="canonical" href="https://dopabrain.com/daily-tarot/">
     <!-- hreflang for multilingual SEO -->
-    <link rel="alternate" hreflang="en" href="https://dopabrain.com/daily-tarot/">
-    <link rel="alternate" hreflang="ko" href="https://dopabrain.com/daily-tarot/?lang=ko">
-    <link rel="alternate" hreflang="zh" href="https://dopabrain.com/daily-tarot/?lang=zh">
-    <link rel="alternate" hreflang="hi" href="https://dopabrain.com/daily-tarot/?lang=hi">
-    <link rel="alternate" hreflang="ru" href="https://dopabrain.com/daily-tarot/?lang=ru">
-    <link rel="alternate" hreflang="ja" href="https://dopabrain.com/daily-tarot/?lang=ja">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/daily-tarot/?lang=es">
-    <link rel="alternate" hreflang="pt" href="https://dopabrain.com/daily-tarot/?lang=pt">
-    <link rel="alternate" hreflang="id" href="https://dopabrain.com/daily-tarot/?lang=id">
-    <link rel="alternate" hreflang="tr" href="https://dopabrain.com/daily-tarot/?lang=tr">
-    <link rel="alternate" hreflang="de" href="https://dopabrain.com/daily-tarot/?lang=de">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/daily-tarot/?lang=fr">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/daily-tarot/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/daily-tarot/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/daily-tarot/">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
     <script type="application/ld+json">
       {
@@ -157,13 +145,13 @@
 </head>
 <body>
     <!-- Skip to main content link for keyboard users -->
-    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">메인 콘텐츠로 건너뛰기</a>
+    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to main content</a>
 
     <div class="app-loader" id="app-loader">
         <div class="loader-content">
             <div class="loader-emoji">🔮</div>
             <div class="loader-spinner"></div>
-            <div class="loader-text" data-i18n="app.loading">로딩 중...</div>
+            <div class="loader-text" data-i18n="app.loading">Loading...</div>
         </div>
     </div>
 
@@ -196,15 +184,15 @@
 
         <!-- Header -->
         <header class="app-header dx-intro">
-            <h1 data-i18n="header.title">🔮 오늘의 타로 운세</h1>
-            <p class="tagline" data-i18n="header.tagline">22장 메이저 아르카나 카드로 당신의 운명을 읽어보세요</p>
+            <h1 data-i18n="header.title">🔮 Daily Tarot Reading</h1>
+            <p class="tagline" data-i18n="header.tagline">Discover your destiny with 22 Major Arcana cards</p>
         </header>
 
         <!-- Tab Menu -->
         <nav class="tab-menu">
-            <button class="tab-btn active" data-tab="reading" data-i18n="tabs.reading">🃏 오늘의 운세</button>
-            <button class="tab-btn" data-tab="category" data-i18n="tabs.category">💕 카테고리별</button>
-            <button class="tab-btn" data-tab="gallery" data-i18n="tabs.gallery">📖 카드 갤러리</button>
+            <button class="tab-btn active" data-tab="reading" data-i18n="tabs.reading">🃏 Daily Reading</button>
+            <button class="tab-btn" data-tab="category" data-i18n="tabs.category">💕 Category</button>
+            <button class="tab-btn" data-tab="gallery" data-i18n="tabs.gallery">📖 Gallery</button>
         </nav>
 
         <!-- Main Content -->
@@ -215,28 +203,28 @@
                     <div class="intro-card">
                         <!-- Hero: Floating Tarot Card -->
                         <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180" decoding="async"></div>
-                        <h2 data-i18n="reading.title">오늘의 타로 운세</h2>
-                        <p class="hint" data-i18n="reading.hint">당신의 질문에 집중하고 3장의 카드를 뽑으세요: 과거/현재/미래</p>
+                        <h2 data-i18n="reading.title">Today's Tarot Reading</h2>
+                        <p class="hint" data-i18n="reading.hint">Focus on your question and draw three cards: Past, Present, Future</p>
 
                         <!-- Result Preview Carousel -->
                         <div class="result-carousel" aria-live="polite">
                             <div class="carousel-track">
-                                <div class="carousel-item" data-i18n="engage.result1">별 -- 희망과 영감</div>
-                                <div class="carousel-item" data-i18n="engage.result2">달 -- 신비와 직감</div>
-                                <div class="carousel-item" data-i18n="engage.result3">태양 -- 기쁨과 성공</div>
-                                <div class="carousel-item" data-i18n="engage.result4">탑 -- 변화와 각성</div>
+                                <div class="carousel-item" data-i18n="engage.result1">The Star -- Hope &amp; Inspiration</div>
+                                <div class="carousel-item" data-i18n="engage.result2">The Moon -- Mystery &amp; Intuition</div>
+                                <div class="carousel-item" data-i18n="engage.result3">The Sun -- Joy &amp; Success</div>
+                                <div class="carousel-item" data-i18n="engage.result4">The Tower -- Transformation &amp; Awakening</div>
                             </div>
                         </div>
 
                         <!-- Daily limit info -->
                         <div class="limit-info">
-                            <span class="limit-text" data-i18n="reading.freeDaily">하루 1회 무료 점사</span>
-                            <span class="limit-counter" id="limit-counter" data-i18n="reading.availableToday">✓ 오늘 뽑을 수 있어요</span>
+                            <span class="limit-text" data-i18n="reading.freeDaily">1 free reading per day</span>
+                            <span class="limit-counter" id="limit-counter" data-i18n="reading.availableToday">✓ Available today</span>
                         </div>
 
                         <button class="primary-btn pulse-glow" id="start-reading-btn">
                             <span class="btn-icon">&#10024;</span>
-                            <span data-i18n="engage.cta">지금 카드를 뽑아보세요</span>
+                            <span data-i18n="engage.cta">Draw Your Cards Now</span>
                         </button>
                     </div>
                 </div>
@@ -244,8 +232,8 @@
                 <!-- Card drawing area -->
                 <div id="card-area" class="card-area hidden">
                     <div class="card-instruction">
-                        <h3 data-i18n="reading.drawCards">카드를 뽑으세요</h3>
-                        <p data-i18n="reading.clickCard">카드를 클릭하면 펼쳐집니다</p>
+                        <h3 data-i18n="reading.drawCards">Draw Your Cards</h3>
+                        <p data-i18n="reading.clickCard">Click on a card to reveal it</p>
                     </div>
 
                     <div class="tarot-spread" id="tarot-spread">
@@ -259,7 +247,7 @@
                                     <text x="60" y="165" text-anchor="middle" font-size="10" fill="#e8c547" opacity="0.5">🔮</text>
                                 </svg>
                             </div>
-                            <div class="card-label" data-i18n="reading.past">과거</div>
+                            <div class="card-label" data-i18n="reading.past">Past</div>
                         </div>
 
                         <div class="card-slot present">
@@ -271,7 +259,7 @@
                                     <text x="60" y="165" text-anchor="middle" font-size="10" fill="#e8c547" opacity="0.5">🔮</text>
                                 </svg>
                             </div>
-                            <div class="card-label" data-i18n="reading.present">현재</div>
+                            <div class="card-label" data-i18n="reading.present">Present</div>
                         </div>
 
                         <div class="card-slot future">
@@ -283,19 +271,19 @@
                                     <text x="60" y="165" text-anchor="middle" font-size="10" fill="#e8c547" opacity="0.5">🔮</text>
                                 </svg>
                             </div>
-                            <div class="card-label" data-i18n="reading.future">미래</div>
+                            <div class="card-label" data-i18n="reading.future">Future</div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Reading Result -->
                 <div id="reading-result" class="result-card hidden">
-                    <h2 data-i18n="reading.yourReading">당신의 운세</h2>
+                    <h2 data-i18n="reading.yourReading">Your Reading</h2>
 
                     <!-- 3 cards result -->
                     <div class="cards-interpretation">
                         <div class="card-interpretation">
-                            <div class="interpretation-position" data-i18n="reading.past">과거</div>
+                            <div class="interpretation-position" data-i18n="reading.past">Past</div>
                             <div class="card-display" id="result-card-0"></div>
                             <h4 id="result-name-0"></h4>
                             <p id="result-meaning-0" class="meaning-text"></p>
@@ -303,7 +291,7 @@
                         </div>
 
                         <div class="card-interpretation">
-                            <div class="interpretation-position" data-i18n="reading.present">현재</div>
+                            <div class="interpretation-position" data-i18n="reading.present">Present</div>
                             <div class="card-display" id="result-card-1"></div>
                             <h4 id="result-name-1"></h4>
                             <p id="result-meaning-1" class="meaning-text"></p>
@@ -311,7 +299,7 @@
                         </div>
 
                         <div class="card-interpretation">
-                            <div class="interpretation-position" data-i18n="reading.future">미래</div>
+                            <div class="interpretation-position" data-i18n="reading.future">Future</div>
                             <div class="card-display" id="result-card-2"></div>
                             <h4 id="result-name-2"></h4>
                             <p id="result-meaning-2" class="meaning-text"></p>
@@ -321,28 +309,28 @@
 
                     <!-- Comprehensive message -->
                     <div class="summary-section">
-                        <h3 data-i18n="reading.summary">오늘의 메시지</h3>
+                        <h3 data-i18n="reading.summary">Today's Message</h3>
                         <p id="reading-summary" class="summary-text"></p>
                     </div>
 
                     <!-- Guided reflection -->
                     <div class="premium-section hidden" id="premium-section">
-                        <div class="premium-badge" data-i18n="premium.badge">✨ 심화 성찰</div>
-                        <h3 id="reflection-title" data-i18n="premium.title">카드 심화 성찰</h3>
+                        <div class="premium-badge" data-i18n="premium.badge">✨ Deeper Reflection</div>
+                        <h3 id="reflection-title" data-i18n="premium.title">Guided Tarot Reflection</h3>
 
                         <div class="reflection-analysis">
                             <div class="analysis-block">
-                                <h4 class="analysis-title">🔍 <span data-i18n="premium.patterns">패턴 분석</span></h4>
+                                <h4 class="analysis-title">🔍 <span data-i18n="premium.patterns">Patterns &amp; Insights</span></h4>
                                 <p id="reflection-patterns" class="analysis-text"></p>
                             </div>
 
                             <div class="analysis-block">
-                                <h4 class="analysis-title">🎯 <span data-i18n="premium.guidance">개인화된 조언</span></h4>
+                                <h4 class="analysis-title">🎯 <span data-i18n="premium.guidance">Guidance</span></h4>
                                 <p id="reflection-guidance" class="analysis-text"></p>
                             </div>
 
                             <div class="analysis-block">
-                                <h4 class="analysis-title">⚡ <span data-i18n="premium.advice">실천 과제</span></h4>
+                                <h4 class="analysis-title">⚡ <span data-i18n="premium.advice">Action Items</span></h4>
                                 <ul id="reflection-advice" class="advice-list"></ul>
                             </div>
                         </div>
@@ -354,42 +342,42 @@
                             <span>𝕏</span> Twitter
                         </button>
                         <button class="share-btn share-url" id="shareUrlBtn" aria-label="Copy URL">
-                            <span data-i18n="share.copyUrl">📋 URL 복사</span>
+                            <span data-i18n="share.copyUrl">📋 Copy URL</span>
                         </button>
                     </div>
 
                     <!-- Action buttons -->
                     <div class="action-buttons">
-                        <button class="secondary-btn" id="download-tarot-card" data-i18n="share.downloadCard">결과 카드 이미지 저장</button>
-                        <button class="secondary-btn" id="share-reading" data-i18n="reading.share">공유하기</button>
+                        <button class="secondary-btn" id="download-tarot-card" data-i18n="share.downloadCard">Save Story Card</button>
+                        <button class="secondary-btn" id="share-reading" data-i18n="reading.share">Share Reading</button>
                         <button class="premium-btn pulse-glow" id="deep-reading-btn">
                             <span class="premium-icon">✨</span>
-                            <span data-i18n="premium.deepReading">심화 성찰 보기</span>
+                            <span data-i18n="premium.deepReading">Deeper Reflection</span>
                         </button>
-                        <button class="secondary-btn" id="new-reading-btn" data-i18n="reading.newReading">새로운 운세</button>
+                        <button class="secondary-btn" id="new-reading-btn" data-i18n="reading.newReading">New Reading</button>
                     </div>
 
                     <!-- Curated Reading Section -->
                     <section class="curated-resources-card" id="curated-resources-card" aria-label="Curated tarot books">
-                        <h3 class="curated-title" data-i18n="curated.title">타로 해석을 깊게 배우는 추천 도서</h3>
-                        <p class="curated-subtitle" data-i18n="curated.subtitle">메이저 아르카나의 상징과 직관적 성찰을 돕는 고전 타로 입문·워크북입니다.</p>
+                        <h3 class="curated-title" data-i18n="curated.title">Curated Books for Deeper Tarot Reflection</h3>
+                        <p class="curated-subtitle" data-i18n="curated.subtitle">Classic guides on archetype symbolism, intuition, and daily journaling practice.</p>
                         <div class="curated-list">
                             <a href="https://www.amazon.com/dp/1578636655?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="seventyEightDegrees">
                                 <div class="curated-item-meta">
-                                    <span class="curated-item-title" data-i18n="curated.book1Title">78단계의 지혜 (레이첼 폴락)</span>
-                                    <span class="curated-item-desc" data-i18n="curated.book1Desc">메이저·마이너 아르카나의 상징과 심리적 의미를 깊이 푸는 바이블</span>
+                                    <span class="curated-item-title" data-i18n="curated.book1Title">Seventy-Eight Degrees of Wisdom — Rachel Pollack</span>
+                                    <span class="curated-item-desc" data-i18n="curated.book1Desc">Foundational guide to Major Arcana symbolism and psychological insight</span>
                                 </div>
-                                <span class="curated-item-cta" data-i18n="curated.cta">도서 보기</span>
+                                <span class="curated-item-cta" data-i18n="curated.cta">View Book</span>
                             </a>
                             <a href="https://www.amazon.com/dp/1578636795?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="tarotForYourSelf">
                                 <div class="curated-item-meta">
-                                    <span class="curated-item-title" data-i18n="curated.book2Title">나를 위한 타로 워크북 (메리 K. 그리어)</span>
-                                    <span class="curated-item-desc" data-i18n="curated.book2Desc">일일 리딩 스프레드와 저널링 질문을 담은 자기 성찰 실전서</span>
+                                    <span class="curated-item-title" data-i18n="curated.book2Title">Tarot for Your Self — Mary K. Greer</span>
+                                    <span class="curated-item-desc" data-i18n="curated.book2Desc">Structured workbook with spreads, daily rituals, and journaling exercises</span>
                                 </div>
-                                <span class="curated-item-cta" data-i18n="curated.cta">도서 보기</span>
+                                <span class="curated-item-cta" data-i18n="curated.cta">View Book</span>
                             </a>
                         </div>
-                        <p class="curated-disclosure" data-i18n="curated.disclosure">이 링크는 Amazon 제휴 링크입니다. 구매 시 운영자에게 소정의 수수료가 지급될 수 있습니다.</p>
+                        <p class="curated-disclosure" data-i18n="curated.disclosure">Affiliate disclosure: As an Amazon Associate, DopaBrain may earn from qualifying purchases.</p>
                     </section>
                 </div>
             </section>
@@ -397,25 +385,25 @@
             <!-- Category Tab -->
             <section id="category-tab" class="tab-content">
                 <div class="category-selector">
-                    <h2 data-i18n="category.title">운세 카테고리 선택</h2>
-                    <p class="hint" data-i18n="category.hint">특정 분야의 맞춤 운세를 받아보세요</p>
+                    <h2 data-i18n="category.title">Choose a Focus</h2>
+                    <p class="hint" data-i18n="category.hint">Get targeted reading for specific life areas</p>
 
                     <div class="category-grid">
                         <button class="category-card" data-category="love">
                             <span class="category-icon">💕</span>
-                            <span class="category-name" data-i18n="category.love">💕 연애 운세</span>
+                            <span class="category-name" data-i18n="category.love">💕 Love &amp; Relationships</span>
                         </button>
                         <button class="category-card" data-category="money">
                             <span class="category-icon">💰</span>
-                            <span class="category-name" data-i18n="category.money">💰 금전 운세</span>
+                            <span class="category-name" data-i18n="category.money">💰 Money &amp; Career</span>
                         </button>
                         <button class="category-card" data-category="health">
                             <span class="category-icon">💪</span>
-                            <span class="category-name" data-i18n="category.health">💪 건강 운세</span>
+                            <span class="category-name" data-i18n="category.health">💪 Health &amp; Wellness</span>
                         </button>
                         <button class="category-card" data-category="personal">
                             <span class="category-icon">🌟</span>
-                            <span class="category-name" data-i18n="category.personal">🌟 개인 성장</span>
+                            <span class="category-name" data-i18n="category.personal">🌟 Personal Growth</span>
                         </button>
                     </div>
                 </div>
@@ -435,8 +423,8 @@
                     <p id="category-interpretation" class="result-text"></p>
 
                     <div class="action-buttons">
-                        <button class="secondary-btn" id="share-category" data-i18n="category.share">공유하기</button>
-                        <button class="secondary-btn" id="new-category-btn" data-i18n="category.newReading">새로운 운세</button>
+                        <button class="secondary-btn" id="share-category" data-i18n="category.share">Share</button>
+                        <button class="secondary-btn" id="new-category-btn" data-i18n="category.newReading">New Reading</button>
                     </div>
                 </div>
             </section>
@@ -444,8 +432,8 @@
             <!-- Tarot Gallery Tab -->
             <section id="gallery-tab" class="tab-content">
                 <div class="gallery-intro">
-                    <h2 data-i18n="gallery.title">타로 카드 갤러리</h2>
-                    <p class="hint" data-i18n="gallery.subtitle">22장의 메이저 아르카나 카드</p>
+                    <h2 data-i18n="gallery.title">Tarot Gallery</h2>
+                    <p class="hint" data-i18n="gallery.subtitle">All 22 Major Arcana cards</p>
                 </div>
 
                 <div class="gallery-grid" id="gallery-grid">
@@ -458,9 +446,9 @@
                         <div class="detail-card" id="detail-card-display"></div>
                         <h2 id="detail-card-name"></h2>
                         <div class="detail-meaning">
-                            <h4 data-i18n="gallery.upright">정방향</h4>
+                            <h4 data-i18n="gallery.upright">Upright</h4>
                             <p id="detail-meaning-upright"></p>
-                            <h4 data-i18n="gallery.reversed">역방향</h4>
+                            <h4 data-i18n="gallery.reversed">Reversed</h4>
                             <p id="detail-meaning-reversed"></p>
                         </div>
                     </div>
@@ -473,7 +461,7 @@
         <footer class="game-footer">
             <a href="https://dopabrain.com/portal/" class="back-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="m15 18-6-6 6-6"></path></svg>
-                <span data-i18n="game.back">돌아가기</span>
+                <span data-i18n="game.back">Back to DopaBrain</span>
             </a>
         </footer>
     </div>
@@ -481,60 +469,60 @@
     <!-- About Section (SEO) -->
     <section style="max-width:520px;margin:24px auto;padding:0 16px;" id="about-tarot">
         <details style="background:rgba(155,89,182,0.08);border:1px solid rgba(155,89,182,0.2);border-radius:12px;margin-bottom:12px;overflow:hidden;">
-            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.whatIsTitle">데일리 타로 리딩이란?</summary>
+            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.whatIsTitle">What Is Daily Tarot Reading?</summary>
             <div style="padding:0 20px 16px;font-size:14px;line-height:1.7;opacity:0.8;">
-                <p data-i18n="about.whatIsDesc">데일리 타로 리딩은 매일 타로 카드를 뽑아 지침과 자기 성찰을 얻는 수련입니다. 22장의 메이저 아르카나 카드를 사용한 3카드 스프레드로 과거, 현재, 미래의 영향을 파악합니다.</p>
+                <p data-i18n="about.whatIsDesc">Daily tarot reading is the practice of drawing tarot cards each day for guidance, self-reflection, and personal insight. Using the 22 Major Arcana cards, a 3-card spread reveals influences from your past, present situation, and future direction. This free online tool also offers category-specific readings for love, money, health, and personal growth.</p>
                 <ul style="margin-top:8px;padding-left:20px;">
-                    <li data-i18n="about.whatIs1">정방향과 역방향 의미를 가진 22장의 메이저 아르카나 카드</li>
-                    <li data-i18n="about.whatIs2">3카드 스프레드: 과거, 현재, 미래</li>
-                    <li data-i18n="about.whatIs3">카드를 더 자세히 돌아보는 성찰 프롬프트</li>
+                    <li data-i18n="about.whatIs1">22 Major Arcana cards with upright and reversed meanings</li>
+                    <li data-i18n="about.whatIs2">3-card spread: Past, Present, Future</li>
+                    <li data-i18n="about.whatIs3">Guided reflection prompts for a closer look</li>
                 </ul>
             </div>
         </details>
         <details style="background:rgba(155,89,182,0.08);border:1px solid rgba(155,89,182,0.2);border-radius:12px;margin-bottom:12px;overflow:hidden;">
-            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.guideTitle">타로 카드 읽는 방법</summary>
+            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.guideTitle">How to Read Tarot Cards</summary>
             <div style="padding:0 20px 16px;font-size:14px;line-height:1.7;opacity:0.8;">
-                <p data-i18n="about.guideDesc">타로 리딩은 상징적인 카드를 사용하여 자기 성찰과 지침을 얻는 오래된 수련입니다. 카드를 뽑기 전 질문에 집중하고 직감을 믿으세요.</p>
+                <p data-i18n="about.guideDesc">Tarot reading is an ancient practice of using symbolic cards for introspection and guidance. Each card carries unique symbolism and meaning that changes based on its position and orientation. Focus on your question before drawing, and trust your intuition when interpreting the cards. Remember, tarot is a tool for self-awareness, not fortune-telling.</p>
                 <ul style="margin-top:8px;padding-left:20px;">
-                    <li data-i18n="about.guide1">뽑기 전 특정 질문이나 삶의 영역에 집중하세요</li>
-                    <li data-i18n="about.guide2">정방향은 능동적 에너지, 역방향은 성찰을 의미합니다</li>
-                    <li data-i18n="about.guide3">카드 위치(과거/현재/미래)가 의미에 맥락을 더합니다</li>
-                    <li data-i18n="about.guide4">최상의 결과를 위해 하루 한 번 리딩을 권장합니다</li>
+                    <li data-i18n="about.guide1">Focus on a specific question or area of life before drawing</li>
+                    <li data-i18n="about.guide2">Upright cards suggest active energy; reversed cards suggest reflection</li>
+                    <li data-i18n="about.guide3">The card positions (past/present/future) add context to meanings</li>
+                    <li data-i18n="about.guide4">One daily reading is recommended for best results</li>
                 </ul>
             </div>
         </details>
 
         <!-- FAQ Accordion matching FAQPage Schema -->
         <div class="faq-container">
-            <h3 class="faq-title" data-i18n="faq.faqTitle">자주 묻는 질문 (FAQ)</h3>
+            <h3 class="faq-title" data-i18n="faq.faqTitle">Frequently Asked Questions</h3>
             <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q1Title">데일리 타로 리딩이란 무엇인가요?</summary>
+                <summary class="faq-summary" data-i18n="faq.q1Title">What is daily tarot reading?</summary>
                 <div class="faq-answer">
-                    <p data-i18n="faq.q1Desc">데일리 타로 리딩은 매일 타로 카드를 뽑아 지침과 자기 성찰을 얻는 수련입니다. 22장의 메이저 아르카나 카드를 사용한 3카드 스프레드(과거, 현재, 미래)로 하루의 흐름, 인간관계, 개인적 성장에 대한 통찰을 제공합니다.</p>
+                    <p data-i18n="faq.q1Desc">Daily tarot reading is a practice of drawing tarot cards each day for guidance and self-reflection. This free online version uses a 3-card spread (past, present, future) from the 22 Major Arcana cards to provide insights about your day, relationships, and personal growth.</p>
                 </div>
             </details>
             <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q2Title">타로 카드는 어떻게 해석하나요?</summary>
+                <summary class="faq-summary" data-i18n="faq.q2Title">How do I interpret tarot cards?</summary>
                 <div class="faq-answer">
-                    <p data-i18n="faq.q2Desc">각 타로 카드는 정방향과 역방향의 고유한 상징을 지닙니다. 스프레드에서의 위치도 중요합니다. 첫 번째 카드는 과거의 영향, 두 번째는 현재 상황, 세 번째는 미래 방향을 나타냅니다. 제공되는 해석을 참고하여 직감을 신뢰해 보세요.</p>
+                    <p data-i18n="faq.q2Desc">Each tarot card has upright and reversed meanings. The position in the spread matters too: the first card represents your past influences, the second your present situation, and the third your future direction. Trust your intuition when reading the interpretations provided.</p>
                 </div>
             </details>
             <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q3Title">타로 리딩은 얼마나 정확한가요?</summary>
+                <summary class="faq-summary" data-i18n="faq.q3Title">Is tarot reading accurate?</summary>
                 <div class="faq-answer">
-                    <p data-i18n="faq.q3Desc">타로 리딩은 미래를 단정하는 점술이라기보다는 자기 성찰과 내면 탐색을 돕는 도구입니다. 카드는 무의식적인 생각과 감정을 비추는 거울 역할을 하여 새로운 시각을 제공합니다. 결과는 개인적인 영감과 성찰을 위해 활용하세요.</p>
+                    <p data-i18n="faq.q3Desc">Tarot reading is a tool for self-reflection and introspection rather than predicting the future. The cards serve as mirrors for your subconscious thoughts and feelings, helping you gain new perspectives on your life situations. Results are for entertainment and personal insight.</p>
                 </div>
             </details>
             <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q4Title">타로 리딩은 얼마나 자주 해야 하나요?</summary>
+                <summary class="faq-summary" data-i18n="faq.q4Title">How often should I do a tarot reading?</summary>
                 <div class="faq-answer">
-                    <p data-i18n="faq.q4Desc">대부분의 타로 전문가들은 집중력을 유지하고 정보 과부하를 방지하기 위해 하루 한 번의 리딩을 권장합니다. 하루 한 번의 카드 뽑기로 온종일 메시지를 차분히 성찰할 수 있습니다.</p>
+                    <p data-i18n="faq.q4Desc">Most tarot practitioners recommend one daily reading to maintain focus and avoid information overload. A single daily draw allows you to reflect on the message throughout the day. This app offers one free daily reading to encourage mindful practice.</p>
                 </div>
             </details>
             <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q5Title">메이저 아르카나와 마이너 아르카나의 차이는 무엇인가요?</summary>
+                <summary class="faq-summary" data-i18n="faq.q5Title">What is the difference between Major and Minor Arcana?</summary>
                 <div class="faq-answer">
-                    <p data-i18n="faq.q5Desc">메이저 아르카나는 인생의 중대한 테마와 영적 교훈을 상징하는 22장의 카드(광대, 연인, 세계 등)로 구성됩니다. 마이너 아르카나는 일상적인 사건을 다루는 56장의 카드입니다. 본 앱은 더 깊이 있는 데일리 성찰을 위해 22장의 메이저 아르카나에 집중합니다.</p>
+                    <p data-i18n="faq.q5Desc">The Major Arcana consists of 22 cards representing significant life themes and spiritual lessons (like The Fool, The Lovers, The World). The Minor Arcana has 56 cards dealing with day-to-day events. This app focuses on the 22 Major Arcana cards for deeper, more meaningful daily readings.</p>
                 </div>
             </details>
         </div>
@@ -542,15 +530,15 @@
 
     <!-- Related Tests Cross-Promo -->
     <section class="related-tests" aria-label="Related tests">
-      <h3 class="related-tests__title" data-i18n="relatedTests.title">관련 테스트</h3>
+      <h3 class="related-tests__title" data-i18n="relatedTests.title">Related Tests</h3>
       <div class="related-tests__grid">
         <a href="/zodiac-match/" class="related-tests__card" style="--card-color:#e74c3c">
           <span class="related-tests__icon">♈</span>
-          <span class="related-tests__name" data-i18n="relatedTests.zodiacMatch">별자리 궁합</span>
+          <span class="related-tests__name" data-i18n="relatedTests.zodiacMatch">Zodiac Match</span>
         </a>
         <a href="/future-self/" class="related-tests__card" style="--card-color:#8e44ad">
           <span class="related-tests__icon">🔮</span>
-          <span class="related-tests__name" data-i18n="relatedTests.futureSelf">미래의 나 테스트</span>
+          <span class="related-tests__name" data-i18n="relatedTests.futureSelf">Future Self</span>
         </a>
       </div>
     </section>
