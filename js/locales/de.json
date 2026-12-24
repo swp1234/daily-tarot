@@ -1,147 +1,219 @@
 {
-  "app": {
-    "skipLink": "Zum Hauptinhalt springen",
-    "loading": "Laden..."
+ "meta": {
+  "title": "Tägliches Tarot | DopaBrain",
+  "description": "Drei Karten aus den 22 großen Arkana. Kostenlos im Browser, ohne Anmeldung."
+ },
+ "app": {
+  "title": "Tägliches Tarot",
+  "lead": "Tippe auf drei Karten, die dir gefallen.",
+  "result": "Deine drei Karten heute",
+  "again": "Noch einmal ziehen",
+  "saved": "Die Karten von heute bleiben in diesem Browser. Komm morgen für neue wieder.",
+  "met": "Bisher hast du {n} von 22 Karten gesehen."
+ },
+ "spots": [
+  "Vergangenheit",
+  "Gegenwart",
+  "Zukunft"
+ ],
+ "upright": "Aufrechte Position",
+ "reversed": "Umgekehrte Position",
+ "themes": [
+  {
+   "t": "Ein Tag zum Loslegen",
+   "x": "Die meisten deiner Karten handeln vom Anfangen und Weitergehen. Beginne etwas, das du aufgeschoben hast."
   },
-  "header": {
-    "title": "🔮 Tägliche Tarot-Lesung",
-    "tagline": "Entdecken Sie Ihr Schicksal mit 22 Großen Arkana Karten"
+  {
+   "t": "Ein Tag zum Kümmern",
+   "x": "Die meisten deiner Karten handeln von Fürsorge. Schreib zuerst jemandem, dem du dankbar bist."
   },
-  "tabs": {
-    "reading": "🃏 Tägliche Lesung",
-    "category": "💕 Kategorie",
-    "gallery": "📖 Galerie"
+  {
+   "t": "Ein Tag zum Nachdenken",
+   "x": "Die meisten deiner Karten handeln vom Innehalten und Hinsehen. Eine große Entscheidung darf noch warten."
   },
-  "reading": {
-    "title": "Tägliche Tarot-Lesung",
-    "hint": "Konzentrieren Sie sich auf Ihre Frage und ziehen Sie drei Karten: Vergangenheit, Gegenwart, Zukunft",
-    "freeDaily": "1 kostenlose Lesung pro Tag",
-    "startBtn": "Lesung Starten",
-    "drawCards": "Ihre Karten Ziehen",
-    "clickCard": "Klicken Sie auf eine Karte, um sie aufzudecken",
-    "past": "Vergangenheit",
-    "present": "Gegenwart",
-    "future": "Zukunft",
-    "yourReading": "Ihre Lesung",
-    "summary": "Heutige Botschaft",
-    "share": "Teilen",
-    "newReading": "Neue Lesung",
-    "limitReached": "Ihre Tageslegung ist bereits gespeichert. Erkunden Sie eine Kategorie oder die Galerie für eine andere Perspektive.",
-    "copiedToClipboard": "In die Zwischenablage kopiert!",
-    "summaryTemplate": "Vergangenheit: {past}\n\nGegenwart: {present}\n\nZukunft: {future}\n\nIhr Tag ist voller mystischer Botschaften. Denken Sie tief über die Bedeutung jeder Karte nach.",
-    "reversed": "(Umgekehrt)",
-    "upright": "(Aufrecht)",
-    "availableToday": "✓ Heute verfügbar"
+  {
+   "t": "Ein Tag der Veränderung",
+   "x": "Die meisten deiner Karten handeln von Enden und Wendungen. Such dir eine Sache aus, die du loslassen kannst."
   },
-  "category": {
-    "title": "Wählen Sie einen Fokus",
-    "hint": "Erhalten Sie eine gezielte Lesung für bestimmte Lebensbereiche",
-    "love": "💕 Liebe und Beziehungen",
-    "money": "💰 Geld und Karriere",
-    "health": "💪 Gesundheit und Wohlbefinden",
-    "personal": "🌟 Persönliches Wachstum",
-    "share": "Teilen",
-    "newReading": "Neue Lesung",
-    "categoryLove": "Liebe",
-    "categoryMoney": "Geld",
-    "categoryHealth": "Gesundheit",
-    "categoryPersonal": "Personal"
-  },
-  "gallery": {
-    "title": "Tarot-Galerie",
-    "subtitle": "Alle 22 Großen Arkana Karten",
-    "upright": "Aufrechte Position",
-    "reversed": "Umgekehrte Position"
-  },
-  "deepReading": {
-    "patterns": "Bei der Analyse der tiefen Verbindungen zwischen den drei Karten befindet sich Ihre aktuelle Situation in einem Prozess der Veränderung und des Wachstums. Ihre aktuelle Entscheidung bestimmt die Richtung Ihrer Zukunft auf der Grundlage Ihrer bisherigen Grundlagen.",
-    "guidance": "Weise Anleitung: Kleine Handlungen in der Gegenwart führen zu großen Veränderungen in der Zukunft. Vertrauen Sie Ihrer Intuition ohne Angst, akzeptieren Sie Veränderungen und leben Sie jeden Moment bewusst.",
-    "advice": [
-      "Meditieren Sie jeden Morgen 5 Minuten lang und hören Sie auf Ihre innere Stimme",
-      "Stellen Sie sich Ihren Ängsten, aber machen Sie einen Schritt nach dem anderen",
-      "Teilen Sie Ihre Gedanken mit vertrauenswürdigen Menschen und bitten Sie um Rat"
-    ]
-  },
-  "premium": {
-    "badge": "✨ Vertiefte Reflexion",
-    "title": "Geführte Tarot-Reflexion",
-    "deepReading": "Vertiefte Reflexion",
-    "patterns": "Muster und Erkenntnisse",
-    "guidance": "Anleitung",
-    "advice": "Aktionselemente"
-  },
-  "recommendations": {
-    "title": "Das könnte Ihnen auch gefallen"
-  },
-  "relatedTests": {
-    "title": "Verwandte Tests",
-    "numerology": "Numerologie",
-    "zodiacMatch": "Sternzeichen-Match",
-    "fortuneCookie": "Glückskeks",
-    "auraReading": "Aura-Lesung",
-    "futureSelf": "Zukunfts-Ich"
-  },
-  "game": {
-    "back": "Zurück zu DopaBrain"
-  },
-  "share": {
-    "copied": "✅ Kopiert!",
-    "copyUrl": "📋 URL kopieren",
-    "downloadCard": "Ergebniskarte Speichern"
-  },
-  "error": {
-    "storage": "Einige Funktionen sind im privaten Modus eingeschränkt.",
-    "data": "Fehler beim Laden. Bitte Seite aktualisieren.",
-    "canvas": "Grafikfehler. Bitte erneut versuchen.",
-    "audio": "Audio nicht verfügbar. Sie können fortfahren.",
-    "network": "Bitte Verbindung prüfen und erneut versuchen.",
-    "general": "Etwas ist schiefgelaufen. Bitte aktualisieren oder erneut versuchen."
-  },
-  "engage": {
-    "cta": "Ziehe jetzt deine Karten",
-    "result1": "Der Stern -- Hoffnung & Inspiration",
-    "result2": "Der Mond -- Geheimnis & Intuition",
-    "result3": "Die Sonne -- Freude & Erfolg",
-    "result4": "Der Turm -- Transformation & Erwachen"
-  },
-  "about": {
-    "whatIsTitle": "Was ist tägliches Tarot-Lesen?",
-    "whatIsDesc": "Tägliches Tarot-Lesen ist die Praxis, jeden Tag Karten zu ziehen für Orientierung und Selbstreflexion. Ein 3-Karten-Spread der 22 Großen Arkana zeigt Einflüsse aus Vergangenheit, Gegenwart und Zukunft.",
-    "whatIs1": "22 Große Arkana-Karten mit aufrechter und umgekehrter Bedeutung",
-    "whatIs2": "3-Karten-Spread: Vergangenheit, Gegenwart, Zukunft",
-    "whatIs3": "Geführte Impulse für einen genaueren Blick auf die Karten",
-    "guideTitle": "Wie man Tarotkarten liest",
-    "guideDesc": "Tarot-Lesen ist eine uralte Praxis symbolischer Karten für Introspektion. Jede Karte trägt einzigartige Symbolik.",
-    "guide1": "Konzentrieren Sie sich vor dem Ziehen auf eine bestimmte Frage",
-    "guide2": "Aufrechte Karten: aktive Energie; umgekehrte: Reflexion",
-    "guide3": "Die Kartenposition fügt Kontext zur Bedeutung hinzu",
-    "guide4": "Eine tägliche Lesung wird für beste Ergebnisse empfohlen"
-  },
-  "faq": {
-    "faqTitle": "Häufig gestellte Fragen (FAQ)",
-    "q1Title": "Was ist ein tägliches Tarot-Reading?",
-    "q1Desc": "Das tägliche Tarot-Reading ist eine Praxis, bei der täglich Karten gezogen werden, um Orientierung und Selbstreflexion zu fördern. Dieses kostenlose Online-Tool nutzt eine 3-Karten-Legung (Vergangenheit, Gegenwart, Zukunft) aus den 22 Großen Arkana.",
-    "q2Title": "Wie interpretiert man Tarotkarten?",
-    "q2Desc": "Jede Karte hat aufrechte und umgekehrte Bedeutungen. Auch die Position ist entscheidend: Die erste Karte steht für vergangene Einflüsse, die zweite für die Gegenwart und die dritte für die zukünftige Richtung.",
-    "q3Title": "Ist Tarot treffsicher?",
-    "q3Desc": "Tarot ist vor allem ein Instrument zur Selbstreflexion und Introspektion, kein starres Wahrsagen. Die Karten spiegeln unbewusste Gedanken und Gefühle wider und eröffnen neue Perspektiven auf persönliche Lebenssituationen.",
-    "q4Title": "Wie oft sollte man die Karten befragen?",
-    "q4Desc": "Erfahrene Praktizierende empfehlen eine einzige Legung pro Tag, um den Fokus zu bewahren und Informationsüberflutung zu vermeiden. So kann die Botschaft den ganzen Tag über wirken.",
-    "q5Title": "Was ist der Unterschied zwischen Großen und Kleinen Arkana?",
-    "q5Desc": "Die Großen Arkana bestehen aus 22 Karten, die fundamentale Lebensthemen und seelische Wandlungen symbolisieren (Der Narr, Die Liebenden, Die Welt). Die Kleinen Arkana umfassen 56 Karten des Alltags. Diese App fokussiert sich auf die 22 Großen Arkana."
-  },
-  "curated": {
-    "title": "Buchempfehlungen zur Tarot-Symbolik",
-    "subtitle": "Bewährte Klassiker für Archetypen-Symbolik, Intuition und tägliche Selbstreflexion.",
-    "book1Title": "Seventy-Eight Degrees of Wisdom — Rachel Pollack",
-    "book1Desc": "Standardwerk zur Symbolik der Großen Arkana und psychologischen Deutung",
-    "book2Title": "Tarot for Your Self — Mary K. Greer",
-    "book2Desc": "Praxisnahes Arbeitsbuch mit Legesystemen und Reflexionsübungen",
-    "cta": "Buch ansehen",
-    "disclosure": "Affiliate-Hinweis: Als Amazon-Partner verdient DopaBrain an qualifizierten Verkäufen."
-  },
-  "head": {
-    "title": "Tägliche Tarot-Lesung | DopaBrain",
-    "description": "Drei Karten aus den 22 großen Arkana. Kostenlos im Browser, ohne Anmeldung."
+  {
+   "t": "Ein Tag gemischter Gefühle",
+   "x": "Deine drei Karten erzählen Verschiedenes. Lies die noch einmal, die dir zuerst auffiel."
   }
+ ],
+ "cards": [
+  {
+   "n": "Der Narr",
+   "k": "Ein neuer Anfang",
+   "u": "Den ersten Schritt schaffst du auch ohne fertigen Plan. Heute hilft ein leichtes Herz.",
+   "d": "Schau einmal zurück, ob du in der Eile etwas übersehen hast. Anhalten gehört zur Vorbereitung."
+  },
+  {
+   "n": "Der Magier",
+   "k": "Die Kraft zu beginnen",
+   "u": "Was du brauchst, hast du schon in der Hand. Fang damit an.",
+   "d": "So viele Möglichkeiten können dich zerstreuen. Wähle nur eine."
+  },
+  {
+   "n": "Die Hohepriesterin",
+   "k": "Leise Intuition",
+   "u": "Du musst nicht sofort antworten. Manche Gedanken hört man nur in der Stille.",
+   "d": "Andere Stimmen übertönen vielleicht deine. Nimm etwas Abstand."
+  },
+  {
+   "n": "Die Herrscherin",
+   "k": "Großzügige Fürsorge",
+   "u": "Was du gepflegt hast, wächst. Dich um dich selbst zu kümmern zählt auch.",
+   "d": "Hast du vor lauter Fürsorge dich selbst vergessen? Fang heute bei dir an."
+  },
+  {
+   "n": "Der Herrscher",
+   "k": "Feste Regeln",
+   "u": "Klare Regeln machen es leichter. Geh heute in deiner eigenen Reihenfolge vor.",
+   "d": "Trenne Wichtiges von reiner Sturheit. Etwas lockerer lassen macht nichts kaputt."
+  },
+  {
+   "n": "Der Hierophant",
+   "k": "Verlässlicher Rat",
+   "u": "Wer den Weg schon gegangen ist, kann helfen. Fragen ist auch ein Können.",
+   "d": "Was alle machen, passt vielleicht nicht zu dir. Dein eigener Weg ist auch gut."
+  },
+  {
+   "n": "Die Liebenden",
+   "k": "Eine Herzenswahl",
+   "u": "Es wird klar, wohin dein Herz will. Eine ehrliche Wahl macht vieles leichter.",
+   "d": "Willst du beides und kannst dich nicht entscheiden? Frag zuerst, was du bewahren willst."
+  },
+  {
+   "n": "Der Wagen",
+   "k": "Vorwärts",
+   "u": "Die Richtung steht, also los. Das Tempo kommt nach und nach.",
+   "d": "In der Eile verpasst man die Abzweigung. Prüfe erst die Richtung."
+  },
+  {
+   "n": "Die Kraft",
+   "k": "Sanfter Mut",
+   "u": "Du musst nicht drücken. Ruhig bleiben ist der Mut von heute.",
+   "d": "An einem müden Tag musst du nicht stark sein. Ausruhen gibt auch Kraft."
+  },
+  {
+   "n": "Der Eremit",
+   "k": "Zeit für dich",
+   "u": "Einen Schritt zurück sieht man mehr. Zeit allein bringt die Antwort näher.",
+   "d": "Wenn du schon zu lange allein grübelst, erzähl es jemandem."
+  },
+  {
+   "n": "Rad des Schicksals",
+   "k": "Die Strömung dreht",
+   "u": "Es kommt Bewegung hinein. Leg die Hand an das, was du ändern kannst.",
+   "d": "Ein verkorkster Tag ist nur ein Teil des Rads. Der nächste kommt."
+  },
+  {
+   "n": "Die Gerechtigkeit",
+   "k": "Ein faires Urteil",
+   "u": "Trenne Fakten von Gefühlen, dann siehst du den Weg. Faire Entscheidungen halten lange.",
+   "d": "Vielleicht hörst du nur eine Seite. Schau dir auch die andere an."
+  },
+  {
+   "n": "Der Gehängte",
+   "k": "Ein anderer Blick",
+   "u": "Es sieht nach Stillstand aus, aber dein Blick verändert sich. Denk es einmal andersherum.",
+   "d": "Wenn das Warten lang wird, leg ab, was du ablegen kannst."
+  },
+  {
+   "n": "Der Tod",
+   "k": "Ende und Wandel",
+   "u": "Ein Ende öffnet das nächste Kapitel. Aufräumen schafft Platz für Neues.",
+   "d": "Hältst du etwas fest, das schon vorbei ist? Du kannst es Stück für Stück loslassen."
+  },
+  {
+   "n": "Die Mäßigkeit",
+   "k": "Das richtige Maß",
+   "u": "Misch nach und nach, dann findest du den Punkt. Nicht zu viel ist heute die Kunst.",
+   "d": "Wenn du zu einer Seite neigst, nimm nur eine Sache weg."
+  },
+  {
+   "n": "Der Teufel",
+   "k": "Ein vertrauter Sog",
+   "u": "Achte auf die Gewohnheit, nach der du immer greifst. Wenn du sie siehst, kannst du wählen.",
+   "d": "Du löst dich langsam von etwas. Du machst das gut."
+  },
+  {
+   "n": "Der Turm",
+   "k": "Eine plötzliche Einsicht",
+   "u": "Es kam anders als gedacht, aber du siehst jetzt etwas. Neu gebaut wird es stabiler.",
+   "d": "Schiebst du eine große Veränderung auf? Fang klein an, dann wackelt es weniger."
+  },
+  {
+   "n": "Der Stern",
+   "k": "Ruhige Hoffnung",
+   "u": "Ein kleines Licht zeigt den Weg. Sprich laut aus, was du dir wünschst.",
+   "d": "Wenn die Hoffnung blasser wird, setz dir ein ganz kleines Ziel."
+  },
+  {
+   "n": "Der Mond",
+   "k": "Nebel im Kopf",
+   "u": "Du musst noch nicht alles sehen. Geh langsam, bis du sicher bist.",
+   "d": "Der Nebel lichtet sich. Miss, wie groß die Sorge wirklich ist."
+  },
+  {
+   "n": "Die Sonne",
+   "k": "Helle Energie",
+   "u": "Heute musst du dich nicht verstecken. Freu dich laut über gute Nachrichten.",
+   "d": "Hinter den Wolken ist die Sonne noch da. Fang mit einer kleinen Freude an."
+  },
+  {
+   "n": "Das Gericht",
+   "k": "Ein Ruf zurück",
+   "u": "Was du erlebt hast, fügt sich zusammen. Wenn du etwas noch einmal versuchen willst, passt es jetzt.",
+   "d": "Ruf dich nicht ständig zu alten Fehlern zurück. Nimm nur mit, was du gelernt hast."
+  },
+  {
+   "n": "Die Welt",
+   "k": "Ein voller Kreis",
+   "u": "Du bist einmal ganz herum. Feiere, was du geschafft hast, und wähle dann das Nächste.",
+   "d": "Du bist fast da. Es fehlt nur ein Teil."
+  }
+ ],
+ "all": {
+  "title": "Alle 22 Karten ansehen",
+  "lead": "Tippe auf eine Karte und lies, was sie aufrecht und umgekehrt bedeutet."
+ },
+ "share": {
+  "button": "Teilen",
+  "text": "Meine drei Tarotkarten heute: {c}. Welche bekommst du?",
+  "copied": "Kopiert!",
+  "error": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
+  "save": "Als Bild speichern",
+  "hold": "Zum Speichern das Bild gedrückt halten."
+ },
+ "next": {
+  "title": "Probier als Nächstes",
+  "zodiac": "Sternzeichen-Kompatibilität",
+  "zodiacLine": "Prüfe deine Sternzeichen-Kompatibilität",
+  "soul": "Seelenalter-Test",
+  "lottery": "Glückszahlen-Generator",
+  "animal": "Tier-Persönlichkeitstest"
+ },
+ "curated": {
+  "title": "Buchempfehlungen zur Tarot-Symbolik",
+  "book1Title": "Seventy-Eight Degrees of Wisdom — Rachel Pollack",
+  "book1Desc": "Standardwerk zur Symbolik der Großen Arkana und psychologischen Deutung",
+  "book2Title": "Tarot for Your Self — Mary K. Greer",
+  "book2Desc": "Praxisnahes Arbeitsbuch mit Legesystemen und Reflexionsübungen",
+  "cta": "Buch ansehen",
+  "disclosure": "Affiliate-Hinweis: Als Amazon-Partner verdient DopaBrain an qualifizierten Verkäufen."
+ },
+ "faq": {
+  "q1": "Sagt Tarot die Zukunft voraus?",
+  "a1": "Nein. Die Karten kommen zufällig. Lies sie zum Spaß und um über deinen Tag nachzudenken.",
+  "q2": "Was ist der Unterschied zwischen Großen und Kleinen Arkana?",
+  "a2": "Die Großen Arkana bestehen aus 22 Karten, die fundamentale Lebensthemen und seelische Wandlungen symbolisieren (Der Narr, Die Liebenden, Die Welt). Die Kleinen Arkana umfassen 56 Karten des Alltags. Diese App fokussiert sich auf die 22 Großen Arkana."
+ },
+ "ui": {
+  "skip": "Zum Inhalt springen",
+  "close": "Schließen",
+  "theme": "Hell oder dunkel",
+  "lang": "Sprache ändern",
+  "home": "DopaBrain Startseite"
+ }
 }

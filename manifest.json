@@ -1,13 +1,13 @@
 {
-  "name": "Daily Tarot Reading - Mystical Card Readings",
+  "name": "Daily Tarot",
   "short_name": "Daily Tarot",
-  "description": "22 Major Arcana tarot cards with a 3-card spread and guided daily reflection",
+  "description": "22 Major Arcana tarot cards with a 3-card spread for guided daily reflection",
   "start_url": "/daily-tarot/",
   "scope": "/daily-tarot/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0f0f23",
-  "theme_color": "#9b59b6",
+  "background_color": "#12291F",
+  "theme_color": "#12291F",
   "icons": [
     {
       "src": "icon-192.svg",
@@ -29,7 +29,10 @@
       "type": "image/svg+xml"
     }
   ],
-  "categories": ["entertainment", "lifestyle"],
-  "lang": "ko",
+  "categories": [
+    "entertainment",
+    "lifestyle"
+  ],
+  "lang": "en",
   "dir": "ltr"
 }

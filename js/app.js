@@ -1,792 +1,300 @@
-/* Daily Tarot App - Main Application Logic */
-
-class DailyTarotApp {
-    constructor() {
-        this.currentCards = [];
-        this.selectedCategory = null;
-        this.dailyReadingUsed = false;
-        this.lastReadingDate = null;
-        this.shareData = null;
-        this._engagementFired = false;
-        this.activeEntryMode = 'manual';
-        this.activeAutoDraw = false;
-        this.entryParams = new URLSearchParams(window.location.search || '');
-        this.entrySurface = this.entryParams.get('surface') || this.entryParams.get('utm_content') || 'direct';
-    }
-
-    track(eventName, params = {}) {
-        if (typeof gtag === 'function') {
-            gtag('event', eventName, {
-                event_category: 'daily_tarot',
-                entry_surface: this.entrySurface,
-                ...params
-            });
-        }
-    }
-
-    /**
-     * Fire GA4 engagement event on first interaction to reduce bounce rate
-     */
-    _fireEngagement() {
-        if (this._engagementFired) return;
-        this._engagementFired = true;
-        this.track('engagement', { event_label: 'first_interaction' });
-    }
-
-    isParamEnabled(name) {
-        const value = (this.entryParams.get(name) || '').toLowerCase();
-        return ['1', 'true', 'yes', 'on', 'auto'].includes(value);
-    }
-
-    currentLanguage() {
-        if (typeof i18n !== 'undefined' && typeof i18n.getCurrentLanguage === 'function') {
-            return i18n.getCurrentLanguage();
-        }
-        return 'en';
-    }
-
-    localized(map, fallback = '') {
-        if (!map || typeof map !== 'object') return fallback;
-        const lang = this.currentLanguage();
-        return map[lang] || map.en || map.ko || map.zh ||
-            Object.values(map).find(value => typeof value === 'string' && value.trim()) ||
-            fallback;
-    }
-
-    cardMeaning(card, direction = 'upright') {
-        return this.localized(card?.meanings?.[direction], this.localized(card?.meanings?.upright, ''));
-    }
-
-    maybeAutoStart() {
-        if (!this.isParamEnabled('start')) return;
-
-        const autoDraw = this.isParamEnabled('autoDraw') || this.isParamEnabled('draw');
-        this.track('daily_tarot_auto_start', {
-            event_label: autoDraw ? 'auto_draw_requested' : 'start_requested',
-            auto_draw: autoDraw ? 'true' : 'false'
-        });
-
-        window.setTimeout(() => {
-            this.startReading({
-                trigger: 'auto_start',
-                autoDraw,
-                silentIfUsed: true
-            });
-        }, 350);
-    }
-
-    async init() {
-        // Initialize i18n
-        try {
-            await i18n.init();
-        } catch (e) {
-            console.warn('i18n init failed:', e);
-        }
-
-        // Restore theme from localStorage
-        const savedTheme = localStorage.getItem('theme');
-        if (savedTheme) {
-            document.documentElement.setAttribute('data-theme', savedTheme);
-            const btn = document.getElementById('theme-toggle');
-            if (btn) btn.textContent = savedTheme === 'light' ? '🌙' : '☀️';
-        }
-
-        // Load app state
-        this.loadState();
-
-        // Setup event listeners
-        this.setupEventListeners();
-        this.openAboutDetails();
-        this.updateMonetizedLinks();
-
-        // Hide loader
-        const loader = document.getElementById('app-loader');
-        if (loader) loader.classList.add('hidden');
-
-        // Register service worker
-        if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
-            navigator.serviceWorker.register('sw.js').catch(err =>
-                console.log('SW registration failed:', err)
-            );
-        }
-
-        this.maybeAutoStart();
-    }
-
-    loadState() {
-        const saved = localStorage.getItem('tarotAppState');
-        if (saved) {
-            const state = JSON.parse(saved);
-            this.dailyReadingUsed = state.dailyReadingUsed || false;
-            this.lastReadingDate = state.lastReadingDate || null;
-
-            // Check if reading is for today
-            const today = new Date().toDateString();
-            if (this.lastReadingDate !== today) {
-                this.dailyReadingUsed = false;
-                this.lastReadingDate = today;
-                this.saveState();
-            }
-        } else {
-            this.lastReadingDate = new Date().toDateString();
-            this.saveState();
-        }
-    }
-
-    saveState() {
-        const state = {
-            dailyReadingUsed: this.dailyReadingUsed,
-            lastReadingDate: this.lastReadingDate
-        };
-        localStorage.setItem('tarotAppState', JSON.stringify(state));
-    }
-
-    setupEventListeners() {
-        // Tab switching
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                this._fireEngagement();
-                this.switchTab(e.target.dataset.tab);
-            });
-        });
-
-        // Theme toggle
-        document.getElementById('theme-toggle').addEventListener('click', () => this.toggleTheme());
-
-        // Language toggle
-        document.getElementById('lang-toggle').addEventListener('click', () => this.toggleLanguageMenu());
-        document.querySelectorAll('.lang-option').forEach(opt => {
-            opt.addEventListener('click', (e) => this.changeLanguage(e.target.dataset.lang));
-        });
-
-        // Reading tab
-        document.getElementById('start-reading-btn').addEventListener('click', () => this.startReading({ trigger: 'manual' }));
-        document.getElementById('download-tarot-card')?.addEventListener('click', () => this.downloadStoryCard());
-        document.getElementById('share-reading').addEventListener('click', () => this.shareReading());
-        document.getElementById('deep-reading-btn').addEventListener('click', () => this.showDeepReading());
-        document.getElementById('new-reading-btn').addEventListener('click', () => this.resetReading());
-
-        // Category tab
-        document.querySelectorAll('.category-card').forEach(card => {
-            card.addEventListener('click', (e) => this.selectCategory(e.currentTarget.dataset.category));
-        });
-        document.getElementById('share-category').addEventListener('click', () => this.shareCategory());
-        document.getElementById('new-category-btn').addEventListener('click', () => this.resetCategory());
-
-        // Gallery tab
-        this.populateGallery();
-        document.getElementById('close-detail').addEventListener('click', () => this.closeCardDetail());
-
-        // Social share buttons
-        document.getElementById('shareTwitterBtn')?.addEventListener('click', () => {
-            const shareUrl = this.getShareUrl();
-            const text = `${document.title} - ${shareUrl}`;
-            window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text), '_blank', 'noopener');
-            if (typeof gtag !== 'undefined') gtag('event', 'share', { method: 'twitter', content_type: 'tarot_reading' });
-        });
-
-        document.getElementById('shareUrlBtn')?.addEventListener('click', () => {
-            const shareUrl = this.getShareUrl();
-            const markCopied = () => {
-                const btn = document.getElementById('shareUrlBtn');
-                if (!btn) return;
-                btn.textContent = i18n.t('share.copied') || '✅ Copied!';
-                setTimeout(() => { btn.textContent = i18n.t('share.copyUrl') || '📋 Copy URL'; }, 2000);
-            };
-            const execCopy = () => {
-                try {
-                    const ta = document.createElement('textarea');
-                    ta.value = shareUrl;
-                    ta.setAttribute('readonly', '');
-                    ta.style.position = 'fixed';
-                    ta.style.opacity = '0';
-                    document.body.appendChild(ta);
-                    ta.select();
-                    const ok = document.execCommand('copy');
-                    document.body.removeChild(ta);
-                    if (ok) markCopied();
-                } catch (e) {}
-            };
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(shareUrl).then(markCopied).catch(execCopy);
-            } else {
-                execCopy();
-            }
-            if (typeof gtag !== 'undefined') gtag('event', 'share', { method: 'url_copy', content_type: 'tarot_reading' });
-        });
-    }
-
-    switchTab(tabName) {
-        // Hide all tabs
-        document.querySelectorAll('.tab-content').forEach(tab => {
-            tab.classList.remove('active');
-        });
-        document.querySelectorAll('.tab-btn').forEach(btn => {
-            btn.classList.remove('active');
-        });
-
-        // Show selected tab
-        document.getElementById(tabName + '-tab').classList.add('active');
-        document.querySelector(`[data-tab="${tabName}"]`).classList.add('active');
-    }
-
-    toggleTheme() {
-        const html = document.documentElement;
-        const isDark = html.getAttribute('data-theme') !== 'light';
-        html.setAttribute('data-theme', isDark ? 'light' : 'dark');
-        localStorage.setItem('theme', isDark ? 'light' : 'dark');
-
-        // Update emoji
-        const btn = document.getElementById('theme-toggle');
-        btn.textContent = isDark ? '🌙' : '☀️';
-    }
-
-    toggleLanguageMenu() {
-        const menu = document.getElementById('lang-menu');
-        menu.classList.toggle('hidden');
-    }
-
-    async changeLanguage(lang) {
-        await i18n.setLanguage(lang);
-        this.toggleLanguageMenu();
-
-        // Update active indicator
-        document.querySelectorAll('.lang-option').forEach(opt => {
-            opt.classList.toggle('active', opt.dataset.lang === lang);
-        });
-        this.updateMonetizedLinks();
-    }
-
-    startReading(options = {}) {
-        this._fireEngagement();
-        // Check daily limit
-        if (this.dailyReadingUsed) {
-            if (options.silentIfUsed) {
-                this.track('daily_tarot_auto_start_blocked', {
-                    event_label: 'daily_limit'
-                });
-                return false;
-            }
-            this.showToast(i18n.t('reading.limitReached', 'Your daily reading is already saved. Explore a category or the card gallery for another perspective.'));
-            return false;
-        }
-
-        this.dailyReadingUsed = true;
-        this.saveState();
-        this.activeEntryMode = options.trigger || 'manual';
-        this.activeAutoDraw = Boolean(options.autoDraw);
-        this.track('tarot_start', {
-            event_label: this.activeEntryMode,
-            auto_draw: this.activeAutoDraw ? 'true' : 'false'
-        });
-        this.track('test_start', { app_name: 'daily-tarot', content_type: 'tarot_3card_spread' });
-
-        // Hide intro, show card drawing area
-        document.querySelector('.reading-intro').classList.add('hidden');
-        document.getElementById('card-area').classList.remove('hidden');
-        document.getElementById('reading-result').classList.add('hidden');
-
-        // Clear previous cards
-        this.currentCards = new Array(3).fill(null);
-
-        // Setup card back clicking
-        document.querySelectorAll('.card-back').forEach((cardBack, index) => {
-            cardBack.classList.remove('flipped');
-            cardBack.style.pointerEvents = 'auto';
-            cardBack.onclick = () => this.drawCard(index, cardBack);
-        });
-
-        if (this.activeAutoDraw) {
-            this.queueAutoDraw();
-        }
-
-        return true;
-    }
-
-    queueAutoDraw() {
-        const cardBacks = Array.from(document.querySelectorAll('.card-back'));
-        this.track('daily_tarot_auto_draw', {
-            event_label: 'queued',
-            card_count: cardBacks.length
-        });
-        cardBacks.forEach((cardBack, index) => {
-            window.setTimeout(() => {
-                if (!this.currentCards[index]) {
-                    this.drawCard(index, cardBack);
-                }
-            }, 500 + (index * 450));
-        });
-    }
-
-    async drawCard(position, cardBackEl) {
-        if (this.currentCards[position]) return;
-
-        // Disable clicking after card is drawn
-        cardBackEl.style.pointerEvents = 'none';
-
-        // Flip animation
-        cardBackEl.classList.add('flipped');
-
-        // Get random card
-        const card = getRandomTarotCard();
-        const isReversed = Math.random() > 0.5;
-
-        // Store card
-        this.currentCards[position] = {
-            position,
-            card,
-            reversed: isReversed
-        };
-        this.track('tarot_card_draw', {
-            event_label: `card_${position + 1}`,
-            direction: isReversed ? 'reversed' : 'upright',
-            entry_mode: this.activeEntryMode
-        });
-
-        // Display card on front
-        setTimeout(() => {
-            const cardDisplay = cardBackEl.nextElementSibling?.previousElementSibling ||
-                cardBackEl.parentElement.querySelector('.card-display');
-            if (cardDisplay) {
-                cardDisplay.textContent = card.emoji;
-            }
-        }, 300);
-
-        // When all 3 cards drawn, show results
-        if (this.currentCards.filter(Boolean).length === 3) {
-            setTimeout(() => this.displayReadingResult(), 500);
-        }
-    }
-
-    displayReadingResult() {
-        document.getElementById('card-area').classList.add('hidden');
-        document.getElementById('reading-result').classList.remove('hidden');
-
-        // Display each card's interpretation
-        let summaryMessages = [];
-        const drawnCards = this.currentCards.filter(Boolean);
-        drawnCards.forEach((cardData, index) => {
-            const card = cardData.card;
-            const direction = cardData.reversed ? 'reversed' : 'upright';
-            const meaning = this.cardMeaning(card, direction);
-            const cardName = this.localized(card.name, 'Tarot Card');
-
-            document.getElementById(`result-name-${index}`).textContent = cardName;
-            document.getElementById(`result-card-${index}`).textContent = card.emoji;
-            document.getElementById(`result-meaning-${index}`).textContent = meaning;
-            document.getElementById(`result-direction-${index}`).textContent =
-                cardData.reversed ? (i18n.t('reading.reversed') || '(Reversed)') : (i18n.t('reading.upright') || '(Upright)');
-
-            summaryMessages.push(`${cardName}: ${meaning}`);
-        });
-
-        // Generate summary message
-        const summaryText = this.generateSummaryMessage(summaryMessages);
-        document.getElementById('reading-summary').textContent = summaryText;
-
-        // Store for sharing
-        this.shareData = {
-            type: 'reading',
-            cards: drawnCards,
-            summary: summaryText
-        };
-
-        // Show social share buttons
-        this.showShareButtons();
-        this.track('result_view', {
-            event_label: this.activeEntryMode,
-            auto_draw: this.activeAutoDraw ? 'true' : 'false',
-            card_count: drawnCards.length
-        });
-        this.track('daily_tarot_result_view', {
-            event_label: this.activeEntryMode,
-            auto_draw: this.activeAutoDraw ? 'true' : 'false',
-            card_count: drawnCards.length
-        });
-        this.track('test_complete', { app_name: 'daily-tarot', result_type: '3card_spread' });
-    }
-
-    showShareButtons() {
-        const shareSection = document.getElementById('share-section');
-        if (shareSection) shareSection.style.display = 'flex';
-    }
-
-    generateSummaryMessage(meanings) {
-        const template = i18n.t('reading.summaryTemplate',
-            'Past: {past}\n\nPresent: {present}\n\nFuture: {future}\n\nYour day is filled with mystical messages. Reflect on the meaning of each card.'
-        );
-
-        return template
-            .replace('{past}', meanings[0])
-            .replace('{present}', meanings[1])
-            .replace('{future}', meanings[2]);
-    }
-
-    showDeepReading() {
-        const section = document.getElementById('premium-section');
-
-        if (section.classList.contains('hidden')) {
-            section.classList.remove('hidden');
-            this.generateDeepReading();
-            this.track('daily_tarot_reflection_view', { event_label: this.activeEntryMode });
-        } else {
-            section.classList.add('hidden');
-        }
-    }
-
-    generateDeepReading() {
-        if (!this.currentCards || this.currentCards.length !== 3) return;
-
-        const cards = this.currentCards.filter(Boolean).map(c => c.card);
-        const lang = this.currentLanguage();
-
-        // Generate deterministic reflection prompts from the selected cards.
-        const patterns = this.generatePatterns(cards, lang);
-        const guidance = this.generateGuidance(cards, lang);
-        const advice = this.generateAdvice(cards, lang);
-
-        document.getElementById('reflection-patterns').textContent = patterns;
-        document.getElementById('reflection-guidance').textContent = guidance;
-
-        const adviceList = document.getElementById('reflection-advice');
-        adviceList.innerHTML = '';
-        advice.forEach(item => {
-            const li = document.createElement('li');
-            li.textContent = item;
-            adviceList.appendChild(li);
-        });
-    }
-
-    generatePatterns(cards, lang) {
-        return i18n.t('deepReading.patterns',
-            'Analyzing the deep connections between the three cards, your current situation is in a process of change and growth. Your present decision is determining the direction of your future based on your past foundation.'
-        );
-    }
-
-    generateGuidance(cards, lang) {
-        return i18n.t('deepReading.guidance',
-            'Wise Guidance: Small actions in the present create big changes in the future. Trust your intuition without fear, embrace change, and live each moment consciously.'
-        );
-    }
-
-    generateAdvice(cards, lang) {
-        const defaultAdvice = [
-            'Meditate for 5 minutes every morning and listen to your inner voice',
-            'Face your fears but take one step at a time',
-            'Share your thoughts with trustworthy people and seek their advice'
-        ];
-        return i18n.t('deepReading.advice', defaultAdvice);
-    }
-
-    shareReading() {
-        if (!this.shareData) return;
-
-        const title = i18n.t('reading.yourReading', 'My Tarot Reading');
-        const text = this.shareData.summary.replace(/\n/g, ' ');
-        const url = this.getShareUrl();
-
-        if (navigator.share) {
-            navigator.share({ title, text, url }).catch(err =>
-                console.log('Share failed:', err)
-            );
-        } else {
-            // Fallback
-            const shareText = `${title}\n${text}\n${url}`;
-            this.copyWithToast(shareText, i18n.t('reading.copiedToClipboard', 'Copied to clipboard!'));
-        }
-    }
-
-    resetReading() {
-        this.currentCards = [];
-        this.activeEntryMode = 'manual';
-        this.activeAutoDraw = false;
-        this.shareData = null;
-        document.getElementById('card-area').classList.add('hidden');
-        document.getElementById('reading-result').classList.add('hidden');
-        document.getElementById('premium-section').classList.add('hidden');
-        document.querySelector('.reading-intro').classList.remove('hidden');
-        const shareSection = document.getElementById('share-section');
-        if (shareSection) shareSection.style.display = 'none';
-    }
-
-    selectCategory(category) {
-        this._fireEngagement();
-        this.selectedCategory = category;
-        const cards = getRandomTarotCards(3);
-
-        // Get category info - Use i18n for category names
-        const categoryInfo = {
-            love: { icon: '💕' },
-            money: { icon: '💰' },
-            health: { icon: '💪' },
-            personal: { icon: '🌟' }
-        };
-
-        const info = categoryInfo[category];
-        const lang = this.currentLanguage();
-        const categoryKey = `category.${category}`;
-        const categoryTitle = i18n.t(categoryKey, 'Category Reading');
-
-        document.querySelector('.category-selector').classList.add('hidden');
-        document.getElementById('category-result').classList.remove('hidden');
-        document.getElementById('category-icon').textContent = info.icon;
-        document.getElementById('category-title').textContent = categoryTitle;
-
-        // Display cards
-        cards.forEach((card, index) => {
-            const el = document.getElementById(`cat-card-${index}`);
-            el.innerHTML = `<div style="font-size: 2.5rem; text-align: center; margin-bottom: 0.5rem;">${card.emoji}</div><strong>${this.localized(card.name, 'Tarot Card')}</strong><p>${this.cardMeaning(card, 'upright')}</p>`;
-        });
-
-        // Generate interpretation
-        const interpretation = this.generateCategoryInterpretation(category, cards, lang);
-        document.getElementById('category-interpretation').textContent = interpretation;
-
-        this.shareData = {
-            type: 'category',
-            category,
-            cards,
-            interpretation
-        };
-    }
-
-    generateCategoryInterpretation(category, cards, lang) {
-        // Get category name from i18n
-        const categoryKey = `category.category${category.charAt(0).toUpperCase() + category.slice(1)}`;
-        const categoryName = i18n.t(categoryKey,
-            category === 'love' ? 'Love' :
-            category === 'money' ? 'Money' :
-            category === 'health' ? 'Health' : 'Personal'
-        );
-
-        const meanings = cards.map(c => this.cardMeaning(c, 'upright')).join(', ');
-        const guidanceLabel = i18n.t('reading.summary', 'Guidance');
-        return `${categoryName} ${guidanceLabel}: ${meanings}`;
-    }
-
-    shareCategory() {
-        if (!this.shareData) return;
-        const text = `${this.shareData.interpretation}\n\n${this.getShareUrl()}`;
-
-        if (navigator.share) {
-            navigator.share({ title: 'Tarot Reading', text }).catch(err =>
-                console.log('Share failed:', err)
-            );
-        } else {
-            this.copyWithToast(text, i18n.t('reading.copiedToClipboard', 'Copied to clipboard!'));
-        }
-    }
-
-    resetCategory() {
-        document.querySelector('.category-selector').classList.remove('hidden');
-        document.getElementById('category-result').classList.add('hidden');
-        this.selectedCategory = null;
-    }
-
-    populateGallery() {
-        const gallery = document.getElementById('gallery-grid');
-        gallery.innerHTML = '';
-
-        TAROT_CARDS.forEach(card => {
-            const cardEl = document.createElement('div');
-            cardEl.className = 'gallery-card';
-            cardEl.textContent = card.emoji;
-            cardEl.addEventListener('click', () => this.showCardDetail(card));
-            gallery.appendChild(cardEl);
-        });
-    }
-
-    showCardDetail(card) {
-        const lang = this.currentLanguage();
-        document.getElementById('card-detail').classList.remove('hidden');
-        document.getElementById('detail-card-display').textContent = card.emoji;
-        document.getElementById('detail-card-name').textContent = this.localized(card.name, 'Tarot Card');
-        document.getElementById('detail-meaning-upright').textContent = this.cardMeaning(card, 'upright');
-        document.getElementById('detail-meaning-reversed').textContent = this.cardMeaning(card, 'reversed');
-    }
-
-    closeCardDetail() {
-        document.getElementById('card-detail').classList.add('hidden');
-    }
-
-    getShareUrl() {
-        const lang = this.currentLanguage() || 'en';
-        return `https://dopabrain.com/daily-tarot/?lang=${encodeURIComponent(lang)}&utm_source=share`;
-    }
-
-    openAboutDetails() {
-        document.querySelectorAll('#about-tarot details').forEach((detailsEl) => {
-            detailsEl.open = true;
-        });
-    }
-
-    updateMonetizedLinks() {
-        const lang = this.currentLanguage() || 'en';
-        const stores = { de: 'www.amazon.de', fr: 'www.amazon.fr', es: 'www.amazon.es', ja: 'www.amazon.co.jp', ko: 'www.amazon.com' };
-        const host = stores[lang] || 'www.amazon.com';
-        const curatedMap = {
-            seventyEightDegrees: `https://${host}/dp/1578636655?tag=dopabrain-20`,
-            tarotForYourSelf: `https://${host}/dp/1578636795?tag=dopabrain-20`
-        };
-        document.querySelectorAll('#curated-resources-card .curated-item').forEach((link) => {
-            const key = link.getAttribute('data-curated-key');
-            if (curatedMap[key]) link.setAttribute('href', curatedMap[key]);
-            if (!link.dataset.trackedCurated) {
-                link.dataset.trackedCurated = 'true';
-                link.addEventListener('click', () => {
-                    const currentLang = this.currentLanguage() || lang;
-                    const dest = link.getAttribute('href');
-                    if (typeof gtag === 'function') {
-                        gtag('event', 'curated_resource_click', {
-                            app_name: 'daily-tarot',
-                            resource_key: key,
-                            content_locale: currentLang,
-                            cta_surface: 'curated_resources'
-                        });
-                        gtag('event', 'content_cta_click', {
-                            cta_type: 'curated_book',
-                            destination: dest,
-                            source: 'daily_tarot'
-                        });
-                    }
-                });
-            }
-        });
-        document.querySelectorAll('.related-tests a.related-tests__card').forEach((link) => {
-            const rawHref = link.getAttribute('href') || '';
-            const basePath = rawHref.split('?')[0];
-            if (basePath.startsWith('/')) {
-                link.setAttribute('href', `${basePath}?lang=${encodeURIComponent(lang)}&source=daily_tarot_result`);
-            }
-            if (!link.dataset.trackedRelated) {
-                link.dataset.trackedRelated = 'true';
-                link.addEventListener('click', () => {
-                    if (typeof gtag === 'function') {
-                        gtag('event', 'content_cta_click', {
-                            cta_surface: 'daily_tarot_related',
-                            destination: link.getAttribute('href'),
-                            source: 'daily_tarot_result',
-                            lang: this.currentLanguage() || lang
-                        });
-                    }
-                });
-            }
-        });
-    }
-
-    downloadStoryCard() {
-        const cards = (this.currentCards || []).filter(Boolean);
-        if (cards.length === 0) return;
-        const canvas = document.createElement('canvas');
-        canvas.width = 1080;
-        canvas.height = 1920;
-        const ctx = canvas.getContext('2d');
-        const grad = ctx.createLinearGradient(0, 0, 1080, 1920);
-        grad.addColorStop(0, '#140b24');
-        grad.addColorStop(0.55, '#2b1447');
-        grad.addColorStop(1, '#0f0a1c');
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, 1080, 1920);
-        ctx.fillStyle = 'rgba(232, 197, 71, 0.14)';
-        ctx.beginPath();
-        ctx.arc(540, 560, 340, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillStyle = '#e8c547';
-        ctx.font = 'bold 34px sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillText('DOPABRAIN · DAILY TAROT SPREAD', 540, 210);
-        cards.forEach((item, idx) => {
-            const cx = 240 + (idx * 300);
-            ctx.font = '120px sans-serif';
-            ctx.fillText(item.card.emoji || '🔮', cx, 560);
-            ctx.fillStyle = '#ffffff';
-            ctx.font = 'bold 30px sans-serif';
-            ctx.fillText(this.localized(item.card.name, 'Tarot'), cx, 660);
-        });
-        ctx.fillStyle = '#e2d9f3';
-        ctx.font = '32px sans-serif';
-        const summary = (this.shareData?.summary || '').replace(/\s+/g, ' ').trim();
-        const words = summary.split(' ');
-        let line = '', y = 840;
-        for (const word of words) {
-            const test = line ? `${line} ${word}` : word;
-            if (ctx.measureText(test).width > 860 && line) {
-                ctx.fillText(line, 540, y);
-                line = word;
-                y += 48;
-                if (y > 1520) break;
-            } else {
-                line = test;
-            }
-        }
-        if (line && y <= 1560) ctx.fillText(line, 540, y);
-        ctx.fillStyle = '#a78bfa';
-        ctx.font = 'bold 30px sans-serif';
-        ctx.fillText('dopabrain.com/daily-tarot/', 540, 1760);
-        try {
-            const link = document.createElement('a');
-            link.download = 'daily-tarot-reading.png';
-            link.href = canvas.toDataURL('image/png');
-            link.click();
-        } catch (e) {}
-        this.track('save_image', {
-            app_name: 'daily-tarot',
-            result_type: '3card_spread',
-            save_surface: 'result_story_1080x1920'
-        });
-    }
-
-    showToast(msg) {
-        let toast = document.getElementById('tarot-toast');
-        if (!toast) {
-            toast = document.createElement('div');
-            toast.id = 'tarot-toast';
-            toast.setAttribute('role', 'status');
-            toast.setAttribute('aria-live', 'polite');
-            toast.style.cssText = 'position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1f1638;color:#fff;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,0.2);box-shadow:0 8px 24px rgba(0,0,0,0.4);z-index:9999;font-size:14px;opacity:0;transition:opacity 0.2s;pointer-events:none;max-width:90vw;text-align:center;';
-            document.body.appendChild(toast);
-        }
-        toast.textContent = msg;
-        toast.style.opacity = '1';
-        clearTimeout(toast._timer);
-        toast._timer = setTimeout(() => { toast.style.opacity = '0'; }, 2600);
-    }
-
-    copyWithToast(text, successMsg) {
-        const execCopy = () => {
-            try {
-                const ta = document.createElement('textarea');
-                ta.value = text;
-                ta.setAttribute('readonly', '');
-                ta.style.position = 'fixed';
-                ta.style.opacity = '0';
-                document.body.appendChild(ta);
-                ta.select();
-                const ok = document.execCommand('copy');
-                document.body.removeChild(ta);
-                if (ok) this.showToast(successMsg);
-            } catch (e) {}
-        };
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(() => this.showToast(successMsg)).catch(execCopy);
-        } else {
-            execCopy();
-        }
-    }
-
-}
-
-// Initialize app when DOM is ready
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-        const app = new DailyTarotApp();
-        app.init().catch(error => {
-            console.error('Failed to initialize app:', error);
-        });
+// Daily tarot. The drawn cards are kept in this browser only: they are not in the address or in any event.
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const ART = window.TAROT_ART, NUMBERS = window.TAROT_NUMBERS, MOODS = window.TAROT_MOODS;
+  const STORAGE_KEY = "daily_tarot_v3";
+  const t = key => i18n.t(key);
+  const touch = () => matchMedia("(pointer: coarse)").matches;
+
+  const sent = new Set();
+  function track(name, detail = {}) {
+    if (sent.has(name) || typeof gtag !== "function") return;
+    sent.add(name);
+    gtag("event", name, { event_category: "daily_tarot", app_name: "daily-tarot", ...detail });
+  }
+
+  // State: today's three cards, how many are face up, and every card seen so far.
+  const today = () => new Date().toLocaleDateString("sv");
+  const validCard = card => card && Number.isInteger(card.c) && card.c >= 0 && card.c < ART.length;
+  let met = new Set();
+  let cards = [];
+  let open = [false, false, false];
+  function load() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      met = new Set((saved.met || []).filter(c => validCard({ c })));
+      if (saved.day === today() && saved.cards?.length === 3 && saved.cards.every(validCard)) {
+        cards = saved.cards;
+        open = [true, true, true];
+      }
+    } catch (_) { /* storage is off or damaged: start with a new deck */ }
+  }
+  function store() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ day: today(), cards, met: [...met] })); } catch (_) { /* storage is off */ }
+  }
+  function randomInt(max) {
+    const limit = 0x100000000 - (0x100000000 % max);
+    const box = new Uint32Array(1);
+    do crypto.getRandomValues(box); while (box[0] >= limit);
+    return box[0] % max;
+  }
+  function deal() {
+    const deck = ART.map((_, i) => i);
+    cards = Array.from({ length: 3 }, () => ({ c: deck.splice(randomInt(deck.length), 1)[0], r: randomInt(3) === 0 }));
+    open = [false, false, false];
+  }
+
+  const picture = (index, reversed) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#12291F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"${reversed ? ' class="rev"' : ""} aria-hidden="true">${ART[index]}</svg>`;
+  const BACK = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 150" aria-hidden="true"><rect x="7" y="7" width="86" height="136" fill="none" stroke="#D9A941" stroke-width="2.5"/><g fill="#D9A941"><path d="M50 40l7 24 22-12-12 23 24 0-24 7 12 22-22-12-7 24-7-24-22 12 12-22-24-7 24 0-12-23 22 12z"/></g><circle cx="50" cy="78" r="9" fill="#8F3B26"/><g fill="#D9A941"><circle cx="19" cy="19" r="4"/><circle cx="81" cy="19" r="4"/><circle cx="19" cy="131" r="4"/><circle cx="81" cy="131" r="4"/></g></svg>';
+  function face(card, small) {
+    const box = document.createElement("span");
+    box.className = `dt-face${small ? " small" : ""}`;
+    box.innerHTML = `<i>${NUMBERS[card.c]}</i>${picture(card.c, card.r)}<b></b>`;
+    box.querySelector("b").textContent = t("cards")[card.c].n;
+    return box;
+  }
+  const element = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    node.textContent = text;
+    return node;
+  };
+  const side = card => t(card.r ? "reversed" : "upright");
+
+  function renderSpread() {
+    cards.forEach((card, i) => {
+      const button = $(`card-back-${i}`);
+      button.classList.toggle("open", open[i]);
+      button.disabled = open[i];
+      if (open[i]) button.replaceChildren(face(card));
+      else button.innerHTML = BACK;
+      button.setAttribute("aria-label", open[i] ? `${t("spots")[i]}: ${t("cards")[card.c].n}, ${side(card)}` : `${t("app.lead")} ${i + 1} / 3`);
     });
-} else {
-    const app = new DailyTarotApp();
-    app.init().catch(error => {
-        console.error('Failed to initialize app:', error);
+    const done = open.every(Boolean);
+    $("lead").textContent = t(done ? "app.result" : "app.lead");
+  }
+  function reading(i) {
+    const card = cards[i];
+    const text = t("cards")[card.c];
+    const box = document.createElement("article");
+    box.className = "dt-reading";
+    const body = document.createElement("div");
+    body.append(element("p", "dt-spot", `${t("spots")[i]} · ${side(card)}`), element("h2", "", text.k), element("p", "", card.r ? text.d : text.u));
+    box.append(face(card, true), body);
+    return box;
+  }
+  function renderReadings() {
+    $("readings").replaceChildren(...[0, 1, 2].filter(i => open[i]).map(reading));
+  }
+  // The day's theme comes from the kind of card that appears at least twice.
+  function theme() {
+    const moods = cards.map(card => MOODS[card.c]);
+    const main = moods.find((mood, i) => moods.indexOf(mood) !== i);
+    return t("themes")[main === undefined ? 4 : main];
+  }
+  function renderResult() {
+    const done = open.every(Boolean);
+    $("reading-result").hidden = !done;
+    $("books").hidden = !done;
+    if (!done) return;
+    $("themeTitle").textContent = theme().t;
+    $("themeText").textContent = theme().x;
+    $("met").textContent = t("app.met").replace("{n}", met.size);
+  }
+  function render() {
+    renderSpread();
+    renderReadings();
+    renderResult();
+    renderGallery();
+  }
+  function flip(i) {
+    if (open[i]) return;
+    track("tarot_start");
+    track("test_start");
+    open[i] = true;
+    met.add(cards[i].c);
+    renderSpread();
+    $("readings").append(reading(i));
+    if (!open.every(Boolean)) return;
+    store();
+    renderReadings();
+    renderResult();
+    renderGallery();
+    track("daily_tarot_result_view");
+    track("result_view");
+    track("test_complete");
+  }
+
+  // All 22 cards
+  function renderGallery() {
+    $("gallery").replaceChildren(...ART.map((_, c) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.classList.toggle("met", met.has(c));
+      button.append(face({ c }, true));
+      button.addEventListener("click", () => showCard(c));
+      return button;
+    }));
+  }
+  function showCard(c) {
+    const text = t("cards")[c];
+    $("cardFace").replaceChildren(face({ c }));
+    $("cardName").textContent = text.n;
+    $("cardKey").textContent = text.k;
+    $("cardUp").textContent = text.u;
+    $("cardDown").textContent = text.d;
+    $("cardDialog").showModal();
+    track("tarot_card_open");
+  }
+
+  // Share and picture
+  const names = () => cards.map(card => t("cards")[card.c].n).join(/^(zh|ja)$/.test(i18n.currentLang) ? "、" : ", ");
+  async function share() {
+    const url = new URL("https://dopabrain.com/daily-tarot/");
+    url.searchParams.set("lang", i18n.currentLang);
+    const data = { title: t("app.title"), text: t("share.text").replace("{c}", names()), url: url.href };
+    const copy = async () => { await navigator.clipboard.writeText(`${data.text} ${data.url}`); return t("share.copied"); };
+    const native = async () => { await navigator.share(data); return ""; };
+    for (const way of touch() ? [native, copy] : [copy, native]) {
+      try {
+        $("feedback").textContent = await way();
+        track("share");
+        return;
+      } catch (error) {
+        if (error?.name === "AbortError") return;
+      }
+    }
+    $("feedback").textContent = t("share.error");
+  }
+  function wrap(x, text, width) {
+    const parts = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) ? [...text] : text.split(/(?<= )/);
+    const lines = [""];
+    parts.forEach(part => {
+      const line = lines[lines.length - 1] + part;
+      if (x.measureText(line.trimEnd()).width > width && lines[lines.length - 1] && !/^[、。，！？!?.]$/.test(part)) lines.push(part);
+      else lines[lines.length - 1] = line;
     });
-}
+    return lines.map(line => line.trim());
+  }
+  async function savePicture() {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const x = canvas.getContext("2d");
+    const serif = getComputedStyle($("title")).fontFamily;
+    const fit = (text, size, y, left = 540, width = 940) => {
+      do { x.font = `800 ${size}px ${serif}`; size -= 2; } while (x.measureText(text).width > width && size > 20);
+      x.fillText(text, left, y, width);
+    };
+    x.fillStyle = "#2C1420";
+    x.fillRect(0, 0, 1080, 1350);
+    x.strokeStyle = "#D9A941";
+    x.lineWidth = 4;
+    x.strokeRect(34, 34, 1012, 1282);
+    x.strokeRect(46, 46, 988, 1258);
+    x.textAlign = "center";
+    x.fillStyle = "#D9A941";
+    fit(t("app.result"), 46, 130);
+    x.fillStyle = "#F7EFDC";
+    fit(theme().t, 72, 220);
+    for (let i = 0; i < 3; i += 1) {
+      const card = cards[i], text = t("cards")[card.c], middle = 220 + i * 320, left = middle - 145;
+      x.fillStyle = "#F2E8D0";
+      x.fillRect(left, 280, 290, 430);
+      x.strokeStyle = "#D9A941";
+      x.lineWidth = 5;
+      x.strokeRect(left + 12, 292, 266, 406);
+      const image = new Image();
+      image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(picture(card.c).replace("<svg ", '<svg width="210" height="210" '))}`;
+      await image.decode();
+      x.save();
+      x.translate(middle, 490);
+      if (card.r) x.rotate(Math.PI);
+      x.drawImage(image, -105, -105, 210, 210);
+      x.restore();
+      x.fillStyle = "#12291F";
+      fit(NUMBERS[card.c], 34, 344, middle, 240);
+      fit(text.n, 36, 670, middle, 244);
+      x.fillStyle = "#D9A941";
+      x.font = "700 28px system-ui, sans-serif";
+      x.fillText(t("spots")[i], middle, 766, 290);
+      x.fillStyle = "#F7EFDC";
+      x.font = "700 32px system-ui, sans-serif";
+      wrap(x, text.k, 280).slice(0, 3).forEach((line, row) => x.fillText(line, middle, 816 + row * 42, 290));
+    }
+    x.font = "400 40px system-ui, sans-serif";
+    wrap(x, theme().x, 880).slice(0, 5).forEach((line, row) => x.fillText(line, 540, 1010 + row * 58, 900));
+    x.fillStyle = "#D9A941";
+    x.font = "700 30px system-ui, sans-serif";
+    x.fillText("dopabrain.com/daily-tarot", 540, 1270);
+    const url = canvas.toDataURL("image/png");
+    track("save_image");
+    if (!touch()) {
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "daily-tarot.png";
+      link.click();
+      return;
+    }
+    $("picture").src = url;
+    $("picture").alt = names();
+    $("pictureDialog").showModal();
+  }
+
+  // Links
+  const SHOPS = { de: "www.amazon.de", fr: "www.amazon.fr", es: "www.amazon.es", ja: "www.amazon.co.jp" };
+  const BOOKS = { seventyEightDegrees: "1578636655", tarotForYourSelf: "1578636795" };
+  function syncLanguage() {
+    document.querySelectorAll('a[href^="/"]').forEach(link => {
+      const url = new URL(link.getAttribute("href"), location.origin);
+      url.searchParams.set("lang", i18n.currentLang);
+      link.setAttribute("href", url.pathname + url.search);
+    });
+    document.querySelectorAll(".curated-item").forEach(link => {
+      link.href = `https://${SHOPS[i18n.currentLang] || "www.amazon.com"}/dp/${BOOKS[link.dataset.curatedKey]}?tag=dopabrain-20`;
+    });
+    $("feedback").textContent = "";
+    render();
+  }
+
+  // Theme and language
+  const root = document.documentElement;
+  const themeIcon = () => { $("themeToggle").textContent = root.dataset.theme === "light" ? "🌙" : "☀️"; };
+  themeIcon();
+  $("themeToggle").addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (_) { /* storage is off */ }
+    themeIcon();
+  });
+  const menu = $("langMenu");
+  const openMenu = show => { menu.hidden = !show; $("langBtn").setAttribute("aria-expanded", String(show)); };
+  $("langBtn").addEventListener("click", () => openMenu(menu.hidden));
+  document.addEventListener("click", event => { if (!event.target.closest(".dt-lang")) openMenu(false); });
+  document.addEventListener("keydown", event => { if (event.key === "Escape" && !menu.hidden) { openMenu(false); $("langBtn").focus(); } });
+  menu.querySelectorAll("button").forEach(button => button.addEventListener("click", async () => {
+    await i18n.setLanguage(button.dataset.lang);
+    openMenu(false);
+    $("langBtn").focus();
+    syncLanguage();
+  }));
+
+  [0, 1, 2].forEach(i => $(`card-back-${i}`).addEventListener("click", () => flip(i)));
+  $("shareBtn").addEventListener("click", share);
+  $("saveBtn").addEventListener("click", () => savePicture().catch(error => console.warn("picture", error)));
+  $("againBtn").addEventListener("click", () => {
+    deal();
+    render();
+    window.scrollTo(0, 0);
+    $("title").focus({ preventScroll: true });
+    track("test_retry");
+  });
+  document.querySelectorAll("[data-close]").forEach(button => button.addEventListener("click", () => button.closest("dialog").close()));
+  document.querySelectorAll("[data-related]").forEach(link => link.addEventListener("click", () => track("content_cta_click", { cta_surface: "daily_tarot_related", destination: link.pathname })));
+  document.querySelectorAll(".curated-item").forEach(link => link.addEventListener("click", () => track("curated_resource_click", { resource_key: link.dataset.curatedKey })));
+
+  load();
+  if (!cards.length) deal();
+  i18n.init().then(syncLanguage).catch(error => console.warn("i18n", error)).finally(() => $("app-loader").remove());
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+})();

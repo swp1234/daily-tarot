@@ -1,147 +1,219 @@
 {
-  "app": {
-    "skipLink": "Lewati ke konten utama",
-    "loading": "Memuat..."
+ "meta": {
+  "title": "Tarot Harian | DopaBrain",
+  "description": "Tiga kartu dari 22 Arkana Mayor. Gratis di browser, tanpa mendaftar."
+ },
+ "app": {
+  "title": "Tarot Harian",
+  "lead": "Ketuk tiga kartu yang kamu suka.",
+  "result": "Tiga kartumu hari ini",
+  "again": "Ambil lagi",
+  "saved": "Kartu hari ini tersimpan di peramban ini. Kembali besok untuk kartu baru.",
+  "met": "Sejauh ini kamu sudah bertemu {n} dari 22 kartu."
+ },
+ "spots": [
+  "Masa Lalu",
+  "Masa Kini",
+  "Masa Depan"
+ ],
+ "upright": "Posisi Tegak",
+ "reversed": "Posisi Terbalik",
+ "themes": [
+  {
+   "t": "Hari untuk bergerak",
+   "x": "Sebagian besar kartumu tentang memulai dan maju. Mulai satu hal yang kamu tunda."
   },
-  "header": {
-    "title": "🔮 Bacaan Tarot Harian",
-    "tagline": "Temukan takdir Anda dengan 22 kartu Arcana Besar"
+  {
+   "t": "Hari untuk peduli",
+   "x": "Sebagian besar kartumu tentang merawat dan berbagi. Hubungi dulu seseorang yang ingin kamu beri terima kasih."
   },
-  "tabs": {
-    "reading": "🃏 Bacaan Harian",
-    "category": "💕 Kategori",
-    "gallery": "📖 Galeri"
+  {
+   "t": "Hari untuk berpikir",
+   "x": "Sebagian besar kartumu tentang berhenti dan melihat baik-baik. Keputusan besar boleh dipikirkan sekali lagi."
   },
-  "reading": {
-    "title": "Bacaan Tarot Harian",
-    "hint": "Fokus pada pertanyaan Anda dan tarik tiga kartu: Masa Lalu, Masa Kini, Masa Depan",
-    "freeDaily": "1 bacaan gratis per hari",
-    "startBtn": "Mulai Membaca",
-    "drawCards": "Tarik Kartu Anda",
-    "clickCard": "Klik kartu untuk mengungkapnya",
-    "past": "Masa Lalu",
-    "present": "Masa Kini",
-    "future": "Masa Depan",
-    "yourReading": "Bacaan Anda",
-    "summary": "Pesan Hari Ini",
-    "share": "Bagikan",
-    "newReading": "Bacaan Baru",
-    "limitReached": "Bacaan harian Anda sudah tersimpan. Jelajahi kategori atau galeri kartu untuk sudut pandang lain.",
-    "copiedToClipboard": "Disalin ke papan klip!",
-    "summaryTemplate": "Masa lalu: {past}\n\nMasa kini: {present}\n\nMasa depan: {future}\n\nHari Anda penuh dengan pesan mistis. Renungkan makna setiap kartu.",
-    "reversed": "(Terbalik)",
-    "upright": "(Tegak)",
-    "availableToday": "✓ Tersedia hari ini"
+  {
+   "t": "Hari perubahan",
+   "x": "Sebagian besar kartumu tentang akhir dan perubahan. Pilih satu hal yang bisa kamu lepaskan."
   },
-  "category": {
-    "title": "Pilih Fokus",
-    "hint": "Dapatkan bacaan yang ditargetkan untuk area kehidupan tertentu",
-    "love": "💕 Cinta dan Hubungan",
-    "money": "💰 Uang dan Karir",
-    "health": "💪 Kesehatan dan Kesejahteraan",
-    "personal": "🌟 Pertumbuhan Pribadi",
-    "share": "Bagikan",
-    "newReading": "Bacaan Baru",
-    "categoryLove": "Cinta",
-    "categoryMoney": "Uang",
-    "categoryHealth": "Kesehatan",
-    "categoryPersonal": "Pribadi"
-  },
-  "gallery": {
-    "title": "Galeri Tarot",
-    "subtitle": "Semua 22 Arcana Besar",
-    "upright": "Posisi Tegak",
-    "reversed": "Posisi Terbalik"
-  },
-  "deepReading": {
-    "patterns": "Menganalisis koneksi mendalam antara tiga kartu, situasi Anda saat ini berada dalam proses perubahan dan pertumbuhan. Keputusan Anda saat ini menentukan arah masa depan Anda berdasarkan fondasi masa lalu Anda.",
-    "guidance": "Panduan Bijak: Tindakan kecil di masa kini menciptakan perubahan besar di masa depan. Percayai intuisi Anda tanpa takut, terima perubahan, dan hidup setiap saat dengan sadar.",
-    "advice": [
-      "Bermeditasi selama 5 menit setiap pagi dan dengarkan suara batin Anda",
-      "Hadapi ketakutan Anda tetapi ambil satu langkah pada satu waktu",
-      "Bagikan pemikiran Anda dengan orang-orang terpercaya dan minta saran mereka"
-    ]
-  },
-  "premium": {
-    "badge": "✨ Refleksi lebih dalam",
-    "title": "Refleksi tarot terpandu",
-    "deepReading": "Refleksi lebih dalam",
-    "patterns": "Pola dan Wawasan",
-    "guidance": "Panduan",
-    "advice": "Item Tindakan"
-  },
-  "recommendations": {
-    "title": "Anda juga mungkin menyukai"
-  },
-  "relatedTests": {
-    "title": "Tes Terkait",
-    "numerology": "Numerologi",
-    "zodiacMatch": "Kecocokan Zodiak",
-    "fortuneCookie": "Kue Keberuntungan",
-    "auraReading": "Pembacaan Aura",
-    "futureSelf": "Diri Masa Depan"
-  },
-  "game": {
-    "back": "Kembali ke DopaBrain"
-  },
-  "share": {
-    "copied": "✅ Disalin!",
-    "copyUrl": "📋 Salin URL",
-    "downloadCard": "Simpan Kartu Hasil"
-  },
-  "error": {
-    "storage": "Beberapa fitur mungkin terbatas dalam mode privat.",
-    "data": "Kesalahan memuat data. Silakan muat ulang.",
-    "canvas": "Masalah rendering grafis. Silakan coba lagi.",
-    "audio": "Audio tidak tersedia. Anda dapat melanjutkan.",
-    "network": "Periksa koneksi Anda dan coba lagi.",
-    "general": "Terjadi kesalahan. Muat ulang atau coba lagi."
-  },
-  "engage": {
-    "cta": "Tarik kartumu sekarang",
-    "result1": "Bintang -- Harapan & Inspirasi",
-    "result2": "Bulan -- Misteri & Intuisi",
-    "result3": "Matahari -- Kebahagiaan & Kesuksesan",
-    "result4": "Menara -- Transformasi & Kebangkitan"
-  },
-  "about": {
-    "whatIsTitle": "Apa itu Pembacaan Tarot Harian?",
-    "whatIsDesc": "Pembacaan tarot harian adalah praktik menarik kartu tarot setiap hari untuk panduan dan refleksi diri. Spread 3 kartu dari 22 Major Arcana mengungkap pengaruh masa lalu, saat ini, dan masa depan.",
-    "whatIs1": "22 kartu Major Arcana dengan makna tegak dan terbalik",
-    "whatIs2": "Spread 3 kartu: Masa Lalu, Saat Ini, Masa Depan",
-    "whatIs3": "Pertanyaan terpandu untuk melihat kartu lebih dekat",
-    "guideTitle": "Cara Membaca Kartu Tarot",
-    "guideDesc": "Pembacaan tarot adalah praktik kuno menggunakan kartu simbolis untuk introspeksi. Setiap kartu memiliki simbolisme unik.",
-    "guide1": "Fokus pada pertanyaan spesifik sebelum menarik",
-    "guide2": "Kartu tegak: energi aktif; terbalik: refleksi",
-    "guide3": "Posisi kartu menambah konteks pada makna",
-    "guide4": "Satu pembacaan harian direkomendasikan untuk hasil terbaik"
-  },
-  "faq": {
-    "faqTitle": "Pertanyaan yang Sering Diajukan (FAQ)",
-    "q1Title": "Apa itu pembacaan tarot harian?",
-    "q1Desc": "Pembacaan tarot harian adalah praktik refleksi diri dan bimbingan batin setiap hari. Alat gratis ini menggunakan tebaran 3 kartu (masa lalu, masa kini, masa depan) dari 22 Major Arcana.",
-    "q2Title": "Bagaimana cara menafsirkan kartu tarot?",
-    "q2Desc": "Setiap kartu memiliki makna tegak dan terbalik. Posisi kartu juga penting: masa lalu, situasi sekarang, dan arah masa depan. Percayalah pada intuisi Anda saat membaca pesan kartu.",
-    "q3Title": "Apakah ramalan tarot itu akurat?",
-    "q3Desc": "Tarot adalah alat introspeksi dan kesadaran diri, bukan ramalan masa depan yang kaku. Kartu bertindak sebagai cermin bagi pikiran bawah sadar Anda.",
-    "q4Title": "Seberapa sering saya harus membaca tarot?",
-    "q4Desc": "Disarankan satu kali pembacaan per hari agar tetap fokus dan tidak kelebihan informasi. Satu tebaran harian membantu Anda merenungkan maknanya sepanjang hari.",
-    "q5Title": "Apa perbedaan antara Major dan Minor Arcana?",
-    "q5Desc": "Major Arcana terdiri dari 22 kartu yang melambangkan tema besar kehidupan dan pelajaran spiritual (The Fool, The Lovers, The World). Minor Arcana berisi 56 kartu peristiwa harian. Aplikasi ini berfokus pada 22 Major Arcana."
-  },
-  "curated": {
-    "title": "Buku Pilihan untuk Memahami Simbol Tarot",
-    "subtitle": "Panduan klasik untuk mendalami simbol arkana, intuisi, dan refleksi harian.",
-    "book1Title": "Seventy-Eight Degrees of Wisdom — Rachel Pollack",
-    "book1Desc": "Buku rujukan klasik tentang makna simbolik Arkana Mayor dan wawasan psikologis",
-    "book2Title": "Tarot for Your Self — Mary K. Greer",
-    "book2Desc": "Buku latihan terstruktur berisi tebaran kartu dan panduan jurnal harian",
-    "cta": "Lihat Buku",
-    "disclosure": "Pengungkapan afiliasi: Sebagai Amazon Associate, DopaBrain dapat memperoleh komisi dari pembelian yang memenuhi syarat."
-  },
-  "head": {
-    "title": "Bacaan Tarot Harian | DopaBrain",
-    "description": "Tiga kartu dari 22 Arkana Mayor. Gratis di browser, tanpa mendaftar."
+  {
+   "t": "Hari dengan perasaan campur",
+   "x": "Tiga kartumu bercerita hal yang berbeda. Baca lagi kartu yang pertama menarik matamu."
   }
+ ],
+ "cards": [
+  {
+   "n": "Si Bodoh",
+   "k": "Awal yang baru",
+   "u": "Kamu bisa mengambil langkah pertama sebelum rencananya lengkap. Hati yang ringan membantu hari ini.",
+   "d": "Lihat sekali lagi apa ada yang terlewat karena buru-buru. Berhenti sejenak juga persiapan."
+  },
+  {
+   "n": "Pesulap",
+   "k": "Kekuatan memulai",
+   "u": "Yang kamu butuhkan sudah ada di tangan. Mulai dari yang ada.",
+   "d": "Terlalu banyak pilihan bikin kamu terpencar. Pilih satu saja."
+  },
+  {
+   "n": "Pendeta Wanita",
+   "k": "Intuisi yang tenang",
+   "u": "Tidak perlu buru-buru menjawab. Ada pikiran yang baru terdengar saat sunyi.",
+   "d": "Suara orang lain mungkin menutupi suaramu. Ambil sedikit jarak."
+  },
+  {
+   "n": "Permaisuri",
+   "k": "Perhatian yang hangat",
+   "u": "Yang kamu rawat sedang tumbuh. Merawat diri juga termasuk.",
+   "d": "Apa kamu lupa bagianmu karena mengurus orang lain? Hari ini mulai dari dirimu."
+  },
+  {
+   "n": "Kaisar",
+   "k": "Aturan yang kokoh",
+   "u": "Aturan yang jelas membuat segalanya lebih mudah. Hari ini ikuti urutanmu sendiri.",
+   "d": "Pisahkan yang harus dijaga dari sekadar keras kepala. Longgar sedikit tidak akan merusak apa pun."
+  },
+  {
+   "n": "Pendeta Agung",
+   "k": "Nasihat yang bisa dipercaya",
+   "u": "Orang yang sudah melewati jalan ini bisa membantu. Bertanya juga keahlian.",
+   "d": "Cara semua orang mungkin tidak cocok untukmu. Caramu sendiri juga boleh."
+  },
+  {
+   "n": "Sepasang Kekasih",
+   "k": "Pilihan hati",
+   "u": "Arah hatimu makin jelas. Pilihan yang jujur membuat hubungan lebih ringan.",
+   "d": "Mau dua-duanya dan bingung? Tanya dulu apa yang ingin kamu jaga."
+  },
+  {
+   "n": "Kereta Perang",
+   "k": "Bergerak maju",
+   "u": "Arahnya sudah ada, jadi jalanlah. Kecepatan datang pelan-pelan.",
+   "d": "Kalau buru-buru, belokan bisa terlewat. Cek arahnya dulu."
+  },
+  {
+   "n": "Kekuatan",
+   "k": "Keberanian yang lembut",
+   "u": "Kamu tidak perlu mendorong keras. Tetap tenang adalah keberanian hari ini.",
+   "d": "Di hari yang lelah kamu tidak harus kuat. Istirahat juga pemulihan."
+  },
+  {
+   "n": "Pertapa",
+   "k": "Waktu sendiri",
+   "u": "Mundur selangkah membuatmu melihat lebih banyak. Waktu sendiri mendekatkan jawaban.",
+   "d": "Kalau sudah terlalu lama memikirkannya sendiri, ceritakan ke seseorang."
+  },
+  {
+   "n": "Roda Keberuntungan",
+   "k": "Arus yang berubah",
+   "u": "Keadaan sedang bergeser. Pegang bagian yang bisa kamu ubah.",
+   "d": "Hari yang kusut hanya satu bagian roda. Bagian berikutnya akan datang."
+  },
+  {
+   "n": "Keadilan",
+   "k": "Penilaian yang adil",
+   "u": "Pisahkan fakta dari perasaan, jalannya akan terlihat. Pilihan yang adil bertahan lama.",
+   "d": "Mungkin kamu baru mendengar satu sisi. Lihat juga sisi lainnya."
+  },
+  {
+   "n": "Orang yang Digantung",
+   "k": "Sudut pandang lain",
+   "u": "Kelihatannya berhenti, padahal cara pandangmu sedang berubah. Coba pikirkan terbalik.",
+   "d": "Kalau sudah lama menunggu, letakkan yang bisa kamu lepaskan."
+  },
+  {
+   "n": "Kematian",
+   "k": "Akhir dan perubahan",
+   "u": "Akhir membuka bab berikutnya. Beres-beres memberi tempat untuk yang baru.",
+   "d": "Apa kamu masih memegang yang sudah selesai? Kamu bisa melepasnya sedikit demi sedikit."
+  },
+  {
+   "n": "Pengendalian Diri",
+   "k": "Takaran yang pas",
+   "u": "Campur sedikit demi sedikit dan kamu akan menemukan titik yang pas. Tidak berlebihan adalah keahlian hari ini.",
+   "d": "Kalau condong ke satu sisi, kurangi satu hal saja."
+  },
+  {
+   "n": "Iblis",
+   "k": "Godaan yang akrab",
+   "u": "Sadari kebiasaan yang selalu menarik tanganmu. Kalau sudah terlihat, kamu bisa memilih.",
+   "d": "Kamu pelan-pelan lepas dari sesuatu. Kamu melakukannya dengan baik."
+  },
+  {
+   "n": "Menara",
+   "k": "Kesadaran mendadak",
+   "u": "Tidak sesuai dugaan, tapi ada yang jadi terlihat. Yang dibangun lagi akan lebih kuat.",
+   "d": "Menunda perubahan besar? Mulai dari yang kecil supaya guncangannya lebih ringan."
+  },
+  {
+   "n": "Bintang",
+   "k": "Harapan yang tenang",
+   "u": "Cahaya kecil menunjukkan arah. Ucapkan keinginanmu dengan suara keras.",
+   "d": "Kalau harapan memudar, buat satu tujuan yang sangat kecil."
+  },
+  {
+   "n": "Bulan",
+   "k": "Pikiran yang samar",
+   "u": "Tidak apa-apa belum melihat semuanya. Pelan-pelan saja sampai yakin.",
+   "d": "Kabut mulai hilang. Ukur seberapa besar kekhawatiran itu sebenarnya."
+  },
+  {
+   "n": "Matahari",
+   "k": "Energi yang cerah",
+   "u": "Hari ini kamu tidak perlu bersembunyi. Rayakan kabar baik sepuasnya.",
+   "d": "Di balik awan matahari tetap ada. Mulai dari kesenangan kecil."
+  },
+  {
+   "n": "Penghakiman",
+   "k": "Panggilan kembali",
+   "u": "Yang kamu lalui mulai tersambung. Kalau ingin mencoba lagi, sekarang waktu yang baik.",
+   "d": "Berhenti memanggil diri kembali ke kesalahan lama. Bawa pelajarannya saja."
+  },
+  {
+   "n": "Dunia",
+   "k": "Satu putaran penuh",
+   "u": "Kamu sudah menyelesaikan satu putaran. Rayakan yang selesai, lalu pilih yang berikutnya.",
+   "d": "Kamu hampir sampai. Tinggal satu potongan."
+  }
+ ],
+ "all": {
+  "title": "Lihat semua 22 kartu",
+  "lead": "Ketuk kartu untuk membaca arti tegak dan terbaliknya."
+ },
+ "share": {
+  "button": "Bagikan",
+  "text": "Tiga kartu tarotku hari ini: {c}. Kamu dapat yang mana?",
+  "copied": "Tersalin!",
+  "error": "Tautan tidak tersalin. Salin alamat dari peramban.",
+  "save": "Simpan sebagai gambar",
+  "hold": "Tekan lama gambar untuk menyimpannya."
+ },
+ "next": {
+  "title": "Coba salah satu ini",
+  "zodiac": "Kecocokan Zodiak",
+  "zodiacLine": "Periksa kecocokan zodiak Anda",
+  "soul": "Tes Usia Jiwa",
+  "lottery": "Generator Angka Keberuntungan",
+  "animal": "Tes Kepribadian Hewan"
+ },
+ "curated": {
+  "title": "Buku Pilihan untuk Memahami Simbol Tarot",
+  "book1Title": "Seventy-Eight Degrees of Wisdom — Rachel Pollack",
+  "book1Desc": "Buku rujukan klasik tentang makna simbolik Arkana Mayor dan wawasan psikologis",
+  "book2Title": "Tarot for Your Self — Mary K. Greer",
+  "book2Desc": "Buku latihan terstruktur berisi tebaran kartu dan panduan jurnal harian",
+  "cta": "Lihat Buku",
+  "disclosure": "Pengungkapan afiliasi: Sebagai Amazon Associate, DopaBrain dapat memperoleh komisi dari pembelian yang memenuhi syarat."
+ },
+ "faq": {
+  "q1": "Apakah tarot bisa meramal masa depan?",
+  "a1": "Tidak. Kartunya muncul secara acak. Baca untuk hiburan, sambil melihat lagi harimu.",
+  "q2": "Apa perbedaan antara Major dan Minor Arcana?",
+  "a2": "Major Arcana terdiri dari 22 kartu yang melambangkan tema besar kehidupan dan pelajaran spiritual (The Fool, The Lovers, The World). Minor Arcana berisi 56 kartu peristiwa harian. Aplikasi ini berfokus pada 22 Major Arcana."
+ },
+ "ui": {
+  "skip": "Langsung ke konten",
+  "close": "Tutup",
+  "theme": "Ganti terang atau gelap",
+  "lang": "Ganti bahasa",
+  "home": "DopaBrain Beranda"
+ }
 }

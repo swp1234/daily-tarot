@@ -11,15 +11,15 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
 
-    <title data-i18n="head.title">Daily Tarot Reading - Free 3-Card Spread | DopaBrain</title>
-    <meta name="description" data-i18n="head.description" content="Draw from 22 Major Arcana tarot cards for a free daily reflection. Explore a 3-card spread, themed prompts, and shareable results.">
-    <meta name="dateModified" content="2026-11-15">
+    <title>Daily Tarot | DopaBrain</title>
+    <meta name="description" content="Draw from 22 Major Arcana tarot cards for a free daily reflection. Explore a 3-card spread, themed prompts, and shareable results.">
+    <meta name="dateModified" content="2026-12-25">
     <meta name="theme-color" content="#12291F">
     <script src="/portal/js/ad-loader.js"></script>
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Daily Tarot Reading - Free 3-Card Spread | DopaBrain">
-    <meta property="og:description" content="A free 3-card tarot reflection with 22 Major Arcana cards and shareable results.">
+    <meta property="og:title" content="Daily Tarot | DopaBrain">
+    <meta property="og:description" content="Draw from 22 Major Arcana tarot cards for a free daily reflection. Explore a 3-card spread, themed prompts, and shareable results.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dopabrain.com/daily-tarot/">
     <meta property="og:image" content="https://dopabrain.com/portal/img/og/daily-tarot.png">
@@ -39,8 +39,8 @@
     <meta property="og:locale:alternate" content="de_DE">
     <meta property="og:locale:alternate" content="fr_FR">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Daily Tarot Reading - Free 3-Card Spread">
-    <meta name="twitter:description" content="A free 3-card tarot reflection with shareable results.">
+    <meta name="twitter:title" content="Daily Tarot | DopaBrain">
+    <meta name="twitter:description" content="Draw from 22 Major Arcana tarot cards for a free daily reflection. Explore a 3-card spread, themed prompts, and shareable results.">
     <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/daily-tarot.png">
     <meta name="twitter:site" content="@dopabrain">
     <link rel="canonical" href="https://dopabrain.com/daily-tarot/">
@@ -93,14 +93,14 @@
           "de",
           "fr"
         ],
-        "dateModified": "2026-11-15",
+        "dateModified": "2026-12-25",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock"
         },
-        "featureList": "22 Major Arcana cards, 3-card spread, guided reflection, result sharing, tarot gallery"
+        "featureList": "22 Major Arcana cards, 3-card spread, result picture, card meanings"
       }
     </script>
 
@@ -118,7 +118,6 @@
     }
     </script>
 
-    <!-- FAQPage -->
 
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="icon-192.svg" type="image/svg+xml">
@@ -127,14 +126,8 @@
     <!-- Restore theme before render to prevent FOUC -->
     <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 
-    <!-- Critical CSS async loading -->
-    <link rel="stylesheet" href="css/style.css">
-    <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+    <link rel="stylesheet" href="css/style.css?v=20261225">
 
-    <!-- Preload critical scripts -->
-    <link rel="preload" href="js/i18n.js" as="script">
-    <link rel="preload" href="js/tarot-data.js" as="script">
-    <link rel="preload" href="js/app.js" as="script">
 
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
@@ -144,431 +137,101 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
 </head>
 <body>
-    <!-- Skip to main content link for keyboard users -->
-    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to main content</a>
-
-    <div class="app-loader" id="app-loader">
-        <div class="loader-content">
-            <div class="loader-emoji">🔮</div>
-            <div class="loader-spinner"></div>
-            <div class="loader-text" data-i18n="app.loading">Loading...</div>
-        </div>
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to content</a>
+  <div id="app-loader" aria-hidden="true"></div>
+  <header class="dt-bar">
+    <a class="dt-brand" href="/portal/">DopaBrain</a>
+    <button id="themeToggle" class="dt-round" type="button" data-i18n-aria-label="ui.theme" aria-label="Switch light or dark">☀️</button>
+    <div class="dt-lang">
+      <button id="langBtn" class="dt-round" type="button" data-i18n-aria-label="ui.lang" aria-label="Change language" aria-expanded="false" aria-controls="langMenu">🌐</button>
+      <div id="langMenu" class="dt-menu" hidden>
+        <button type="button" data-lang="ko">한국어</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="hi">हिन्दी</button>
+        <button type="button" data-lang="ru">Русский</button>
+        <button type="button" data-lang="ja">日本語</button>
+        <button type="button" data-lang="es">Español</button>
+        <button type="button" data-lang="pt">Português</button>
+        <button type="button" data-lang="id">Indonesia</button>
+        <button type="button" data-lang="tr">Türkçe</button>
+        <button type="button" data-lang="de">Deutsch</button>
+        <button type="button" data-lang="fr">Français</button>
+      </div>
     </div>
+  </header>
 
-    <!-- Background decoration -->
-    <div class="stars"></div>
-    <div class="cosmic-bg"></div>
-
-    <div class="container">
-        <!-- Theme Toggle -->
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode" title="Theme toggle">🌙</button>
-
-        <!-- Language Selector -->
-        <div class="language-selector">
-            <button id="lang-toggle" class="lang-btn" aria-label="Language">🌐</button>
-            <div id="lang-menu" class="lang-menu hidden">
-                <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
-                <button class="lang-option" data-lang="en">🇺🇸 English</button>
-                <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
-                <button class="lang-option" data-lang="zh">🇨🇳 简体中文</button>
-                <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
-                <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
-                <button class="lang-option" data-lang="es">🇪🇸 Español</button>
-                <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
-                <button class="lang-option" data-lang="id">🇮🇩 Bahasa Indonesia</button>
-                <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
-                <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
-                <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-            </div>
-        </div>
-
-        <!-- Header -->
-        <header class="app-header dx-intro">
-            <h1 data-i18n="header.title">🔮 Daily Tarot Reading</h1>
-            <p class="tagline" data-i18n="header.tagline">Discover your destiny with 22 Major Arcana cards</p>
-        </header>
-
-        <!-- Tab Menu -->
-        <nav class="tab-menu">
-            <button class="tab-btn active" data-tab="reading" data-i18n="tabs.reading">🃏 Daily Reading</button>
-            <button class="tab-btn" data-tab="category" data-i18n="tabs.category">💕 Category</button>
-            <button class="tab-btn" data-tab="gallery" data-i18n="tabs.gallery">📖 Gallery</button>
-        </nav>
-
-        <!-- Main Content -->
-        <main class="main-content" id="main-content">
-            <!-- Daily Reading Tab -->
-            <section id="reading-tab" class="tab-content active">
-                <div class="reading-intro">
-                    <div class="intro-card">
-                        <!-- Hero: Floating Tarot Card -->
-                        <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180" decoding="async"></div>
-                        <h2 data-i18n="reading.title">Today's Tarot Reading</h2>
-                        <p class="hint" data-i18n="reading.hint">Focus on your question and draw three cards: Past, Present, Future</p>
-
-                        <!-- Result Preview Carousel -->
-                        <div class="result-carousel" aria-live="polite">
-                            <div class="carousel-track">
-                                <div class="carousel-item" data-i18n="engage.result1">The Star -- Hope &amp; Inspiration</div>
-                                <div class="carousel-item" data-i18n="engage.result2">The Moon -- Mystery &amp; Intuition</div>
-                                <div class="carousel-item" data-i18n="engage.result3">The Sun -- Joy &amp; Success</div>
-                                <div class="carousel-item" data-i18n="engage.result4">The Tower -- Transformation &amp; Awakening</div>
-                            </div>
-                        </div>
-
-                        <!-- Daily limit info -->
-                        <div class="limit-info">
-                            <span class="limit-text" data-i18n="reading.freeDaily">1 free reading per day</span>
-                            <span class="limit-counter" id="limit-counter" data-i18n="reading.availableToday">✓ Available today</span>
-                        </div>
-
-                        <button class="primary-btn pulse-glow" id="start-reading-btn">
-                            <span class="btn-icon">&#10024;</span>
-                            <span data-i18n="engage.cta">Draw Your Cards Now</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Card drawing area -->
-                <div id="card-area" class="card-area hidden">
-                    <div class="card-instruction">
-                        <h3 data-i18n="reading.drawCards">Draw Your Cards</h3>
-                        <p data-i18n="reading.clickCard">Click on a card to reveal it</p>
-                    </div>
-
-                    <div class="tarot-spread" id="tarot-spread">
-                        <!-- 3 cards will be placed here -->
-                        <div class="card-slot past">
-                            <div class="card-back" id="card-back-0">
-                                <svg viewBox="0 0 120 180" class="card-back-pattern">
-                                    <rect width="120" height="180" fill="#9b59b6" rx="10"/>
-                                    <circle cx="60" cy="90" r="30" fill="none" stroke="#e8c547" stroke-width="2" opacity="0.5"/>
-                                    <path d="M 60 70 L 60 110 M 40 90 L 80 90" stroke="#e8c547" stroke-width="2" opacity="0.5"/>
-                                    <text x="60" y="165" text-anchor="middle" font-size="10" fill="#e8c547" opacity="0.5">🔮</text>
-                                </svg>
-                            </div>
-                            <div class="card-label" data-i18n="reading.past">Past</div>
-                        </div>
-
-                        <div class="card-slot present">
-                            <div class="card-back" id="card-back-1">
-                                <svg viewBox="0 0 120 180" class="card-back-pattern">
-                                    <rect width="120" height="180" fill="#9b59b6" rx="10"/>
-                                    <circle cx="60" cy="90" r="30" fill="none" stroke="#e8c547" stroke-width="2" opacity="0.5"/>
-                                    <path d="M 60 70 L 60 110 M 40 90 L 80 90" stroke="#e8c547" stroke-width="2" opacity="0.5"/>
-                                    <text x="60" y="165" text-anchor="middle" font-size="10" fill="#e8c547" opacity="0.5">🔮</text>
-                                </svg>
-                            </div>
-                            <div class="card-label" data-i18n="reading.present">Present</div>
-                        </div>
-
-                        <div class="card-slot future">
-                            <div class="card-back" id="card-back-2">
-                                <svg viewBox="0 0 120 180" class="card-back-pattern">
-                                    <rect width="120" height="180" fill="#9b59b6" rx="10"/>
-                                    <circle cx="60" cy="90" r="30" fill="none" stroke="#e8c547" stroke-width="2" opacity="0.5"/>
-                                    <path d="M 60 70 L 60 110 M 40 90 L 80 90" stroke="#e8c547" stroke-width="2" opacity="0.5"/>
-                                    <text x="60" y="165" text-anchor="middle" font-size="10" fill="#e8c547" opacity="0.5">🔮</text>
-                                </svg>
-                            </div>
-                            <div class="card-label" data-i18n="reading.future">Future</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Reading Result -->
-                <div id="reading-result" class="result-card hidden">
-                    <h2 data-i18n="reading.yourReading">Your Reading</h2>
-
-                    <!-- 3 cards result -->
-                    <div class="cards-interpretation">
-                        <div class="card-interpretation">
-                            <div class="interpretation-position" data-i18n="reading.past">Past</div>
-                            <div class="card-display" id="result-card-0"></div>
-                            <h4 id="result-name-0"></h4>
-                            <p id="result-meaning-0" class="meaning-text"></p>
-                            <div class="card-direction" id="result-direction-0"></div>
-                        </div>
-
-                        <div class="card-interpretation">
-                            <div class="interpretation-position" data-i18n="reading.present">Present</div>
-                            <div class="card-display" id="result-card-1"></div>
-                            <h4 id="result-name-1"></h4>
-                            <p id="result-meaning-1" class="meaning-text"></p>
-                            <div class="card-direction" id="result-direction-1"></div>
-                        </div>
-
-                        <div class="card-interpretation">
-                            <div class="interpretation-position" data-i18n="reading.future">Future</div>
-                            <div class="card-display" id="result-card-2"></div>
-                            <h4 id="result-name-2"></h4>
-                            <p id="result-meaning-2" class="meaning-text"></p>
-                            <div class="card-direction" id="result-direction-2"></div>
-                        </div>
-                    </div>
-
-                    <!-- Comprehensive message -->
-                    <div class="summary-section">
-                        <h3 data-i18n="reading.summary">Today's Message</h3>
-                        <p id="reading-summary" class="summary-text"></p>
-                    </div>
-
-                    <!-- Guided reflection -->
-                    <div class="premium-section hidden" id="premium-section">
-                        <div class="premium-badge" data-i18n="premium.badge">✨ Deeper Reflection</div>
-                        <h3 id="reflection-title" data-i18n="premium.title">Guided Tarot Reflection</h3>
-
-                        <div class="reflection-analysis">
-                            <div class="analysis-block">
-                                <h4 class="analysis-title">🔍 <span data-i18n="premium.patterns">Patterns &amp; Insights</span></h4>
-                                <p id="reflection-patterns" class="analysis-text"></p>
-                            </div>
-
-                            <div class="analysis-block">
-                                <h4 class="analysis-title">🎯 <span data-i18n="premium.guidance">Guidance</span></h4>
-                                <p id="reflection-guidance" class="analysis-text"></p>
-                            </div>
-
-                            <div class="analysis-block">
-                                <h4 class="analysis-title">⚡ <span data-i18n="premium.advice">Action Items</span></h4>
-                                <ul id="reflection-advice" class="advice-list"></ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Social Share Buttons -->
-                    <div class="share-section" id="share-section" style="display:none">
-                        <button class="share-btn share-twitter" id="shareTwitterBtn" aria-label="Share on Twitter">
-                            <span>𝕏</span> Twitter
-                        </button>
-                        <button class="share-btn share-url" id="shareUrlBtn" aria-label="Copy URL">
-                            <span data-i18n="share.copyUrl">📋 Copy URL</span>
-                        </button>
-                    </div>
-
-                    <!-- Action buttons -->
-                    <div class="action-buttons">
-                        <button class="secondary-btn" id="download-tarot-card" data-i18n="share.downloadCard">Save Story Card</button>
-                        <button class="secondary-btn" id="share-reading" data-i18n="reading.share">Share Reading</button>
-                        <button class="premium-btn pulse-glow" id="deep-reading-btn">
-                            <span class="premium-icon">✨</span>
-                            <span data-i18n="premium.deepReading">Deeper Reflection</span>
-                        </button>
-                        <button class="secondary-btn" id="new-reading-btn" data-i18n="reading.newReading">New Reading</button>
-                    </div>
-
-                    <!-- Curated Reading Section -->
-                    <section class="curated-resources-card" id="curated-resources-card" aria-label="Curated tarot books">
-                        <h3 class="curated-title" data-i18n="curated.title">Curated Books for Deeper Tarot Reflection</h3>
-                        <p class="curated-subtitle" data-i18n="curated.subtitle">Classic guides on archetype symbolism, intuition, and daily journaling practice.</p>
-                        <div class="curated-list">
-                            <a href="https://www.amazon.com/dp/1578636655?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="seventyEightDegrees">
-                                <div class="curated-item-meta">
-                                    <span class="curated-item-title" data-i18n="curated.book1Title">Seventy-Eight Degrees of Wisdom — Rachel Pollack</span>
-                                    <span class="curated-item-desc" data-i18n="curated.book1Desc">Foundational guide to Major Arcana symbolism and psychological insight</span>
-                                </div>
-                                <span class="curated-item-cta" data-i18n="curated.cta">View Book</span>
-                            </a>
-                            <a href="https://www.amazon.com/dp/1578636795?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="tarotForYourSelf">
-                                <div class="curated-item-meta">
-                                    <span class="curated-item-title" data-i18n="curated.book2Title">Tarot for Your Self — Mary K. Greer</span>
-                                    <span class="curated-item-desc" data-i18n="curated.book2Desc">Structured workbook with spreads, daily rituals, and journaling exercises</span>
-                                </div>
-                                <span class="curated-item-cta" data-i18n="curated.cta">View Book</span>
-                            </a>
-                        </div>
-                        <p class="curated-disclosure" data-i18n="curated.disclosure">Affiliate disclosure: As an Amazon Associate, DopaBrain may earn from qualifying purchases.</p>
-                    </section>
-                </div>
-            </section>
-
-            <!-- Category Tab -->
-            <section id="category-tab" class="tab-content">
-                <div class="category-selector">
-                    <h2 data-i18n="category.title">Choose a Focus</h2>
-                    <p class="hint" data-i18n="category.hint">Get targeted reading for specific life areas</p>
-
-                    <div class="category-grid">
-                        <button class="category-card" data-category="love">
-                            <span class="category-icon">💕</span>
-                            <span class="category-name" data-i18n="category.love">💕 Love &amp; Relationships</span>
-                        </button>
-                        <button class="category-card" data-category="money">
-                            <span class="category-icon">💰</span>
-                            <span class="category-name" data-i18n="category.money">💰 Money &amp; Career</span>
-                        </button>
-                        <button class="category-card" data-category="health">
-                            <span class="category-icon">💪</span>
-                            <span class="category-name" data-i18n="category.health">💪 Health &amp; Wellness</span>
-                        </button>
-                        <button class="category-card" data-category="personal">
-                            <span class="category-icon">🌟</span>
-                            <span class="category-name" data-i18n="category.personal">🌟 Personal Growth</span>
-                        </button>
-                    </div>
-                </div>
-
-                <div id="category-result" class="result-card hidden">
-                    <div class="category-header">
-                        <div class="category-result-icon" id="category-icon"></div>
-                        <h2 id="category-title"></h2>
-                    </div>
-
-                    <div class="category-cards-result">
-                        <div class="category-card-item" id="cat-card-0"></div>
-                        <div class="category-card-item" id="cat-card-1"></div>
-                        <div class="category-card-item" id="cat-card-2"></div>
-                    </div>
-
-                    <p id="category-interpretation" class="result-text"></p>
-
-                    <div class="action-buttons">
-                        <button class="secondary-btn" id="share-category" data-i18n="category.share">Share</button>
-                        <button class="secondary-btn" id="new-category-btn" data-i18n="category.newReading">New Reading</button>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Tarot Gallery Tab -->
-            <section id="gallery-tab" class="tab-content">
-                <div class="gallery-intro">
-                    <h2 data-i18n="gallery.title">Tarot Gallery</h2>
-                    <p class="hint" data-i18n="gallery.subtitle">All 22 Major Arcana cards</p>
-                </div>
-
-                <div class="gallery-grid" id="gallery-grid">
-                    <!-- Cards will be populated by JS -->
-                </div>
-
-                <div id="card-detail" class="card-detail hidden">
-                    <button class="close-btn" id="close-detail">✕</button>
-                    <div class="detail-content">
-                        <div class="detail-card" id="detail-card-display"></div>
-                        <h2 id="detail-card-name"></h2>
-                        <div class="detail-meaning">
-                            <h4 data-i18n="gallery.upright">Upright</h4>
-                            <p id="detail-meaning-upright"></p>
-                            <h4 data-i18n="gallery.reversed">Reversed</h4>
-                            <p id="detail-meaning-reversed"></p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-        </main>
-
-        <!-- Footer -->
-        <footer class="game-footer">
-            <a href="https://dopabrain.com/portal/" class="back-link">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="m15 18-6-6 6-6"></path></svg>
-                <span data-i18n="game.back">Back to DopaBrain</span>
-            </a>
-        </footer>
-    </div>
-
-    <!-- About Section (SEO) -->
-    <section style="max-width:520px;margin:24px auto;padding:0 16px;" id="about-tarot">
-        <details style="background:rgba(155,89,182,0.08);border:1px solid rgba(155,89,182,0.2);border-radius:12px;margin-bottom:12px;overflow:hidden;">
-            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.whatIsTitle">What Is Daily Tarot Reading?</summary>
-            <div style="padding:0 20px 16px;font-size:14px;line-height:1.7;opacity:0.8;">
-                <p data-i18n="about.whatIsDesc">Daily tarot reading is the practice of drawing tarot cards each day for guidance, self-reflection, and personal insight. Using the 22 Major Arcana cards, a 3-card spread reveals influences from your past, present situation, and future direction. This free online tool also offers category-specific readings for love, money, health, and personal growth.</p>
-                <ul style="margin-top:8px;padding-left:20px;">
-                    <li data-i18n="about.whatIs1">22 Major Arcana cards with upright and reversed meanings</li>
-                    <li data-i18n="about.whatIs2">3-card spread: Past, Present, Future</li>
-                    <li data-i18n="about.whatIs3">Guided reflection prompts for a closer look</li>
-                </ul>
-            </div>
-        </details>
-        <details style="background:rgba(155,89,182,0.08);border:1px solid rgba(155,89,182,0.2);border-radius:12px;margin-bottom:12px;overflow:hidden;">
-            <summary style="padding:16px 20px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;" data-i18n="about.guideTitle">How to Read Tarot Cards</summary>
-            <div style="padding:0 20px 16px;font-size:14px;line-height:1.7;opacity:0.8;">
-                <p data-i18n="about.guideDesc">Tarot reading is an ancient practice of using symbolic cards for introspection and guidance. Each card carries unique symbolism and meaning that changes based on its position and orientation. Focus on your question before drawing, and trust your intuition when interpreting the cards. Remember, tarot is a tool for self-awareness, not fortune-telling.</p>
-                <ul style="margin-top:8px;padding-left:20px;">
-                    <li data-i18n="about.guide1">Focus on a specific question or area of life before drawing</li>
-                    <li data-i18n="about.guide2">Upright cards suggest active energy; reversed cards suggest reflection</li>
-                    <li data-i18n="about.guide3">The card positions (past/present/future) add context to meanings</li>
-                    <li data-i18n="about.guide4">One daily reading is recommended for best results</li>
-                </ul>
-            </div>
-        </details>
-
-        <!-- FAQ Accordion matching FAQPage Schema -->
-        <div class="faq-container">
-            <h3 class="faq-title" data-i18n="faq.faqTitle">Frequently Asked Questions</h3>
-            <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q1Title">What is daily tarot reading?</summary>
-                <div class="faq-answer">
-                    <p data-i18n="faq.q1Desc">Daily tarot reading is a practice of drawing tarot cards each day for guidance and self-reflection. This free online version uses a 3-card spread (past, present, future) from the 22 Major Arcana cards to provide insights about your day, relationships, and personal growth.</p>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q2Title">How do I interpret tarot cards?</summary>
-                <div class="faq-answer">
-                    <p data-i18n="faq.q2Desc">Each tarot card has upright and reversed meanings. The position in the spread matters too: the first card represents your past influences, the second your present situation, and the third your future direction. Trust your intuition when reading the interpretations provided.</p>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q3Title">Is tarot reading accurate?</summary>
-                <div class="faq-answer">
-                    <p data-i18n="faq.q3Desc">Tarot reading is a tool for self-reflection and introspection rather than predicting the future. The cards serve as mirrors for your subconscious thoughts and feelings, helping you gain new perspectives on your life situations. Results are for entertainment and personal insight.</p>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q4Title">How often should I do a tarot reading?</summary>
-                <div class="faq-answer">
-                    <p data-i18n="faq.q4Desc">Most tarot practitioners recommend one daily reading to maintain focus and avoid information overload. A single daily draw allows you to reflect on the message throughout the day. This app offers one free daily reading to encourage mindful practice.</p>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary class="faq-summary" data-i18n="faq.q5Title">What is the difference between Major and Minor Arcana?</summary>
-                <div class="faq-answer">
-                    <p data-i18n="faq.q5Desc">The Major Arcana consists of 22 cards representing significant life themes and spiritual lessons (like The Fool, The Lovers, The World). The Minor Arcana has 56 cards dealing with day-to-day events. This app focuses on the 22 Major Arcana cards for deeper, more meaningful daily readings.</p>
-                </div>
-            </details>
-        </div>
-    </section>
-
-    <!-- Related Tests Cross-Promo -->
-    <section class="related-tests" aria-label="Related tests">
-      <h3 class="related-tests__title" data-i18n="relatedTests.title">Related Tests</h3>
-      <div class="related-tests__grid">
-        <a href="/zodiac-match/" class="related-tests__card" style="--card-color:#e74c3c">
-          <span class="related-tests__icon">♈</span>
-          <span class="related-tests__name" data-i18n="relatedTests.zodiacMatch">Zodiac Match</span>
-        </a>
-        <a href="/future-self/" class="related-tests__card" style="--card-color:#8e44ad">
-          <span class="related-tests__icon">🔮</span>
-          <span class="related-tests__name" data-i18n="relatedTests.futureSelf">Future Self</span>
-        </a>
+  <main id="main-content" class="dt-main" tabindex="-1">
+    <section class="dt-table">
+      <img class="dt-cat" src="/portal/img/domains/fortune/daily-tarot.svg" alt="" width="240" height="180">
+      <h1 id="title" tabindex="-1" data-i18n="app.title">Daily Tarot</h1>
+      <p id="lead">Tap three cards, whichever you feel like.</p>
+      <div id="spread" class="dt-spread">
+        <div><button id="card-back-0" class="dt-card" type="button"></button><span data-i18n="spots.0">Past</span></div>
+        <div><button id="card-back-1" class="dt-card" type="button"></button><span data-i18n="spots.1">Present</span></div>
+        <div><button id="card-back-2" class="dt-card" type="button"></button><span data-i18n="spots.2">Future</span></div>
       </div>
     </section>
+    <div id="readings" aria-live="polite"></div>
 
-    <!-- Deferred script loading for non-blocking page render -->
-    <script src="js/error-handler.js" defer></script>
-    <script src="js/storage-manager.js" defer></script>
-    <script src="js/api-wrappers.js" defer></script>
-    <script src="js/i18n.js" defer></script>
-    <script src="js/i18n-safe-loader.js" defer></script>
-    <script src="js/tarot-data.js" defer></script>
-    <script src="js/app.js" defer></script>
+    <section id="reading-result" hidden>
+      <article class="dt-box">
+        <h2 id="themeTitle"></h2>
+        <p id="themeText"></p>
+        <div class="dt-actions">
+          <button id="shareBtn" class="dt-btn" type="button" data-i18n="share.button">Share Reading</button>
+          <button id="saveBtn" class="dt-btn soft" type="button" data-i18n="share.save">Save as a picture</button>
+        </div>
+        <p id="feedback" role="status"></p>
+      </article>
+      <p id="met" class="dt-met"></p>
+      <p class="dt-small" data-i18n="app.saved">Today’s cards stay in this browser. Come back tomorrow for new ones.</p>
+      <nav class="dt-next" aria-labelledby="next-title">
+        <h2 id="next-title" data-i18n="next.title">Try one of these next</h2>
+        <a class="dt-first" href="/zodiac-match/" data-related><img src="/portal/img/domains/fortune/zodiac-match.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="next.zodiac">Zodiac Compatibility</strong><span data-i18n="next.zodiacLine">Check your zodiac match</span></span></a>
+        <div class="dt-grid">
+          <a href="/soul-age/" data-related><img src="/portal/img/domains/fortune/soul-age.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="next.soul">Soul Age Test</strong></a>
+          <a href="/lottery/" data-related><img src="/portal/img/domains/fortune/lottery.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="next.lottery">Lucky Number Generator</strong></a>
+          <a href="/animal-personality/" data-related><img src="/portal/img/domains/persona/animal-personality.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="next.animal">Animal Personality Test</strong></a>
+        </div>
+      </nav>
+      <button id="againBtn" class="dt-btn soft wide" type="button" data-i18n="app.again">Draw again</button>
+    </section>
 
-    <!-- Service Worker registration -->
-    <script>
-        if ('serviceWorker' in navigator && window.location.protocol !== 'file:') {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('sw.js')
-                    .then(registration => console.log('Service Worker registered'))
-                    .catch(error => {
-                        console.log('Service Worker registration failed:', error);
-                        if (window.errorHandler) {
-                            window.errorHandler.handleError(error, 'Service Worker Registration');
-                        }
-                    });
-            });
-        }
-    </script>
-    <script src="/portal/js/cross-promo.js" defer></script>
-    <script src="/portal/js/viral-challenge-bar.js" defer></script>
-<script src="/portal/js/app-head.js" defer></script>
+    <section class="dt-all" aria-labelledby="all-title">
+      <h2 id="all-title" data-i18n="all.title">See all 22 cards</h2>
+      <p data-i18n="all.lead">Tap a card to read what it means upright and reversed.</p>
+      <div id="gallery" class="dt-gallery"></div>
+    </section>
+
+    <section id="books" class="curated-resources-card" hidden>
+      <h3 data-i18n="curated.title">Curated Books for Deeper Tarot Reflection</h3>
+      <a href="https://www.amazon.com/dp/1578636655?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="seventyEightDegrees"><span><strong data-i18n="curated.book1Title">Seventy-Eight Degrees of Wisdom — Rachel Pollack</strong><small data-i18n="curated.book1Desc">Foundational guide to Major Arcana symbolism and psychological insight</small></span><span class="curated-item-cta" data-i18n="curated.cta">View Book</span></a>
+      <a href="https://www.amazon.com/dp/1578636795?tag=dopabrain-20" target="_blank" rel="noopener noreferrer sponsored" class="curated-item" data-curated-key="tarotForYourSelf"><span><strong data-i18n="curated.book2Title">Tarot for Your Self — Mary K. Greer</strong><small data-i18n="curated.book2Desc">Structured workbook with spreads, daily rituals, and journaling exercises</small></span><span class="curated-item-cta" data-i18n="curated.cta">View Book</span></a>
+      <p class="curated-disclosure" data-i18n="curated.disclosure">Affiliate disclosure: As an Amazon Associate, DopaBrain may earn from qualifying purchases.</p>
+    </section>
+
+    <section class="dt-about">
+      <details open><summary data-i18n="faq.q1">Can tarot tell the future?</summary><p data-i18n="faq.a1">No. The cards come up at random. Read them for fun, as a way to look back on your day.</p></details>
+      <details><summary data-i18n="faq.q2">What is the difference between Major and Minor Arcana?</summary><p data-i18n="faq.a2">The Major Arcana consists of 22 cards representing significant life themes and spiritual lessons (like The Fool, The Lovers, The World). The Minor Arcana has 56 cards dealing with day-to-day events. This app focuses on the 22 Major Arcana cards for deeper, more meaningful daily readings.</p></details>
+    </section>
+  </main>
+  <footer class="dt-foot"><a href="/portal/" data-i18n="ui.home">DopaBrain Home</a></footer>
+
+  <dialog id="cardDialog" class="dt-dialog" aria-labelledby="cardName">
+    <div id="cardFace"></div>
+    <h2 id="cardName"></h2>
+    <p id="cardKey"></p>
+    <dl><dt data-i18n="upright">Upright</dt><dd id="cardUp"></dd><dt data-i18n="reversed">Reversed</dt><dd id="cardDown"></dd></dl>
+    <button class="dt-btn soft wide" type="button" data-close data-i18n="ui.close">Close</button>
+  </dialog>
+  <dialog id="pictureDialog" class="dt-dialog" aria-labelledby="hold">
+    <img id="picture" alt="">
+    <p id="hold" data-i18n="share.hold">Press and hold the picture to save it.</p>
+    <button class="dt-btn soft wide" type="button" data-close data-i18n="ui.close">Close</button>
+  </dialog>
+  <script src="js/i18n.js?v=20261225"></script>
+  <script src="js/cards.js?v=20261225"></script>
+  <script src="js/app.js?v=20261225"></script>
 </body>
 </html>

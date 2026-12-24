@@ -1,147 +1,219 @@
 {
-  "app": {
-    "skipLink": "Saltar al contenido principal",
-    "loading": "Cargando..."
+ "meta": {
+  "title": "Tarot diario | DopaBrain",
+  "description": "Tirada de tres cartas con los 22 arcanos mayores. Gratis en tu navegador y sin registro."
+ },
+ "app": {
+  "title": "Tarot diario",
+  "lead": "Toca tres cartas, las que te llamen.",
+  "result": "Tus tres cartas de hoy",
+  "again": "Sacar otra vez",
+  "saved": "Las cartas de hoy se quedan en este navegador. Vuelve mañana por otras.",
+  "met": "Hasta ahora has visto {n} de las 22 cartas."
+ },
+ "spots": [
+  "Pasado",
+  "Presente",
+  "Futuro"
+ ],
+ "upright": "Posición Recta",
+ "reversed": "Posición Invertida",
+ "themes": [
+  {
+   "t": "Un día para moverte",
+   "x": "La mayoría de tus cartas hablan de empezar y avanzar. Empieza algo que tengas pendiente."
   },
-  "header": {
-    "title": "🔮 Lectura Diaria de Tarot",
-    "tagline": "Descubre tu destino con 22 cartas de los Arcanos Mayores"
+  {
+   "t": "Un día para cuidar",
+   "x": "La mayoría de tus cartas hablan de cuidar y compartir. Escribe primero a alguien a quien agradeces algo."
   },
-  "tabs": {
-    "reading": "🃏 Lectura Diaria",
-    "category": "💕 Categoría",
-    "gallery": "📖 Galería"
+  {
+   "t": "Un día para pensar",
+   "x": "La mayoría de tus cartas hablan de parar y mirar bien. Una decisión importante puede esperar un poco más."
   },
-  "reading": {
-    "title": "Lectura Diaria de Tarot",
-    "hint": "Enfócate en tu pregunta y extrae tres cartas: Pasado, Presente, Futuro",
-    "freeDaily": "1 lectura gratuita por día",
-    "startBtn": "Iniciar Lectura",
-    "drawCards": "Extrae Tus Cartas",
-    "clickCard": "Haz clic en una carta para revelarla",
-    "past": "Pasado",
-    "present": "Presente",
-    "future": "Futuro",
-    "yourReading": "Tu Lectura",
-    "summary": "Mensaje de Hoy",
-    "share": "Compartir",
-    "newReading": "Nueva Lectura",
-    "limitReached": "Tu lectura diaria ya está guardada. Explora una categoría o la galería para obtener otra perspectiva.",
-    "copiedToClipboard": "¡Copiado al portapapeles!",
-    "summaryTemplate": "Pasado: {past}\n\nPresente: {present}\n\nFuturo: {future}\n\nTu día está lleno de mensajes místicos. Reflexiona sobre el significado de cada carta.",
-    "reversed": "(Invertida)",
-    "upright": "(Derecha)",
-    "availableToday": "✓ Disponible hoy"
+  {
+   "t": "Un día de cambios",
+   "x": "La mayoría de tus cartas hablan de finales y giros. Elige una cosa que puedas soltar."
   },
-  "category": {
-    "title": "Elige un Enfoque",
-    "hint": "Obtén una lectura específica para áreas particulares de la vida",
-    "love": "💕 Amor y Relaciones",
-    "money": "💰 Dinero y Carrera",
-    "health": "💪 Salud y Bienestar",
-    "personal": "🌟 Crecimiento Personal",
-    "share": "Compartir",
-    "newReading": "Nueva Lectura",
-    "categoryLove": "Amor",
-    "categoryMoney": "Dinero",
-    "categoryHealth": "Salud",
-    "categoryPersonal": "Personal"
-  },
-  "gallery": {
-    "title": "Galería de Tarot",
-    "subtitle": "Los 22 Arcanos Mayores",
-    "upright": "Posición Recta",
-    "reversed": "Posición Invertida"
-  },
-  "deepReading": {
-    "patterns": "Analizando las conexiones profundas entre las tres cartas, tu situación actual está en un proceso de cambio y crecimiento. Tu decisión presente está determinando la dirección de tu futuro basado en tu fundación pasada.",
-    "guidance": "Orientación sabia: Las pequeñas acciones en el presente crean grandes cambios en el futuro. Confía en tu intuición sin miedo, acepta el cambio y vive cada momento conscientemente.",
-    "advice": [
-      "Medita 5 minutos cada mañana y escucha tu voz interior",
-      "Enfrenta tus miedos pero da un paso a la vez",
-      "Comparte tus pensamientos con personas de confianza y busca sus consejos"
-    ]
-  },
-  "premium": {
-    "badge": "✨ Reflexión profunda",
-    "title": "Reflexión guiada del tarot",
-    "deepReading": "Reflexión profunda",
-    "patterns": "Patrones e Insights",
-    "guidance": "Orientación",
-    "advice": "Elementos de Acción"
-  },
-  "recommendations": {
-    "title": "También te puede gustar"
-  },
-  "relatedTests": {
-    "title": "Tests Relacionados",
-    "numerology": "Numerología",
-    "zodiacMatch": "Compatibilidad Zodiacal",
-    "fortuneCookie": "Galleta de la Suerte",
-    "auraReading": "Lectura del Aura",
-    "futureSelf": "Yo del Futuro"
-  },
-  "game": {
-    "back": "Volver a DopaBrain"
-  },
-  "share": {
-    "copied": "✅ ¡Copiado!",
-    "copyUrl": "📋 Copiar URL",
-    "downloadCard": "Guardar Tarjeta"
-  },
-  "error": {
-    "storage": "Algunas funciones pueden estar limitadas en modo privado.",
-    "data": "Error al cargar datos. Actualice la página.",
-    "canvas": "Problema de renderizado. Inténtelo de nuevo.",
-    "audio": "Audio no disponible. Puede continuar.",
-    "network": "Verifique su conexión e inténtelo de nuevo.",
-    "general": "Algo salió mal. Actualice o inténtelo de nuevo."
-  },
-  "engage": {
-    "cta": "Saca tus cartas ahora",
-    "result1": "La Estrella -- Esperanza e Inspiración",
-    "result2": "La Luna -- Misterio e Intuición",
-    "result3": "El Sol -- Alegría y Éxito",
-    "result4": "La Torre -- Transformación y Despertar"
-  },
-  "about": {
-    "whatIsTitle": "¿Qué es la lectura diaria del tarot?",
-    "whatIsDesc": "La lectura diaria del tarot es la práctica de sacar cartas cada día para orientación y reflexión. Una tirada de 3 cartas de los 22 Arcanos Mayores revela influencias del pasado, presente y futuro.",
-    "whatIs1": "22 cartas de Arcanos Mayores con significados al derecho y al revés",
-    "whatIs2": "Tirada de 3 cartas: Pasado, Presente, Futuro",
-    "whatIs3": "Preguntas guiadas para mirar las cartas con más detalle",
-    "guideTitle": "Cómo leer las cartas del tarot",
-    "guideDesc": "La lectura del tarot es una práctica ancestral de cartas simbólicas para la introspección. Cada carta tiene simbolismo único.",
-    "guide1": "Concéntrate en una pregunta específica antes de sacar",
-    "guide2": "Cartas al derecho: energía activa; al revés: reflexión",
-    "guide3": "La posición de la carta agrega contexto al significado",
-    "guide4": "Se recomienda una lectura diaria para mejores resultados"
-  },
-  "faq": {
-    "faqTitle": "Preguntas Frecuentes (FAQ)",
-    "q1Title": "¿Qué es una tirada diaria de tarot?",
-    "q1Desc": "La lectura diaria de tarot es una práctica de reflexión e introspección diaria. Esta versión gratuita utiliza una tirada de 3 cartas (pasado, presente, futuro) de los 22 Arcanos Mayores para ofrecer claridad sobre tu día, relaciones y crecimiento personal.",
-    "q2Title": "¿Cómo se interpretan las cartas del tarot?",
-    "q2Desc": "Cada carta tiene significados al derecho e invertida. La posición en la tirada también influye: la primera carta representa influencias pasadas, la segunda tu situación presente y la tercera la dirección futura. Confía en tu intuición al leer los mensajes.",
-    "q3Title": "¿Es preciso el tarot?",
-    "q3Desc": "El tarot es una herramienta de autorreflexión y autoconocimiento, no un método para predecir un destino fijo. Las cartas actúan como espejos de tus pensamientos subconscientes, ayudándote a ver tus circunstancias con una perspectiva renovada.",
-    "q4Title": "¿Con qué frecuencia se debe hacer una lectura?",
-    "q4Desc": "La mayoría de practicantes recomiendan una sola tirada al día para mantener el enfoque y evitar saturación mental. Una tirada diaria te permite contemplar el mensaje a lo largo de toda la jornada.",
-    "q5Title": "¿Cuál es la diferencia entre Arcanos Mayores y Menores?",
-    "q5Desc": "Los Arcanos Mayores constan de 22 cartas que representan grandes lecciones espirituales y temas vitales (El Loco, Los Enamorados, El Mundo). Los Arcanos Menores abarcan 56 cartas sobre eventos cotidianos. Esta app se enfoca en los 22 Arcanos Mayores para lecturas más profundas."
-  },
-  "curated": {
-    "title": "Libros Recomendados sobre Simbolismo del Tarot",
-    "subtitle": "Guías clásicas para profundizar en los arquetipos, la intuición y tu diario reflexivo.",
-    "book1Title": "Setenta y Ocho Grados de Sabiduría — Rachel Pollack",
-    "book1Desc": "Obra de referencia sobre el simbolismo de los Arcanos Mayores y su lectura psicológica",
-    "book2Title": "Tarot for Your Self — Mary K. Greer",
-    "book2Desc": "Cuaderno práctico con tiradas diarias y ejercicios de escritura introspectiva",
-    "cta": "Ver Libro",
-    "disclosure": "Divulgación de afiliados: Como Afiliado de Amazon, DopaBrain puede ganar ingresos por compras elegibles."
-  },
-  "head": {
-    "title": "Lectura Diaria de Tarot | DopaBrain",
-    "description": "Tirada de tres cartas con los 22 arcanos mayores. Gratis en tu navegador y sin registro."
+  {
+   "t": "Un día de emociones mezcladas",
+   "x": "Tus tres cartas cuentan historias distintas. Vuelve a la que te llamó primero."
   }
+ ],
+ "cards": [
+  {
+   "n": "El Loco",
+   "k": "Un nuevo comienzo",
+   "u": "Puedes dar el primer paso sin tener todo el plan. Hoy ayuda ir con el corazón ligero.",
+   "d": "Mira atrás una vez por si algo se te pasó con las prisas. Parar también es prepararse."
+  },
+  {
+   "n": "El Mago",
+   "k": "La fuerza de empezar",
+   "u": "Ya tienes en la mano lo que necesitas. Empieza con eso.",
+   "d": "Tantas opciones pueden dispersarte. Elige solo una."
+  },
+  {
+   "n": "La Sacerdotisa",
+   "k": "Intuición tranquila",
+   "u": "No hay prisa por responder. Hay ideas que solo se oyen en silencio.",
+   "d": "Quizá otras voces tapan la tuya. Toma un poco de distancia."
+  },
+  {
+   "n": "La Emperatriz",
+   "k": "Cuidado generoso",
+   "u": "Lo que has cuidado está creciendo. Cuidarte a ti también cuenta.",
+   "d": "¿Olvidaste tu parte por cuidar a los demás? Hoy empieza por ti."
+  },
+  {
+   "n": "El Emperador",
+   "k": "Reglas firmes",
+   "u": "Con reglas claras todo es más fácil. Hoy ve en tu propio orden.",
+   "d": "Separa lo que debes mantener de la simple terquedad. Si aflojas un poco, nada se cae."
+  },
+  {
+   "n": "El Hierofante",
+   "k": "Un consejo fiable",
+   "u": "Quien ya recorrió el camino puede ayudarte. Saber preguntar también es un talento.",
+   "d": "Lo que hace todo el mundo quizá no va contigo. Tu manera también vale."
+  },
+  {
+   "n": "Los Enamorados",
+   "k": "Elegir con el corazón",
+   "u": "Cada vez está más claro hacia dónde va tu corazón. Elegir con sinceridad facilita las cosas.",
+   "d": "¿Quieres las dos cosas y dudas? Pregúntate primero qué quieres proteger."
+  },
+  {
+   "n": "El Carro",
+   "k": "Avanzar",
+   "u": "Ya tienes dirección, así que adelante. La velocidad llega poco a poco.",
+   "d": "Con prisas te pasas el desvío. Comprueba antes la dirección."
+  },
+  {
+   "n": "La Fuerza",
+   "k": "Valor suave",
+   "u": "No hace falta empujar fuerte. Mantener la calma es el valor de hoy.",
+   "d": "En un día cansado no tienes que ser fuerte. Descansar también es recuperarse."
+  },
+  {
+   "n": "El Ermitaño",
+   "k": "Tiempo a solas",
+   "u": "Un paso atrás deja ver más. El tiempo a solas acerca la respuesta.",
+   "d": "Si llevas demasiado tiempo dándole vueltas a solas, cuéntaselo a alguien."
+  },
+  {
+   "n": "La Rueda de la Fortuna",
+   "k": "Cambio de rumbo",
+   "u": "Las cosas se están moviendo. Pon la mano en lo que puedes cambiar.",
+   "d": "Un día torcido es solo una parte de la rueda. Ya viene la siguiente."
+  },
+  {
+   "n": "La Justicia",
+   "k": "Un juicio justo",
+   "u": "Separa los hechos de lo que sientes y verás el camino. Las decisiones justas duran.",
+   "d": "Quizá solo oyes una parte. Mira también la otra."
+  },
+  {
+   "n": "El Colgado",
+   "k": "Otro punto de vista",
+   "u": "Parece una pausa, pero tu mirada está cambiando. Prueba a pensarlo al revés.",
+   "d": "Si la espera se alarga, suelta lo que puedas soltar."
+  },
+  {
+   "n": "La Muerte",
+   "k": "Final y cambio",
+   "u": "Un final abre el siguiente capítulo. Al ordenar, haces sitio a lo nuevo.",
+   "d": "¿Sigues agarrando algo que ya terminó? Puedes soltarlo poco a poco."
+  },
+  {
+   "n": "La Templanza",
+   "k": "El punto justo",
+   "u": "Mezclando poco a poco se encuentra el punto. No pasarse es la habilidad de hoy.",
+   "d": "Si te inclinas hacia un lado, quita solo una cosa."
+  },
+  {
+   "n": "El Diablo",
+   "k": "Una tentación conocida",
+   "u": "Fíjate en ese hábito que siempre te llama. Si lo ves, puedes elegir.",
+   "d": "Poco a poco te sueltas de algo. Vas bien."
+  },
+  {
+   "n": "La Torre",
+   "k": "Una revelación repentina",
+   "u": "No salió como esperabas, pero te enseña algo. Lo que reconstruyas será más firme.",
+   "d": "¿Aplazas un gran cambio? Empieza por algo pequeño y temblará menos."
+  },
+  {
+   "n": "La Estrella",
+   "k": "Esperanza tranquila",
+   "u": "Una pequeña luz marca el camino. Di en voz alta lo que deseas.",
+   "d": "Si la ilusión se ha apagado, ponte una meta muy pequeña."
+  },
+  {
+   "n": "La Luna",
+   "k": "Mente entre niebla",
+   "u": "No pasa nada si aún no lo ves todo. Ve despacio hasta tenerlo claro.",
+   "d": "La niebla se va. Mide el tamaño real de esa preocupación."
+  },
+  {
+   "n": "El Sol",
+   "k": "Energía luminosa",
+   "u": "Hoy no hace falta esconderse. Celebra a lo grande las buenas noticias.",
+   "d": "Detrás de las nubes el sol sigue ahí. Empieza por una pequeña alegría."
+  },
+  {
+   "n": "El Juicio",
+   "k": "Una segunda llamada",
+   "u": "Lo que has vivido empieza a encajar. Si quieres volver a intentar algo, es buen momento.",
+   "d": "Deja de volver a los errores de antes. Llévate solo lo aprendido."
+  },
+  {
+   "n": "El Mundo",
+   "k": "Un círculo completo",
+   "u": "Has dado la vuelta completa. Celebra lo que terminaste y luego elige lo siguiente.",
+   "d": "Ya casi está. Solo falta una pieza."
+  }
+ ],
+ "all": {
+  "title": "Ver las 22 cartas",
+  "lead": "Toca una carta para leer qué significa al derecho y al revés."
+ },
+ "share": {
+  "button": "Compartir",
+  "text": "Mis tres cartas de tarot de hoy: {c}. ¿Cuáles te saldrán a ti?",
+  "copied": "¡Copiado!",
+  "error": "No se copió el enlace. Copia la dirección del navegador.",
+  "save": "Guardar como imagen",
+  "hold": "Mantén pulsada la imagen para guardarla."
+ },
+ "next": {
+  "title": "Prueba uno de estos",
+  "zodiac": "Compatibilidad Zodiacal",
+  "zodiacLine": "Verifica tu compatibilidad zodiacal",
+  "soul": "Test de Edad del Alma",
+  "lottery": "Generador de Números",
+  "animal": "Test de Personalidad Animal"
+ },
+ "curated": {
+  "title": "Libros Recomendados sobre Simbolismo del Tarot",
+  "book1Title": "Setenta y Ocho Grados de Sabiduría — Rachel Pollack",
+  "book1Desc": "Obra de referencia sobre el simbolismo de los Arcanos Mayores y su lectura psicológica",
+  "book2Title": "Tarot for Your Self — Mary K. Greer",
+  "book2Desc": "Cuaderno práctico con tiradas diarias y ejercicios de escritura introspectiva",
+  "cta": "Ver Libro",
+  "disclosure": "Divulgación de afiliados: Como Afiliado de Amazon, DopaBrain puede ganar ingresos por compras elegibles."
+ },
+ "faq": {
+  "q1": "¿El tarot predice el futuro?",
+  "a1": "No. Las cartas salen al azar. Léelas por diversión, para repasar tu día.",
+  "q2": "¿Cuál es la diferencia entre Arcanos Mayores y Menores?",
+  "a2": "Los Arcanos Mayores constan de 22 cartas que representan grandes lecciones espirituales y temas vitales (El Loco, Los Enamorados, El Mundo). Los Arcanos Menores abarcan 56 cartas sobre eventos cotidianos. Esta app se enfoca en los 22 Arcanos Mayores para lecturas más profundas."
+ },
+ "ui": {
+  "skip": "Saltar al contenido",
+  "close": "Cerrar",
+  "theme": "Cambiar entre claro y oscuro",
+  "lang": "Cambiar idioma",
+  "home": "DopaBrain Inicio"
+ }
 }
