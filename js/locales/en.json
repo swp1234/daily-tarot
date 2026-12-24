@@ -8,7 +8,7 @@
   "lead": "Tap three cards, whichever you feel like.",
   "result": "Your three cards today",
   "again": "Draw again",
-  "saved": "Today’s cards stay in this browser. Come back tomorrow for new ones.",
+  "saved": "Today’s cards stay in this browser.",
   "met": "You have met {n} of 22 cards so far."
  },
  "spots": [

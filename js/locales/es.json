@@ -8,7 +8,7 @@
   "lead": "Toca tres cartas, las que te llamen.",
   "result": "Tus tres cartas de hoy",
   "again": "Sacar otra vez",
-  "saved": "Las cartas de hoy se quedan en este navegador. Vuelve mañana por otras.",
+  "saved": "Las cartas de hoy se quedan en este navegador.",
   "met": "Hasta ahora has visto {n} de las 22 cartas."
  },
  "spots": [

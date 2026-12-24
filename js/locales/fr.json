@@ -8,7 +8,7 @@
   "lead": "Touchez trois cartes, celles qui vous attirent.",
   "result": "Vos trois cartes du jour",
   "again": "Tirer à nouveau",
-  "saved": "Les cartes du jour restent dans ce navigateur. Revenez demain pour en tirer d’autres.",
+  "saved": "Les cartes du jour restent dans ce navigateur.",
   "met": "Vous avez déjà vu {n} cartes sur 22."
  },
  "spots": [

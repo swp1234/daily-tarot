@@ -1,5 +1,5 @@
 // Network first; the cache is only for offline visits.
-const CACHE_NAME = 'daily-tarot-v9-cards';
+const CACHE_NAME = 'daily-tarot-v10-cards';
 const FILES = ['./', 'manifest.json', 'css/style.css', 'js/i18n.js', 'js/cards.js', 'js/app.js', 'icon-192.svg',
   'js/locales/ko.json', 'js/locales/en.json', 'js/locales/zh.json', 'js/locales/hi.json',
   'js/locales/ru.json', 'js/locales/ja.json', 'js/locales/es.json', 'js/locales/pt.json',
