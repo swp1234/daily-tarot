@@ -45,133 +45,155 @@
    "n": "El Loco",
    "k": "Un nuevo comienzo",
    "u": "Puedes dar el primer paso sin tener todo el plan. Hoy ayuda ir con el corazón ligero.",
-   "d": "Mira atrás una vez por si algo se te pasó con las prisas. Parar también es prepararse."
+   "d": "Mira atrás una vez por si algo se te pasó con las prisas. Parar también es prepararse.",
+   "q": "¿Qué empezarías si no tuviera que salir bien?"
   },
   {
    "n": "El Mago",
    "k": "La fuerza de empezar",
    "u": "Ya tienes en la mano lo que necesitas. Empieza con eso.",
-   "d": "Tantas opciones pueden dispersarte. Elige solo una."
+   "d": "Tantas opciones pueden dispersarte. Elige solo una.",
+   "q": "¿Qué tienes ya y todavía no has usado?"
   },
   {
    "n": "La Sacerdotisa",
    "k": "Intuición tranquila",
    "u": "No hay prisa por responder. Hay ideas que solo se oyen en silencio.",
-   "d": "Quizá otras voces tapan la tuya. Toma un poco de distancia."
+   "d": "Quizá otras voces tapan la tuya. Toma un poco de distancia.",
+   "q": "¿Qué sabes ya, pero no has dicho?"
   },
   {
    "n": "La Emperatriz",
    "k": "Cuidado generoso",
    "u": "Lo que has cuidado está creciendo. Cuidarte a ti también cuenta.",
-   "d": "¿Olvidaste tu parte por cuidar a los demás? Hoy empieza por ti."
+   "d": "¿Olvidaste tu parte por cuidar a los demás? Hoy empieza por ti.",
+   "q": "¿Qué está creciendo porque tú lo cuidas?"
   },
   {
    "n": "El Emperador",
    "k": "Reglas firmes",
    "u": "Con reglas claras todo es más fácil. Hoy ve en tu propio orden.",
-   "d": "Separa lo que debes mantener de la simple terquedad. Si aflojas un poco, nada se cae."
+   "d": "Separa lo que debes mantener de la simple terquedad. Si aflojas un poco, nada se cae.",
+   "q": "¿Qué regla tuya te hace el día más fácil?"
   },
   {
    "n": "El Hierofante",
    "k": "Un consejo fiable",
    "u": "Quien ya recorrió el camino puede ayudarte. Saber preguntar también es un talento.",
-   "d": "Lo que hace todo el mundo quizá no va contigo. Tu manera también vale."
+   "d": "Lo que hace todo el mundo quizá no va contigo. Tu manera también vale.",
+   "q": "¿El consejo de quién te gustaría oír hoy?"
   },
   {
    "n": "Los Enamorados",
    "k": "Elegir con el corazón",
    "u": "Cada vez está más claro hacia dónde va tu corazón. Elegir con sinceridad facilita las cosas.",
-   "d": "¿Quieres las dos cosas y dudas? Pregúntate primero qué quieres proteger."
+   "d": "¿Quieres las dos cosas y dudas? Pregúntate primero qué quieres proteger.",
+   "q": "¿Qué quieres proteger con esta decisión?"
   },
   {
    "n": "El Carro",
    "k": "Avanzar",
    "u": "Ya tienes dirección, así que adelante. La velocidad llega poco a poco.",
-   "d": "Con prisas te pasas el desvío. Comprueba antes la dirección."
+   "d": "Con prisas te pasas el desvío. Comprueba antes la dirección.",
+   "q": "¿Hacia dónde vas esta semana?"
   },
   {
    "n": "La Fuerza",
    "k": "Valor suave",
    "u": "No hace falta empujar fuerte. Mantener la calma es el valor de hoy.",
-   "d": "En un día cansado no tienes que ser fuerte. Descansar también es recuperarse."
+   "d": "En un día cansado no tienes que ser fuerte. Descansar también es recuperarse.",
+   "q": "¿Dónde funcionaría mejor la suavidad que la fuerza?"
   },
   {
    "n": "El Ermitaño",
    "k": "Tiempo a solas",
    "u": "Un paso atrás deja ver más. El tiempo a solas acerca la respuesta.",
-   "d": "Si llevas demasiado tiempo dándole vueltas a solas, cuéntaselo a alguien."
+   "d": "Si llevas demasiado tiempo dándole vueltas a solas, cuéntaselo a alguien.",
+   "q": "¿Cuándo fue la última vez que estuviste a solas sin el móvil?"
   },
   {
    "n": "La Rueda de la Fortuna",
    "k": "Cambio de rumbo",
    "u": "Las cosas se están moviendo. Pon la mano en lo que puedes cambiar.",
-   "d": "Un día torcido es solo una parte de la rueda. Ya viene la siguiente."
+   "d": "Un día torcido es solo una parte de la rueda. Ya viene la siguiente.",
+   "q": "¿Qué puedes cambiar hoy y qué no?"
   },
   {
    "n": "La Justicia",
    "k": "Un juicio justo",
    "u": "Separa los hechos de lo que sientes y verás el camino. Las decisiones justas duran.",
-   "d": "Quizá solo oyes una parte. Mira también la otra."
+   "d": "Quizá solo oyes una parte. Mira también la otra.",
+   "q": "¿Qué diría la otra parte?"
   },
   {
    "n": "El Colgado",
    "k": "Otro punto de vista",
    "u": "Parece una pausa, pero tu mirada está cambiando. Prueba a pensarlo al revés.",
-   "d": "Si la espera se alarga, suelta lo que puedas soltar."
+   "d": "Si la espera se alarga, suelta lo que puedas soltar.",
+   "q": "¿Cómo se ve esto del revés?"
   },
   {
    "n": "La Muerte",
    "k": "Final y cambio",
    "u": "Un final abre el siguiente capítulo. Al ordenar, haces sitio a lo nuevo.",
-   "d": "¿Sigues agarrando algo que ya terminó? Puedes soltarlo poco a poco."
+   "d": "¿Sigues agarrando algo que ya terminó? Puedes soltarlo poco a poco.",
+   "q": "¿Qué ha terminado ya?"
   },
   {
    "n": "La Templanza",
    "k": "El punto justo",
    "u": "Mezclando poco a poco se encuentra el punto. No pasarse es la habilidad de hoy.",
-   "d": "Si te inclinas hacia un lado, quita solo una cosa."
+   "d": "Si te inclinas hacia un lado, quita solo una cosa.",
+   "q": "¿Qué te sobra ahora y qué te falta?"
   },
   {
    "n": "El Diablo",
    "k": "Una tentación conocida",
    "u": "Fíjate en ese hábito que siempre te llama. Si lo ves, puedes elegir.",
-   "d": "Poco a poco te sueltas de algo. Vas bien."
+   "d": "Poco a poco te sueltas de algo. Vas bien.",
+   "q": "¿A qué recurres siempre sin pensarlo?"
   },
   {
    "n": "La Torre",
    "k": "Una revelación repentina",
    "u": "No salió como esperabas, pero te enseña algo. Lo que reconstruyas será más firme.",
-   "d": "¿Aplazas un gran cambio? Empieza por algo pequeño y temblará menos."
+   "d": "¿Aplazas un gran cambio? Empieza por algo pequeño y temblará menos.",
+   "q": "¿Qué sorpresa acabó ayudándote después?"
   },
   {
    "n": "La Estrella",
    "k": "Esperanza tranquila",
    "u": "Una pequeña luz marca el camino. Di en voz alta lo que deseas.",
-   "d": "Si la ilusión se ha apagado, ponte una meta muy pequeña."
+   "d": "Si la ilusión se ha apagado, ponte una meta muy pequeña.",
+   "q": "¿Qué esperas?"
   },
   {
    "n": "La Luna",
    "k": "Mente entre niebla",
    "u": "No pasa nada si aún no lo ves todo. Ve despacio hasta tenerlo claro.",
-   "d": "La niebla se va. Mide el tamaño real de esa preocupación."
+   "d": "La niebla se va. Mide el tamaño real de esa preocupación.",
+   "q": "¿Qué sabes con certeza y qué solo supones?"
   },
   {
    "n": "El Sol",
    "k": "Energía luminosa",
    "u": "Hoy no hace falta esconderse. Celebra a lo grande las buenas noticias.",
-   "d": "Detrás de las nubes el sol sigue ahí. Empieza por una pequeña alegría."
+   "d": "Detrás de las nubes el sol sigue ahí. Empieza por una pequeña alegría.",
+   "q": "¿Qué fue lo último que te hizo reír a carcajadas?"
   },
   {
    "n": "El Juicio",
    "k": "Una segunda llamada",
    "u": "Lo que has vivido empieza a encajar. Si quieres volver a intentar algo, es buen momento.",
-   "d": "Deja de volver a los errores de antes. Llévate solo lo aprendido."
+   "d": "Deja de volver a los errores de antes. Llévate solo lo aprendido.",
+   "q": "¿Qué te gustaría intentar una vez más?"
   },
   {
    "n": "El Mundo",
    "k": "Un círculo completo",
    "u": "Has dado la vuelta completa. Celebra lo que terminaste y luego elige lo siguiente.",
-   "d": "Ya casi está. Solo falta una pieza."
+   "d": "Ya casi está. Solo falta una pieza.",
+   "q": "¿Qué has terminado y aún no has celebrado?"
   }
  ],
  "all": {
@@ -215,5 +237,62 @@
   "theme": "Cambiar entre claro y oscuro",
   "lang": "Cambiar idioma",
   "home": "DopaBrain Inicio"
- }
+ },
+ "ask": "Una pregunta para hoy",
+ "places": [
+  [
+   [
+    "Piensa en algo que empezaste hace tiempo. ¿Qué te da ahora?",
+    "Piensa en un comienzo que se detuvo. ¿Qué te enseñó?"
+   ],
+   [
+    "Piensa en alguien que te cuidó o en alguien a quien cuidaste.",
+    "Piensa en una vez en que diste más de lo que tenías. ¿Qué te faltaba?"
+   ],
+   [
+    "Piensa en una vez en que te alegraste de haber esperado.",
+    "Piensa en una preocupación que resultó más pequeña de lo que parecía."
+   ],
+   [
+    "Piensa en un final que dejó sitio para algo nuevo.",
+    "Piensa en algo que todavía no has soltado del todo."
+   ]
+  ],
+  [
+   [
+    "Hoy va bien un paso pequeño. ¿Qué te llevaría solo diez minutos?",
+    "Elige una sola cosa hoy y deja el resto para mañana."
+   ],
+   [
+    "Di hoy una frase amable en voz alta, a alguien o a ti.",
+    "Si hoy te piden un favor, mira cuánta energía te queda antes de responder."
+   ],
+   [
+    "Dale hoy un rato de calma a una pregunta antes de responderla.",
+    "Si tus ideas dan vueltas, escribe la pregunta en una sola línea."
+   ],
+   [
+    "Busca qué ha cambiado ya desde el mes pasado.",
+    "Cambia hoy un hábito pequeño en lugar de todo a la vez."
+   ]
+  ],
+  [
+   [
+    "Decide qué te gustaría haber empezado dentro de una semana.",
+    "Antes de acelerar, decide adónde quieres llegar."
+   ],
+   [
+    "Decide a quién te gustaría ver más a menudo.",
+    "Decide una cosa que vas a guardar para ti."
+   ],
+   [
+    "Deja una decisión abierta hasta saber un poco más.",
+    "Decide a quién podrías pedirle otro punto de vista."
+   ],
+   [
+    "Decide qué te gustaría terminar primero.",
+    "Decide una cosa de la que puedes prescindir."
+   ]
+  ]
+ ]
 }

@@ -45,133 +45,155 @@
    "n": "Si Bodoh",
    "k": "Awal yang baru",
    "u": "Kamu bisa mengambil langkah pertama sebelum rencananya lengkap. Hati yang ringan membantu hari ini.",
-   "d": "Lihat sekali lagi apa ada yang terlewat karena buru-buru. Berhenti sejenak juga persiapan."
+   "d": "Lihat sekali lagi apa ada yang terlewat karena buru-buru. Berhenti sejenak juga persiapan.",
+   "q": "Apa yang akan kamu mulai kalau hasilnya tidak harus bagus?"
   },
   {
    "n": "Pesulap",
    "k": "Kekuatan memulai",
    "u": "Yang kamu butuhkan sudah ada di tangan. Mulai dari yang ada.",
-   "d": "Terlalu banyak pilihan bikin kamu terpencar. Pilih satu saja."
+   "d": "Terlalu banyak pilihan bikin kamu terpencar. Pilih satu saja.",
+   "q": "Apa yang sudah kamu punya tetapi belum pernah dipakai?"
   },
   {
    "n": "Pendeta Wanita",
    "k": "Intuisi yang tenang",
    "u": "Tidak perlu buru-buru menjawab. Ada pikiran yang baru terdengar saat sunyi.",
-   "d": "Suara orang lain mungkin menutupi suaramu. Ambil sedikit jarak."
+   "d": "Suara orang lain mungkin menutupi suaramu. Ambil sedikit jarak.",
+   "q": "Apa yang sudah kamu tahu tetapi belum kamu katakan?"
   },
   {
    "n": "Permaisuri",
    "k": "Perhatian yang hangat",
    "u": "Yang kamu rawat sedang tumbuh. Merawat diri juga termasuk.",
-   "d": "Apa kamu lupa bagianmu karena mengurus orang lain? Hari ini mulai dari dirimu."
+   "d": "Apa kamu lupa bagianmu karena mengurus orang lain? Hari ini mulai dari dirimu.",
+   "q": "Apa yang sedang tumbuh karena kamu merawatnya?"
   },
   {
    "n": "Kaisar",
    "k": "Aturan yang kokoh",
    "u": "Aturan yang jelas membuat segalanya lebih mudah. Hari ini ikuti urutanmu sendiri.",
-   "d": "Pisahkan yang harus dijaga dari sekadar keras kepala. Longgar sedikit tidak akan merusak apa pun."
+   "d": "Pisahkan yang harus dijaga dari sekadar keras kepala. Longgar sedikit tidak akan merusak apa pun.",
+   "q": "Aturanmu sendiri yang mana yang membuat hari lebih ringan?"
   },
   {
    "n": "Pendeta Agung",
    "k": "Nasihat yang bisa dipercaya",
    "u": "Orang yang sudah melewati jalan ini bisa membantu. Bertanya juga keahlian.",
-   "d": "Cara semua orang mungkin tidak cocok untukmu. Caramu sendiri juga boleh."
+   "d": "Cara semua orang mungkin tidak cocok untukmu. Caramu sendiri juga boleh.",
+   "q": "Nasihat siapa yang ingin kamu dengar hari ini?"
   },
   {
    "n": "Sepasang Kekasih",
    "k": "Pilihan hati",
    "u": "Arah hatimu makin jelas. Pilihan yang jujur membuat hubungan lebih ringan.",
-   "d": "Mau dua-duanya dan bingung? Tanya dulu apa yang ingin kamu jaga."
+   "d": "Mau dua-duanya dan bingung? Tanya dulu apa yang ingin kamu jaga.",
+   "q": "Apa yang ingin kamu lindungi dengan pilihan ini?"
   },
   {
    "n": "Kereta Perang",
    "k": "Bergerak maju",
    "u": "Arahnya sudah ada, jadi jalanlah. Kecepatan datang pelan-pelan.",
-   "d": "Kalau buru-buru, belokan bisa terlewat. Cek arahnya dulu."
+   "d": "Kalau buru-buru, belokan bisa terlewat. Cek arahnya dulu.",
+   "q": "Ke mana arahmu minggu ini?"
   },
   {
    "n": "Kekuatan",
    "k": "Keberanian yang lembut",
    "u": "Kamu tidak perlu mendorong keras. Tetap tenang adalah keberanian hari ini.",
-   "d": "Di hari yang lelah kamu tidak harus kuat. Istirahat juga pemulihan."
+   "d": "Di hari yang lelah kamu tidak harus kuat. Istirahat juga pemulihan.",
+   "q": "Di mana kelembutan lebih berhasil daripada paksaan?"
   },
   {
    "n": "Pertapa",
    "k": "Waktu sendiri",
    "u": "Mundur selangkah membuatmu melihat lebih banyak. Waktu sendiri mendekatkan jawaban.",
-   "d": "Kalau sudah terlalu lama memikirkannya sendiri, ceritakan ke seseorang."
+   "d": "Kalau sudah terlalu lama memikirkannya sendiri, ceritakan ke seseorang.",
+   "q": "Kapan terakhir kali kamu sendirian tanpa ponsel?"
   },
   {
    "n": "Roda Keberuntungan",
    "k": "Arus yang berubah",
    "u": "Keadaan sedang bergeser. Pegang bagian yang bisa kamu ubah.",
-   "d": "Hari yang kusut hanya satu bagian roda. Bagian berikutnya akan datang."
+   "d": "Hari yang kusut hanya satu bagian roda. Bagian berikutnya akan datang.",
+   "q": "Apa yang bisa kamu ubah hari ini, dan apa yang tidak?"
   },
   {
    "n": "Keadilan",
    "k": "Penilaian yang adil",
    "u": "Pisahkan fakta dari perasaan, jalannya akan terlihat. Pilihan yang adil bertahan lama.",
-   "d": "Mungkin kamu baru mendengar satu sisi. Lihat juga sisi lainnya."
+   "d": "Mungkin kamu baru mendengar satu sisi. Lihat juga sisi lainnya.",
+   "q": "Apa yang akan dikatakan pihak lain?"
   },
   {
    "n": "Orang yang Digantung",
    "k": "Sudut pandang lain",
    "u": "Kelihatannya berhenti, padahal cara pandangmu sedang berubah. Coba pikirkan terbalik.",
-   "d": "Kalau sudah lama menunggu, letakkan yang bisa kamu lepaskan."
+   "d": "Kalau sudah lama menunggu, letakkan yang bisa kamu lepaskan.",
+   "q": "Seperti apa hal ini kalau dilihat terbalik?"
   },
   {
    "n": "Kematian",
    "k": "Akhir dan perubahan",
    "u": "Akhir membuka bab berikutnya. Beres-beres memberi tempat untuk yang baru.",
-   "d": "Apa kamu masih memegang yang sudah selesai? Kamu bisa melepasnya sedikit demi sedikit."
+   "d": "Apa kamu masih memegang yang sudah selesai? Kamu bisa melepasnya sedikit demi sedikit.",
+   "q": "Apa yang sebenarnya sudah selesai?"
   },
   {
    "n": "Pengendalian Diri",
    "k": "Takaran yang pas",
    "u": "Campur sedikit demi sedikit dan kamu akan menemukan titik yang pas. Tidak berlebihan adalah keahlian hari ini.",
-   "d": "Kalau condong ke satu sisi, kurangi satu hal saja."
+   "d": "Kalau condong ke satu sisi, kurangi satu hal saja.",
+   "q": "Apa yang terlalu banyak sekarang, dan apa yang terlalu sedikit?"
   },
   {
    "n": "Iblis",
    "k": "Godaan yang akrab",
    "u": "Sadari kebiasaan yang selalu menarik tanganmu. Kalau sudah terlihat, kamu bisa memilih.",
-   "d": "Kamu pelan-pelan lepas dari sesuatu. Kamu melakukannya dengan baik."
+   "d": "Kamu pelan-pelan lepas dari sesuatu. Kamu melakukannya dengan baik.",
+   "q": "Apa yang selalu kamu ambil tanpa berpikir?"
   },
   {
    "n": "Menara",
    "k": "Kesadaran mendadak",
    "u": "Tidak sesuai dugaan, tapi ada yang jadi terlihat. Yang dibangun lagi akan lebih kuat.",
-   "d": "Menunda perubahan besar? Mulai dari yang kecil supaya guncangannya lebih ringan."
+   "d": "Menunda perubahan besar? Mulai dari yang kecil supaya guncangannya lebih ringan.",
+   "q": "Kejutan mana yang ternyata membantumu kemudian?"
   },
   {
    "n": "Bintang",
    "k": "Harapan yang tenang",
    "u": "Cahaya kecil menunjukkan arah. Ucapkan keinginanmu dengan suara keras.",
-   "d": "Kalau harapan memudar, buat satu tujuan yang sangat kecil."
+   "d": "Kalau harapan memudar, buat satu tujuan yang sangat kecil.",
+   "q": "Apa yang kamu harapkan?"
   },
   {
    "n": "Bulan",
    "k": "Pikiran yang samar",
    "u": "Tidak apa-apa belum melihat semuanya. Pelan-pelan saja sampai yakin.",
-   "d": "Kabut mulai hilang. Ukur seberapa besar kekhawatiran itu sebenarnya."
+   "d": "Kabut mulai hilang. Ukur seberapa besar kekhawatiran itu sebenarnya.",
+   "q": "Apa yang kamu tahu pasti, dan apa yang hanya kamu duga?"
   },
   {
    "n": "Matahari",
    "k": "Energi yang cerah",
    "u": "Hari ini kamu tidak perlu bersembunyi. Rayakan kabar baik sepuasnya.",
-   "d": "Di balik awan matahari tetap ada. Mulai dari kesenangan kecil."
+   "d": "Di balik awan matahari tetap ada. Mulai dari kesenangan kecil.",
+   "q": "Apa yang terakhir membuatmu tertawa keras?"
   },
   {
    "n": "Penghakiman",
    "k": "Panggilan kembali",
    "u": "Yang kamu lalui mulai tersambung. Kalau ingin mencoba lagi, sekarang waktu yang baik.",
-   "d": "Berhenti memanggil diri kembali ke kesalahan lama. Bawa pelajarannya saja."
+   "d": "Berhenti memanggil diri kembali ke kesalahan lama. Bawa pelajarannya saja.",
+   "q": "Apa yang ingin kamu coba sekali lagi?"
   },
   {
    "n": "Dunia",
    "k": "Satu putaran penuh",
    "u": "Kamu sudah menyelesaikan satu putaran. Rayakan yang selesai, lalu pilih yang berikutnya.",
-   "d": "Kamu hampir sampai. Tinggal satu potongan."
+   "d": "Kamu hampir sampai. Tinggal satu potongan.",
+   "q": "Apa yang sudah selesai tetapi belum kamu rayakan?"
   }
  ],
  "all": {
@@ -215,5 +237,62 @@
   "theme": "Ganti terang atau gelap",
   "lang": "Ganti bahasa",
   "home": "Beranda DopaBrain"
- }
+ },
+ "ask": "Pertanyaan untuk hari ini",
+ "places": [
+  [
+   [
+    "Ingat sesuatu yang dulu kamu mulai. Apa yang diberikannya kepadamu sekarang?",
+    "Ingat sesuatu yang sempat dimulai lalu berhenti. Apa yang kamu pelajari?"
+   ],
+   [
+    "Ingat orang yang pernah merawatmu, atau orang yang pernah kamu rawat.",
+    "Ingat saat kamu memberi lebih dari yang kamu punya. Apa yang kurang waktu itu?"
+   ],
+   [
+    "Ingat saat kamu bersyukur sudah menunggu.",
+    "Ingat kekhawatiran yang ternyata lebih kecil dari yang terlihat."
+   ],
+   [
+    "Ingat akhir yang memberi tempat bagi hal baru.",
+    "Ingat apakah ada yang belum sepenuhnya kamu lepaskan."
+   ]
+  ],
+  [
+   [
+    "Hari ini cocok untuk satu langkah kecil. Apa yang selesai dalam sepuluh menit?",
+    "Pilih satu hal hari ini dan sisakan yang lain untuk besok."
+   ],
+   [
+    "Ucapkan satu hal baik hari ini, kepada orang lain atau dirimu sendiri.",
+    "Kalau ada yang meminta tolong hari ini, cek dulu tenagamu sebelum menjawab."
+   ],
+   [
+    "Beri satu pertanyaan waktu tenang hari ini sebelum kamu menjawabnya.",
+    "Kalau pikiranmu berputar-putar, tulis pertanyaannya dalam satu baris."
+   ],
+   [
+    "Cari apa yang sudah berbeda dari bulan lalu.",
+    "Ubah satu kebiasaan kecil hari ini, bukan semuanya sekaligus."
+   ]
+  ],
+  [
+   [
+    "Tentukan apa yang ingin sudah kamu mulai seminggu lagi.",
+    "Sebelum mempercepat langkah, tentukan ke mana kamu ingin sampai."
+   ],
+   [
+    "Tentukan siapa yang ingin lebih sering kamu temui.",
+    "Tentukan satu hal yang akan kamu simpan untuk dirimu."
+   ],
+   [
+    "Biarkan satu keputusan terbuka sampai kamu tahu sedikit lebih banyak.",
+    "Tentukan siapa yang bisa kamu tanyai untuk sudut pandang lain."
+   ],
+   [
+    "Tentukan apa yang ingin kamu selesaikan lebih dulu.",
+    "Tentukan satu hal yang tidak apa-apa kalau tidak ada."
+   ]
+  ]
+ ]
 }

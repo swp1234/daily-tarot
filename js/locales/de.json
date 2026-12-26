@@ -45,133 +45,155 @@
    "n": "Der Narr",
    "k": "Ein neuer Anfang",
    "u": "Den ersten Schritt schaffst du auch ohne fertigen Plan. Heute hilft ein leichtes Herz.",
-   "d": "Schau einmal zurück, ob du in der Eile etwas übersehen hast. Anhalten gehört zur Vorbereitung."
+   "d": "Schau einmal zurück, ob du in der Eile etwas übersehen hast. Anhalten gehört zur Vorbereitung.",
+   "q": "Was würdest du anfangen, wenn es nicht gut werden müsste?"
   },
   {
    "n": "Der Magier",
    "k": "Die Kraft zu beginnen",
    "u": "Was du brauchst, hast du schon in der Hand. Fang damit an.",
-   "d": "So viele Möglichkeiten können dich zerstreuen. Wähle nur eine."
+   "d": "So viele Möglichkeiten können dich zerstreuen. Wähle nur eine.",
+   "q": "Was hast du schon, aber noch nie benutzt?"
   },
   {
    "n": "Die Hohepriesterin",
    "k": "Leise Intuition",
    "u": "Du musst nicht sofort antworten. Manche Gedanken hört man nur in der Stille.",
-   "d": "Andere Stimmen übertönen vielleicht deine. Nimm etwas Abstand."
+   "d": "Andere Stimmen übertönen vielleicht deine. Nimm etwas Abstand.",
+   "q": "Was weißt du schon, hast es aber noch nicht gesagt?"
   },
   {
    "n": "Die Herrscherin",
    "k": "Großzügige Fürsorge",
    "u": "Was du gepflegt hast, wächst. Dich um dich selbst zu kümmern zählt auch.",
-   "d": "Hast du vor lauter Fürsorge dich selbst vergessen? Fang heute bei dir an."
+   "d": "Hast du vor lauter Fürsorge dich selbst vergessen? Fang heute bei dir an.",
+   "q": "Was wächst, weil du dich darum kümmerst?"
   },
   {
    "n": "Der Herrscher",
    "k": "Feste Regeln",
    "u": "Klare Regeln machen es leichter. Geh heute in deiner eigenen Reihenfolge vor.",
-   "d": "Trenne Wichtiges von reiner Sturheit. Etwas lockerer lassen macht nichts kaputt."
+   "d": "Trenne Wichtiges von reiner Sturheit. Etwas lockerer lassen macht nichts kaputt.",
+   "q": "Welche eigene Regel macht dir den Tag leichter?"
   },
   {
    "n": "Der Hierophant",
    "k": "Verlässlicher Rat",
    "u": "Wer den Weg schon gegangen ist, kann helfen. Fragen ist auch ein Können.",
-   "d": "Was alle machen, passt vielleicht nicht zu dir. Dein eigener Weg ist auch gut."
+   "d": "Was alle machen, passt vielleicht nicht zu dir. Dein eigener Weg ist auch gut.",
+   "q": "Wessen Rat möchtest du heute hören?"
   },
   {
    "n": "Die Liebenden",
    "k": "Eine Herzenswahl",
    "u": "Es wird klar, wohin dein Herz will. Eine ehrliche Wahl macht vieles leichter.",
-   "d": "Willst du beides und kannst dich nicht entscheiden? Frag zuerst, was du bewahren willst."
+   "d": "Willst du beides und kannst dich nicht entscheiden? Frag zuerst, was du bewahren willst.",
+   "q": "Was willst du mit dieser Entscheidung schützen?"
   },
   {
    "n": "Der Wagen",
    "k": "Vorwärts",
    "u": "Die Richtung steht, also los. Das Tempo kommt nach und nach.",
-   "d": "In der Eile verpasst man die Abzweigung. Prüfe erst die Richtung."
+   "d": "In der Eile verpasst man die Abzweigung. Prüfe erst die Richtung.",
+   "q": "Wohin gehst du diese Woche?"
   },
   {
    "n": "Die Kraft",
    "k": "Sanfter Mut",
    "u": "Du musst nicht drücken. Ruhig bleiben ist der Mut von heute.",
-   "d": "An einem müden Tag musst du nicht stark sein. Ausruhen gibt auch Kraft."
+   "d": "An einem müden Tag musst du nicht stark sein. Ausruhen gibt auch Kraft.",
+   "q": "Wo wirkt Sanftheit besser als Druck?"
   },
   {
    "n": "Der Eremit",
    "k": "Zeit für dich",
    "u": "Einen Schritt zurück sieht man mehr. Zeit allein bringt die Antwort näher.",
-   "d": "Wenn du schon zu lange allein grübelst, erzähl es jemandem."
+   "d": "Wenn du schon zu lange allein grübelst, erzähl es jemandem.",
+   "q": "Wann warst du zuletzt allein, ohne Handy?"
   },
   {
    "n": "Rad des Schicksals",
    "k": "Die Strömung dreht",
    "u": "Es kommt Bewegung hinein. Leg die Hand an das, was du ändern kannst.",
-   "d": "Ein verkorkster Tag ist nur ein Teil des Rads. Der nächste kommt."
+   "d": "Ein verkorkster Tag ist nur ein Teil des Rads. Der nächste kommt.",
+   "q": "Was kannst du heute ändern und was nicht?"
   },
   {
    "n": "Die Gerechtigkeit",
    "k": "Ein faires Urteil",
    "u": "Trenne Fakten von Gefühlen, dann siehst du den Weg. Faire Entscheidungen halten lange.",
-   "d": "Vielleicht hörst du nur eine Seite. Schau dir auch die andere an."
+   "d": "Vielleicht hörst du nur eine Seite. Schau dir auch die andere an.",
+   "q": "Was würde die andere Seite sagen?"
   },
   {
    "n": "Der Gehängte",
    "k": "Ein anderer Blick",
    "u": "Es sieht nach Stillstand aus, aber dein Blick verändert sich. Denk es einmal andersherum.",
-   "d": "Wenn das Warten lang wird, leg ab, was du ablegen kannst."
+   "d": "Wenn das Warten lang wird, leg ab, was du ablegen kannst.",
+   "q": "Wie sieht das auf den Kopf gestellt aus?"
   },
   {
    "n": "Der Tod",
    "k": "Ende und Wandel",
    "u": "Ein Ende öffnet das nächste Kapitel. Aufräumen schafft Platz für Neues.",
-   "d": "Hältst du etwas fest, das schon vorbei ist? Du kannst es Stück für Stück loslassen."
+   "d": "Hältst du etwas fest, das schon vorbei ist? Du kannst es Stück für Stück loslassen.",
+   "q": "Was ist schon vorbei?"
   },
   {
    "n": "Die Mäßigkeit",
    "k": "Das richtige Maß",
    "u": "Misch nach und nach, dann findest du den Punkt. Nicht zu viel ist heute die Kunst.",
-   "d": "Wenn du zu einer Seite neigst, nimm nur eine Sache weg."
+   "d": "Wenn du zu einer Seite neigst, nimm nur eine Sache weg.",
+   "q": "Wovon hast du gerade zu viel und wovon zu wenig?"
   },
   {
    "n": "Der Teufel",
    "k": "Ein vertrauter Sog",
    "u": "Achte auf die Gewohnheit, nach der du immer greifst. Wenn du sie siehst, kannst du wählen.",
-   "d": "Du löst dich langsam von etwas. Du machst das gut."
+   "d": "Du löst dich langsam von etwas. Du machst das gut.",
+   "q": "Wonach greifst du immer wieder, ohne nachzudenken?"
   },
   {
    "n": "Der Turm",
    "k": "Eine plötzliche Einsicht",
    "u": "Es kam anders als gedacht, aber du siehst jetzt etwas. Neu gebaut wird es stabiler.",
-   "d": "Schiebst du eine große Veränderung auf? Fang klein an, dann wackelt es weniger."
+   "d": "Schiebst du eine große Veränderung auf? Fang klein an, dann wackelt es weniger.",
+   "q": "Welche Überraschung hat dir später geholfen?"
   },
   {
    "n": "Der Stern",
    "k": "Ruhige Hoffnung",
    "u": "Ein kleines Licht zeigt den Weg. Sprich laut aus, was du dir wünschst.",
-   "d": "Wenn die Hoffnung blasser wird, setz dir ein ganz kleines Ziel."
+   "d": "Wenn die Hoffnung blasser wird, setz dir ein ganz kleines Ziel.",
+   "q": "Worauf hoffst du?"
   },
   {
    "n": "Der Mond",
    "k": "Nebel im Kopf",
    "u": "Du musst noch nicht alles sehen. Geh langsam, bis du sicher bist.",
-   "d": "Der Nebel lichtet sich. Miss, wie groß die Sorge wirklich ist."
+   "d": "Der Nebel lichtet sich. Miss, wie groß die Sorge wirklich ist.",
+   "q": "Was weißt du sicher und was vermutest du nur?"
   },
   {
    "n": "Die Sonne",
    "k": "Helle Energie",
    "u": "Heute musst du dich nicht verstecken. Freu dich laut über gute Nachrichten.",
-   "d": "Hinter den Wolken ist die Sonne noch da. Fang mit einer kleinen Freude an."
+   "d": "Hinter den Wolken ist die Sonne noch da. Fang mit einer kleinen Freude an.",
+   "q": "Was hat dich zuletzt laut zum Lachen gebracht?"
   },
   {
    "n": "Das Gericht",
    "k": "Ein Ruf zurück",
    "u": "Was du erlebt hast, fügt sich zusammen. Wenn du etwas noch einmal versuchen willst, passt es jetzt.",
-   "d": "Ruf dich nicht ständig zu alten Fehlern zurück. Nimm nur mit, was du gelernt hast."
+   "d": "Ruf dich nicht ständig zu alten Fehlern zurück. Nimm nur mit, was du gelernt hast.",
+   "q": "Was möchtest du noch einmal versuchen?"
   },
   {
    "n": "Die Welt",
    "k": "Ein voller Kreis",
    "u": "Du bist einmal ganz herum. Feiere, was du geschafft hast, und wähle dann das Nächste.",
-   "d": "Du bist fast da. Es fehlt nur ein Teil."
+   "d": "Du bist fast da. Es fehlt nur ein Teil.",
+   "q": "Was hast du geschafft, aber noch nicht gefeiert?"
   }
  ],
  "all": {
@@ -215,5 +237,62 @@
   "theme": "Hell oder dunkel",
   "lang": "Sprache ändern",
   "home": "DopaBrain Startseite"
- }
+ },
+ "ask": "Eine Frage für heute",
+ "places": [
+  [
+   [
+    "Denk an etwas, das du früher begonnen hast. Was gibt es dir heute?",
+    "Denk an einen Anfang, der stecken geblieben ist. Was hast du daraus gelernt?"
+   ],
+   [
+    "Denk an jemanden, der sich um dich gekümmert hat oder um den du dich gekümmert hast.",
+    "Denk an eine Zeit, in der du mehr gegeben hast, als du hattest. Was hat dir gefehlt?"
+   ],
+   [
+    "Denk an einen Moment, in dem sich das Warten gelohnt hat.",
+    "Denk an eine Sorge, die kleiner war, als sie aussah."
+   ],
+   [
+    "Denk an ein Ende, das Platz für etwas Neues gemacht hat.",
+    "Denk an etwas, das du noch nicht ganz losgelassen hast."
+   ]
+  ],
+  [
+   [
+    "Heute passt ein kleiner Schritt. Was dauert nur zehn Minuten?",
+    "Such dir heute eine Sache aus und lass den Rest für morgen."
+   ],
+   [
+    "Sag heute etwas Freundliches laut, zu jemandem oder zu dir selbst.",
+    "Wenn dich heute jemand um etwas bittet, prüf vor der Antwort deine eigene Kraft."
+   ],
+   [
+    "Gib heute einer Frage etwas Ruhe, bevor du sie beantwortest.",
+    "Wenn sich deine Gedanken im Kreis drehen, schreib die Frage in einer Zeile auf."
+   ],
+   [
+    "Such, was sich seit letztem Monat schon verändert hat.",
+    "Ändere heute eine kleine Gewohnheit statt alles auf einmal."
+   ]
+  ],
+  [
+   [
+    "Entscheide, was du in einer Woche gern begonnen hättest.",
+    "Entscheide, wo du ankommen willst, bevor du schneller wirst."
+   ],
+   [
+    "Entscheide, wen du gern öfter sehen möchtest.",
+    "Entscheide, was du für dich behältst."
+   ],
+   [
+    "Lass eine Entscheidung offen, bis du etwas mehr weißt.",
+    "Entscheide, wen du nach einer anderen Sicht fragen könntest."
+   ],
+   [
+    "Entscheide, was du zuerst abschließen möchtest.",
+    "Entscheide, worauf du verzichten kannst."
+   ]
+  ]
+ ]
 }

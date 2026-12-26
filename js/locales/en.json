@@ -45,133 +45,155 @@
    "n": "The Fool",
    "k": "A fresh start",
    "u": "You can take the first step before the plan is finished. A light heart helps today.",
-   "d": "Look back once for anything you missed in a hurry. Pausing is part of getting ready."
+   "d": "Look back once for anything you missed in a hurry. Pausing is part of getting ready.",
+   "q": "What would you begin if it did not have to be good?"
   },
   {
    "n": "The Magician",
    "k": "The power to begin",
    "u": "You already hold what you need. Start with what you have.",
-   "d": "So many options can scatter you. Choose just one."
+   "d": "So many options can scatter you. Choose just one.",
+   "q": "What do you already have that you have not used yet?"
   },
   {
    "n": "The High Priestess",
    "k": "Quiet intuition",
    "u": "There is no rush to answer. Some thoughts only show up when it is quiet.",
-   "d": "Other voices may be drowning out your own. Take a little distance."
+   "d": "Other voices may be drowning out your own. Take a little distance.",
+   "q": "What do you already know but have not said?"
   },
   {
    "n": "The Empress",
    "k": "Generous care",
    "u": "What you have tended is growing. Looking after yourself counts too.",
-   "d": "Did you forget your own share while caring for others? Start with yourself today."
+   "d": "Did you forget your own share while caring for others? Start with yourself today.",
+   "q": "What is growing because you take care of it?"
   },
   {
    "n": "The Emperor",
    "k": "Solid ground rules",
    "u": "Clear rules make things easier. Move in your own order today.",
-   "d": "Separate what must hold from plain stubbornness. Loosening a little will not break anything."
+   "d": "Separate what must hold from plain stubbornness. Loosening a little will not break anything.",
+   "q": "Which rule of your own makes the day easier?"
   },
   {
    "n": "The Hierophant",
    "k": "Advice you can trust",
    "u": "Someone who has walked this road can help. Asking is a skill.",
-   "d": "The way everyone does it may not suit you. Your own way is fine."
+   "d": "The way everyone does it may not suit you. Your own way is fine.",
+   "q": "Whose advice would you like to hear today?"
   },
   {
    "n": "The Lovers",
    "k": "A choice of the heart",
    "u": "It is getting clear where your heart leans. An honest choice makes things easier.",
-   "d": "Do you want both and cannot decide? Ask first what you want to protect."
+   "d": "Do you want both and cannot decide? Ask first what you want to protect.",
+   "q": "What do you want to protect with this choice?"
   },
   {
    "n": "The Chariot",
    "k": "Moving forward",
    "u": "You have a direction, so go. Speed comes little by little.",
-   "d": "Rushing makes you miss the turn. Check the direction first."
+   "d": "Rushing makes you miss the turn. Check the direction first.",
+   "q": "Where are you heading this week?"
   },
   {
    "n": "Strength",
    "k": "Gentle courage",
    "u": "You do not have to push hard. Staying calm is today’s courage.",
-   "d": "On a tired day you do not have to be strong. Rest is recovery too."
+   "d": "On a tired day you do not have to be strong. Rest is recovery too.",
+   "q": "Where would gentleness work better than force?"
   },
   {
    "n": "The Hermit",
    "k": "Time alone",
    "u": "One step back shows you more. Time alone brings the answer closer.",
-   "d": "If you have worried alone for too long, tell someone."
+   "d": "If you have worried alone for too long, tell someone.",
+   "q": "When were you last alone without your phone?"
   },
   {
    "n": "Wheel of Fortune",
    "k": "A turning tide",
    "u": "Things are shifting. Put your hand on the part you can change.",
-   "d": "A tangled day is one part of the wheel. The next part is coming."
+   "d": "A tangled day is one part of the wheel. The next part is coming.",
+   "q": "What can you change today, and what can you not?"
   },
   {
    "n": "Justice",
    "k": "A fair judgement",
    "u": "Separate facts from feelings and the way appears. Fair choices last.",
-   "d": "You may be hearing only one side. Look at the other one too."
+   "d": "You may be hearing only one side. Look at the other one too.",
+   "q": "What would the other side say?"
   },
   {
    "n": "The Hanged Man",
    "k": "Another angle",
    "u": "It looks like a standstill, but your view is changing. Try thinking upside down.",
-   "d": "If the wait has been long, put down whatever you can."
+   "d": "If the wait has been long, put down whatever you can.",
+   "q": "What does this look like upside down?"
   },
   {
    "n": "Death",
    "k": "Endings and change",
    "u": "An ending opens the next chapter. Clearing up makes room for something new.",
-   "d": "Are you holding on to something already over? You can let go bit by bit."
+   "d": "Are you holding on to something already over? You can let go bit by bit.",
+   "q": "What is already over?"
   },
   {
    "n": "Temperance",
    "k": "The right balance",
    "u": "Mix a little at a time and you find the right point. Not too much is today’s skill.",
-   "d": "If you are leaning to one side, take away just one thing."
+   "d": "If you are leaning to one side, take away just one thing.",
+   "q": "What do you have too much of now, and what too little?"
   },
   {
    "n": "The Devil",
    "k": "A familiar pull",
    "u": "Notice the habit your hand keeps reaching for. Once you see it, you can choose.",
-   "d": "You are slowly getting free of something. You are doing well."
+   "d": "You are slowly getting free of something. You are doing well.",
+   "q": "What do you keep reaching for without thinking?"
   },
   {
    "n": "The Tower",
    "k": "A sudden insight",
    "u": "It did not go as expected, yet it shows you something. What you rebuild will be stronger.",
-   "d": "Are you putting off a big change? Start small and it shakes you less."
+   "d": "Are you putting off a big change? Start small and it shakes you less.",
+   "q": "Which surprise turned out to help you later?"
   },
   {
    "n": "The Star",
    "k": "Calm hope",
    "u": "A small light shows the way. Say out loud what you wish for.",
-   "d": "If hope has faded, set one very small goal."
+   "d": "If hope has faded, set one very small goal.",
+   "q": "What are you hoping for?"
   },
   {
    "n": "The Moon",
    "k": "A hazy mind",
    "u": "It is fine not to see everything yet. Go slowly until you are sure.",
-   "d": "The fog is lifting. Measure how big that worry really is."
+   "d": "The fog is lifting. Measure how big that worry really is.",
+   "q": "What do you know for sure, and what are you only guessing?"
   },
   {
    "n": "The Sun",
    "k": "Bright energy",
    "u": "You do not need to hide today. Enjoy good news loudly.",
-   "d": "Behind the clouds the sun is still there. Start with a small joy."
+   "d": "Behind the clouds the sun is still there. Start with a small joy.",
+   "q": "What last made you laugh out loud?"
   },
   {
    "n": "Judgement",
    "k": "A call to return",
    "u": "What you have been through comes together. If you want to try something again, now is good.",
-   "d": "Stop calling yourself back to old mistakes. Take only what you learned."
+   "d": "Stop calling yourself back to old mistakes. Take only what you learned.",
+   "q": "What would you like to try once more?"
   },
   {
    "n": "The World",
    "k": "One full circle",
    "u": "You have come full circle. Celebrate what you finished, then choose what is next.",
-   "d": "You are almost there. Only one piece is missing."
+   "d": "You are almost there. Only one piece is missing.",
+   "q": "What have you finished but not celebrated yet?"
   }
  ],
  "all": {
@@ -215,5 +237,62 @@
   "theme": "Switch light or dark",
   "lang": "Change language",
   "home": "DopaBrain Home"
- }
+ },
+ "ask": "A question for today",
+ "places": [
+  [
+   [
+    "Think of something you started earlier. What is it giving you now?",
+    "Think of a start that stalled. What did it teach you?"
+   ],
+   [
+    "Think of someone who looked after you, or someone you looked after.",
+    "Think of a time you gave more than you had. What was missing then?"
+   ],
+   [
+    "Think of a time when you were glad you waited.",
+    "Think of a worry that turned out smaller than it looked."
+   ],
+   [
+    "Think of an ending that made room for something new.",
+    "Think of something you have not quite let go of yet."
+   ]
+  ],
+  [
+   [
+    "One small step suits today. What would take only ten minutes?",
+    "Choose one thing today and leave the rest for tomorrow."
+   ],
+   [
+    "Say one kind thing out loud today, to someone else or to yourself.",
+    "If someone asks you for a favor today, check your own energy before you answer."
+   ],
+   [
+    "Give one question some quiet time today before you answer it.",
+    "If your thoughts are going in circles, write the question down in one line."
+   ],
+   [
+    "Look for what is already different from last month.",
+    "Change one small habit today instead of everything at once."
+   ]
+  ],
+  [
+   [
+    "Decide what you would like to have started a week from now.",
+    "Before you speed up, decide where you want to arrive."
+   ],
+   [
+    "Decide whom you would like to see more often.",
+    "Decide on one thing you will keep for yourself."
+   ],
+   [
+    "Leave one decision open until you know a little more.",
+    "Decide whom you could ask for another view."
+   ],
+   [
+    "Decide what you would like to finish first.",
+    "Decide on one thing you can do without."
+   ]
+  ]
+ ]
 }

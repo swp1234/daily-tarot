@@ -80,7 +80,7 @@
     const box = document.createElement("article");
     box.className = "dt-reading";
     const body = document.createElement("div");
-    body.append(element("p", "dt-spot", `${t("spots")[i]} · ${side(card)}`), element("h2", "", text.k), element("p", "", card.r ? text.d : text.u));
+    body.append(element("p", "dt-spot", `${t("spots")[i]} · ${side(card)}`), element("h2", "", text.k), element("p", "", card.r ? text.d : text.u), element("p", "dt-place", t("places")[i][MOODS[card.c]][card.r ? 1 : 0]));
     box.append(face(card, true), body);
     return box;
   }
@@ -100,6 +100,9 @@
     if (!done) return;
     $("themeTitle").textContent = theme().t;
     $("themeText").textContent = theme().x;
+    // The question belongs to the middle card, the one for the present.
+    $("ask").textContent = t("ask");
+    $("askText").textContent = t("cards")[cards[1].c].q;
     $("met").textContent = t("app.met").replace("{n}", met.size);
   }
   function render() {

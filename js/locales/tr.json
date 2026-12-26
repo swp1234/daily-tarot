@@ -45,133 +45,155 @@
    "n": "Deli",
    "k": "Yeni bir başlangıç",
    "u": "Plan bitmeden de ilk adımı atabilirsiniz. Bugün hafif bir kalp işe yarar.",
-   "d": "Acele ederken kaçırdığınız bir şey var mı, bir kez bakın. Durmak da hazırlıktır."
+   "d": "Acele ederken kaçırdığınız bir şey var mı, bir kez bakın. Durmak da hazırlıktır.",
+   "q": "İyi olması gerekmeseydi neye başlardın?"
   },
   {
    "n": "Büyücü",
    "k": "Başlama gücü",
    "u": "İhtiyacınız olan zaten elinizde. Olanla başlayın.",
-   "d": "Çok seçenek sizi dağıtabilir. Yalnızca birini seçin."
+   "d": "Çok seçenek sizi dağıtabilir. Yalnızca birini seçin.",
+   "q": "Elinde olup da henüz kullanmadığın ne var?"
   },
   {
    "n": "Azize",
    "k": "Sessiz sezgi",
    "u": "Cevap için acele yok. Bazı düşünceler ancak sessizlikte duyulur.",
-   "d": "Başka sesler sizinkini bastırıyor olabilir. Biraz uzaklaşın."
+   "d": "Başka sesler sizinkini bastırıyor olabilir. Biraz uzaklaşın.",
+   "q": "Bildiğin ama henüz söylemediğin ne var?"
   },
   {
    "n": "İmparatoriçe",
    "k": "Cömert özen",
    "u": "Emek verdiğiniz şey büyüyor. Kendinize bakmak da buna dahil.",
-   "d": "Başkalarıyla ilgilenirken kendi payınızı unuttunuz mu? Bugün önce siz."
+   "d": "Başkalarıyla ilgilenirken kendi payınızı unuttunuz mu? Bugün önce siz.",
+   "q": "Sen baktığın için büyüyen ne var?"
   },
   {
    "n": "İmparator",
    "k": "Sağlam kurallar",
    "u": "Net kurallar işi kolaylaştırır. Bugün kendi sıranızla ilerleyin.",
-   "d": "Korunması gerekeni inattan ayırın. Biraz gevşetmek hiçbir şeyi yıkmaz."
+   "d": "Korunması gerekeni inattan ayırın. Biraz gevşetmek hiçbir şeyi yıkmaz.",
+   "q": "Hangi kuralın gününü kolaylaştırıyor?"
   },
   {
    "n": "Aziz",
    "k": "Güvenilir öğüt",
    "u": "Bu yoldan geçmiş biri yardım edebilir. Sormak da bir beceridir.",
-   "d": "Herkesin yöntemi size uymayabilir. Kendi yolunuz da olur."
+   "d": "Herkesin yöntemi size uymayabilir. Kendi yolunuz da olur.",
+   "q": "Bugün kimin öğüdünü duymak isterdin?"
   },
   {
    "n": "Âşıklar",
    "k": "Kalbin seçimi",
    "u": "Kalbinizin yönü netleşiyor. Dürüst bir seçim işleri kolaylaştırır.",
-   "d": "İkisini de isteyip karar veremiyor musunuz? Önce neyi korumak istediğinizi sorun."
+   "d": "İkisini de isteyip karar veremiyor musunuz? Önce neyi korumak istediğinizi sorun.",
+   "q": "Bu seçimle neyi korumak istiyorsun?"
   },
   {
    "n": "Savaş Arabası",
    "k": "İlerlemek",
    "u": "Yönünüz belli, öyleyse yola çıkın. Hız yavaş yavaş gelir.",
-   "d": "Aceleyle dönüş kaçar. Önce yönü kontrol edin."
+   "d": "Aceleyle dönüş kaçar. Önce yönü kontrol edin.",
+   "q": "Bu hafta nereye gidiyorsun?"
   },
   {
    "n": "Güç",
    "k": "Yumuşak cesaret",
    "u": "Zorlamanız gerekmez. Sakin kalmak bugünün cesaretidir.",
-   "d": "Yorgun bir günde güçlü olmak zorunda değilsiniz. Dinlenmek de iyileştirir."
+   "d": "Yorgun bir günde güçlü olmak zorunda değilsiniz. Dinlenmek de iyileştirir.",
+   "q": "Nerede yumuşaklık güçten daha çok işe yarar?"
   },
   {
    "n": "Ermiş",
    "k": "Yalnız zaman",
    "u": "Bir adım geriden daha çok şey görünür. Yalnız geçen zaman cevabı yaklaştırır.",
-   "d": "Uzun süredir tek başınıza düşünüyorsanız birine anlatın."
+   "d": "Uzun süredir tek başınıza düşünüyorsanız birine anlatın.",
+   "q": "En son ne zaman telefonsuz ve tek başınaydın?"
   },
   {
    "n": "Kader Çarkı",
    "k": "Değişen akış",
    "u": "Bir şeyler değişiyor. Değiştirebileceğiniz yere elinizi koyun.",
-   "d": "Ters giden gün de çarkın bir parçası. Sıradaki parça geliyor."
+   "d": "Ters giden gün de çarkın bir parçası. Sıradaki parça geliyor.",
+   "q": "Bugün neyi değiştirebilirsin, neyi değiştiremezsin?"
   },
   {
    "n": "Adalet",
    "k": "Adil karar",
    "u": "Gerçekleri duygulardan ayırın, yol görünür. Adil seçimler uzun sürer.",
-   "d": "Yalnızca bir tarafı duyuyor olabilirsiniz. Diğerine de bakın."
+   "d": "Yalnızca bir tarafı duyuyor olabilirsiniz. Diğerine de bakın.",
+   "q": "Karşı taraf ne derdi?"
   },
   {
    "n": "Asılan Adam",
    "k": "Başka bir açı",
    "u": "Durmuş gibi görünse de bakışınız değişiyor. Tersten düşünmeyi deneyin.",
-   "d": "Bekleyiş uzadıysa bırakabildiklerinizi bırakın."
+   "d": "Bekleyiş uzadıysa bırakabildiklerinizi bırakın.",
+   "q": "Bu işe tersinden bakınca ne görünüyor?"
   },
   {
    "n": "Ölüm",
    "k": "Bitiş ve değişim",
    "u": "Bir bitiş sonraki bölümü açar. Toparlamak yeniye yer açar.",
-   "d": "Çoktan bitmiş bir şeye mi tutunuyorsunuz? Azar azar bırakabilirsiniz."
+   "d": "Çoktan bitmiş bir şeye mi tutunuyorsunuz? Azar azar bırakabilirsiniz.",
+   "q": "Aslında çoktan biten ne var?"
   },
   {
    "n": "Denge",
    "k": "Doğru ölçü",
    "u": "Azar azar karıştırınca doğru nokta bulunur. Aşırıya kaçmamak bugünün becerisidir.",
-   "d": "Bir yana kaydıysanız yalnızca bir şeyi azaltın."
+   "d": "Bir yana kaydıysanız yalnızca bir şeyi azaltın.",
+   "q": "Şu an ne çok fazla, ne çok az?"
   },
   {
    "n": "Şeytan",
    "k": "Tanıdık bir çekim",
    "u": "Elinizin hep gittiği alışkanlığı fark edin. Görünce seçebilirsiniz.",
-   "d": "Bir şeyden yavaş yavaş kurtuluyorsunuz. İyi gidiyorsunuz."
+   "d": "Bir şeyden yavaş yavaş kurtuluyorsunuz. İyi gidiyorsunuz.",
+   "q": "Düşünmeden hep neye uzanıyorsun?"
   },
   {
    "n": "Kule",
    "k": "Ani bir farkındalık",
    "u": "Beklediğiniz gibi olmadı ama size bir şey gösterdi. Yeniden kurduğunuz daha sağlam olur.",
-   "d": "Büyük bir değişimi mi erteliyorsunuz? Küçükten başlarsanız daha az sarsılırsınız."
+   "d": "Büyük bir değişimi mi erteliyorsunuz? Küçükten başlarsanız daha az sarsılırsınız.",
+   "q": "Hangi sürpriz sonradan sana yardım etti?"
   },
   {
    "n": "Yıldız",
    "k": "Sakin umut",
    "u": "Küçük bir ışık yolu gösterir. Dileğinizi yüksek sesle söyleyin.",
-   "d": "Umut solduysa çok küçük bir hedef koyun."
+   "d": "Umut solduysa çok küçük bir hedef koyun.",
+   "q": "Ne umuyorsun?"
   },
   {
    "n": "Ay",
    "k": "Bulanık zihin",
    "u": "Henüz her şeyi görmemek sorun değil. Emin olana kadar yavaş gidin.",
-   "d": "Sis dağılıyor. O kaygının gerçek boyutunu ölçün."
+   "d": "Sis dağılıyor. O kaygının gerçek boyutunu ölçün.",
+   "q": "Neyi kesin biliyorsun, neyi yalnızca tahmin ediyorsun?"
   },
   {
    "n": "Güneş",
    "k": "Parlak enerji",
    "u": "Bugün saklanmanıza gerek yok. İyi habere doya doya sevinin.",
-   "d": "Bulutların ardında güneş hâlâ orada. Küçük bir mutlulukla başlayın."
+   "d": "Bulutların ardında güneş hâlâ orada. Küçük bir mutlulukla başlayın.",
+   "q": "Seni en son kahkahayla güldüren neydi?"
   },
   {
    "n": "Mahkeme",
    "k": "Geri çağıran ses",
    "u": "Yaşadıklarınız bir çizgide birleşiyor. Bir şeyi yeniden denemek istiyorsanız şimdi iyi bir zaman.",
-   "d": "Kendinizi eski hatalara çağırmayı bırakın. Yalnızca öğrendiğinizi alın."
+   "d": "Kendinizi eski hatalara çağırmayı bırakın. Yalnızca öğrendiğinizi alın.",
+   "q": "Neyi bir kez daha denemek isterdin?"
   },
   {
    "n": "Dünya",
    "k": "Tam bir tur",
    "u": "Tam bir tur attınız. Bitirdiğinizi kutlayın, sonra sıradakini seçin.",
-   "d": "Neredeyse tamam. Yalnızca bir parça eksik."
+   "d": "Neredeyse tamam. Yalnızca bir parça eksik.",
+   "q": "Bitirip de henüz kutlamadığın ne var?"
   }
  ],
  "all": {
@@ -215,5 +237,62 @@
   "theme": "Açık veya koyu yap",
   "lang": "Dili değiştir",
   "home": "DopaBrain Ana Sayfa"
- }
+ },
+ "ask": "Bugün için bir soru",
+ "places": [
+  [
+   [
+    "Eskiden başladığın bir şeyi düşün. Şimdi sana ne veriyor?",
+    "Yarıda kalan bir başlangıcı düşün. Sana ne öğretti?"
+   ],
+   [
+    "Seninle ilgilenen birini ya da senin ilgilendiğin birini düşün.",
+    "Elindekinden fazlasını verdiğin bir zamanı düşün. O zaman ne eksikti?"
+   ],
+   [
+    "İyi ki beklemişim dediğin bir zamanı düşün.",
+    "Göründüğünden küçük çıkan bir kaygıyı düşün."
+   ],
+   [
+    "Bitince yeni bir şeye yer açan bir sonu düşün.",
+    "Henüz tam bırakamadığın bir şey var mı, düşün."
+   ]
+  ],
+  [
+   [
+    "Bugüne küçük bir adım yakışır. Sadece on dakika sürecek ne var?",
+    "Bugün tek bir şey seç, gerisini yarına bırak."
+   ],
+   [
+    "Bugün birine ya da kendine sesli olarak güzel bir söz söyle.",
+    "Bugün biri senden bir şey isterse, yanıt vermeden önce kendi gücüne bak."
+   ],
+   [
+    "Bugün bir soruya, yanıtlamadan önce biraz sessiz zaman tanı.",
+    "Düşüncelerin dönüp duruyorsa soruyu tek satırda yaz."
+   ],
+   [
+    "Geçen aydan beri şimdiden değişen şeyi ara.",
+    "Bugün her şeyi birden değil, küçük bir alışkanlığı değiştir."
+   ]
+  ],
+  [
+   [
+    "Bir hafta sonra neye başlamış olmak istediğine karar ver.",
+    "Hızlanmadan önce nereye varmak istediğine karar ver."
+   ],
+   [
+    "Kimi daha sık görmek istediğine karar ver.",
+    "Kendine ayıracağın bir şeye karar ver."
+   ],
+   [
+    "Biraz daha öğrenene kadar bir kararı açık bırak.",
+    "Başka bir bakış için kime sorabileceğine karar ver."
+   ],
+   [
+    "Önce neyi bitirmek istediğine karar ver.",
+    "Olmasa da olur dediğin bir şeye karar ver."
+   ]
+  ]
+ ]
 }

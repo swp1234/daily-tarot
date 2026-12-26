@@ -45,133 +45,155 @@
    "n": "Le Mat",
    "k": "Un nouveau départ",
    "u": "Vous pouvez faire le premier pas sans plan complet. Aujourd’hui, la légèreté aide.",
-   "d": "Regardez une fois en arrière si la hâte vous a fait oublier quelque chose. S’arrêter, c’est aussi se préparer."
+   "d": "Regardez une fois en arrière si la hâte vous a fait oublier quelque chose. S’arrêter, c’est aussi se préparer.",
+   "q": "Que commenceriez-vous si le résultat n’avait pas besoin d’être bon ?"
   },
   {
    "n": "Le Magicien",
    "k": "La force de commencer",
    "u": "Vous avez déjà en main ce qu’il faut. Commencez avec cela.",
-   "d": "Trop de choix peuvent vous disperser. N’en gardez qu’un."
+   "d": "Trop de choix peuvent vous disperser. N’en gardez qu’un.",
+   "q": "Qu’avez-vous déjà sans l’avoir encore utilisé ?"
   },
   {
    "n": "La Papesse",
    "k": "Intuition tranquille",
    "u": "Rien ne presse pour répondre. Certaines idées ne s’entendent que dans le calme.",
-   "d": "D’autres voix couvrent peut-être la vôtre. Prenez un peu de distance."
+   "d": "D’autres voix couvrent peut-être la vôtre. Prenez un peu de distance.",
+   "q": "Que savez-vous déjà sans l’avoir dit ?"
   },
   {
    "n": "L’Impératrice",
    "k": "Un soin généreux",
    "u": "Ce que vous avez cultivé grandit. Prendre soin de vous compte aussi.",
-   "d": "Avez-vous oublié votre part en vous occupant des autres ? Aujourd’hui, commencez par vous."
+   "d": "Avez-vous oublié votre part en vous occupant des autres ? Aujourd’hui, commencez par vous.",
+   "q": "Qu’est-ce qui grandit parce que vous en prenez soin ?"
   },
   {
    "n": "L’Empereur",
    "k": "Des règles solides",
    "u": "Des règles claires simplifient tout. Avancez aujourd’hui dans votre ordre à vous.",
-   "d": "Séparez l’essentiel du simple entêtement. Relâcher un peu ne casse rien."
+   "d": "Séparez l’essentiel du simple entêtement. Relâcher un peu ne casse rien.",
+   "q": "Quelle règle à vous rend la journée plus facile ?"
   },
   {
    "n": "Le Pape",
    "k": "Un conseil fiable",
    "u": "Une personne déjà passée par là peut vous aider. Savoir demander est un talent.",
-   "d": "La façon de tout le monde ne vous convient peut-être pas. La vôtre est valable aussi."
+   "d": "La façon de tout le monde ne vous convient peut-être pas. La vôtre est valable aussi.",
+   "q": "De qui aimeriez-vous entendre un conseil aujourd’hui ?"
   },
   {
    "n": "Les Amoureux",
    "k": "Le choix du cœur",
    "u": "Vous voyez mieux où va votre cœur. Un choix sincère facilite les choses.",
-   "d": "Vous voulez les deux et vous hésitez ? Demandez-vous d’abord ce que vous voulez protéger."
+   "d": "Vous voulez les deux et vous hésitez ? Demandez-vous d’abord ce que vous voulez protéger.",
+   "q": "Que voulez-vous protéger avec ce choix ?"
   },
   {
    "n": "Le Chariot",
    "k": "Aller de l’avant",
    "u": "La direction est là, alors allez-y. La vitesse vient peu à peu.",
-   "d": "À trop se presser, on rate le virage. Vérifiez d’abord la direction."
+   "d": "À trop se presser, on rate le virage. Vérifiez d’abord la direction.",
+   "q": "Où allez-vous cette semaine ?"
   },
   {
    "n": "La Force",
    "k": "Un courage doux",
    "u": "Inutile de pousser fort. Rester calme est le courage du jour.",
-   "d": "Un jour de fatigue, rien ne vous oblige à tenir bon. Le repos répare aussi."
+   "d": "Un jour de fatigue, rien ne vous oblige à tenir bon. Le repos répare aussi.",
+   "q": "Où la douceur marcherait-elle mieux que la force ?"
   },
   {
    "n": "L’Ermite",
    "k": "Du temps pour soi",
    "u": "Un pas en arrière montre davantage. Le temps passé avec soi rapproche la réponse.",
-   "d": "Si vous y pensez sans aide depuis trop longtemps, parlez-en à quelqu’un."
+   "d": "Si vous y pensez sans aide depuis trop longtemps, parlez-en à quelqu’un.",
+   "q": "Quand avez-vous été en tête à tête avec vous-même, sans téléphone ?"
   },
   {
    "n": "La Roue de Fortune",
    "k": "Le courant tourne",
    "u": "Les choses bougent. Posez la main sur ce que vous pouvez changer.",
-   "d": "Un jour de travers n’est qu’une partie de la roue. La suivante arrive."
+   "d": "Un jour de travers n’est qu’une partie de la roue. La suivante arrive.",
+   "q": "Que pouvez-vous changer aujourd’hui, et que ne pouvez-vous pas changer ?"
   },
   {
    "n": "La Justice",
    "k": "Un jugement juste",
    "u": "Séparez les faits des émotions et le chemin apparaît. Les choix justes durent.",
-   "d": "Vous n’entendez peut-être qu’un côté. Regardez aussi l’autre."
+   "d": "Vous n’entendez peut-être qu’un côté. Regardez aussi l’autre.",
+   "q": "Que dirait l’autre partie ?"
   },
   {
    "n": "Le Pendu",
    "k": "Un autre regard",
    "u": "Tout semble arrêté, mais votre regard change. Essayez d’y penser à l’envers.",
-   "d": "Si l’attente est longue, posez ce que vous pouvez poser."
+   "d": "Si l’attente est longue, posez ce que vous pouvez poser.",
+   "q": "À quoi cela ressemble-t-il vu à l’envers ?"
   },
   {
    "n": "La Mort",
    "k": "Fin et changement",
    "u": "Une fin ouvre le chapitre suivant. Ranger fait de la place au nouveau.",
-   "d": "Vous accrochez-vous à ce qui est déjà fini ? Vous pouvez lâcher petit à petit."
+   "d": "Vous accrochez-vous à ce qui est déjà fini ? Vous pouvez lâcher petit à petit.",
+   "q": "Qu’est-ce qui est déjà terminé ?"
   },
   {
    "n": "La Tempérance",
    "k": "Le bon équilibre",
    "u": "En mélangeant peu à peu, on trouve le bon point. Ne pas en faire trop est le talent du jour.",
-   "d": "Si vous penchez d’un côté, retirez une seule chose."
+   "d": "Si vous penchez d’un côté, retirez une seule chose.",
+   "q": "De quoi avez-vous trop en ce moment, et de quoi trop peu ?"
   },
   {
    "n": "Le Diable",
    "k": "Une tentation familière",
    "u": "Remarquez l’habitude vers laquelle votre main revient. Une fois vue, vous pouvez choisir.",
-   "d": "Vous vous libérez peu à peu de quelque chose. Continuez ainsi."
+   "d": "Vous vous libérez peu à peu de quelque chose. Continuez ainsi.",
+   "q": "Vers quoi votre main va-t-elle toujours sans réfléchir ?"
   },
   {
    "n": "La Tour",
    "k": "Une révélation soudaine",
    "u": "Ce n’est pas ce qui était prévu, mais cela vous montre quelque chose. Ce que vous rebâtirez sera plus solide.",
-   "d": "Vous repoussez un grand changement ? Commencez petit, la secousse sera moindre."
+   "d": "Vous repoussez un grand changement ? Commencez petit, la secousse sera moindre.",
+   "q": "Quelle surprise vous a été utile par la suite ?"
   },
   {
    "n": "L’Étoile",
    "k": "Un espoir calme",
    "u": "Une petite lumière indique le chemin. Dites votre souhait à voix haute.",
-   "d": "Si l’espoir a pâli, fixez-vous un tout petit objectif."
+   "d": "Si l’espoir a pâli, fixez-vous un tout petit objectif.",
+   "q": "Qu’espérez-vous ?"
   },
   {
    "n": "La Lune",
    "k": "Un esprit dans la brume",
    "u": "Vous n’avez pas à tout voir maintenant. Allez doucement jusqu’à ce que ce soit clair.",
-   "d": "La brume se lève. Mesurez la vraie taille de ce souci."
+   "d": "La brume se lève. Mesurez la vraie taille de ce souci.",
+   "q": "Que savez-vous avec certitude, et que supposez-vous seulement ?"
   },
   {
    "n": "Le Soleil",
    "k": "Une énergie lumineuse",
    "u": "Aujourd’hui, inutile de vous cacher. Réjouissez-vous pleinement des bonnes nouvelles.",
-   "d": "Derrière les nuages, le soleil est toujours là. Commencez par une petite joie."
+   "d": "Derrière les nuages, le soleil est toujours là. Commencez par une petite joie.",
+   "q": "Qu’est-ce qui vous a fait rire aux éclats la dernière fois ?"
   },
   {
    "n": "Le Jugement",
    "k": "Un nouvel appel",
    "u": "Ce que vous avez vécu se relie. Si vous voulez réessayer quelque chose, c’est le bon moment.",
-   "d": "Cessez de revenir aux anciennes erreurs. Gardez seulement ce que vous avez appris."
+   "d": "Cessez de revenir aux anciennes erreurs. Gardez seulement ce que vous avez appris.",
+   "q": "Qu’aimeriez-vous essayer encore une fois ?"
   },
   {
    "n": "Le Monde",
    "k": "Un tour complet",
    "u": "Vous avez bouclé la boucle. Fêtez ce que vous avez fini, puis choisissez la suite.",
-   "d": "Vous y êtes presque. Il ne manque qu’une pièce."
+   "d": "Vous y êtes presque. Il ne manque qu’une pièce.",
+   "q": "Qu’avez-vous terminé sans l’avoir encore fêté ?"
   }
  ],
  "all": {
@@ -215,5 +237,62 @@
   "theme": "Clair ou sombre",
   "lang": "Changer de langue",
   "home": "DopaBrain Accueil"
- }
+ },
+ "ask": "Une question pour aujourd’hui",
+ "places": [
+  [
+   [
+    "Pensez à quelque chose que vous avez commencé autrefois. Que vous apporte-t-il maintenant ?",
+    "Pensez à un début qui s’est arrêté. Que vous a-t-il appris ?"
+   ],
+   [
+    "Pensez à quelqu’un qui a pris soin de vous, ou dont vous avez pris soin.",
+    "Pensez à une fois où vous avez donné plus que vous n’aviez. Que vous manquait-il ?"
+   ],
+   [
+    "Pensez à une fois où vous avez bien fait d’attendre.",
+    "Pensez à une inquiétude qui s’est révélée plus petite que prévu."
+   ],
+   [
+    "Pensez à une fin qui a laissé la place à du nouveau.",
+    "Pensez à quelque chose que vous n’avez pas encore tout à fait lâché."
+   ]
+  ],
+  [
+   [
+    "Un petit pas convient à aujourd’hui. Qu’est-ce qui ne prendrait que dix minutes ?",
+    "Choisissez une seule chose aujourd’hui et laissez le reste pour demain."
+   ],
+   [
+    "Dites aujourd’hui une parole gentille à voix haute, à quelqu’un ou à vous-même.",
+    "Si on vous demande un service aujourd’hui, regardez ce qu’il vous reste d’énergie avant de répondre."
+   ],
+   [
+    "Donnez aujourd’hui un moment de calme à une question avant d’y répondre.",
+    "Si vos pensées tournent en rond, écrivez la question en une ligne."
+   ],
+   [
+    "Cherchez ce qui a déjà changé depuis le mois dernier.",
+    "Changez une petite habitude aujourd’hui plutôt que tout à la fois."
+   ]
+  ],
+  [
+   [
+    "Décidez de ce que vous aimeriez avoir commencé dans une semaine.",
+    "Avant d’accélérer, décidez où vous voulez arriver."
+   ],
+   [
+    "Décidez qui vous aimeriez voir plus souvent.",
+    "Décidez d’une chose que vous garderez pour vous."
+   ],
+   [
+    "Laissez une décision ouverte jusqu’à en savoir un peu plus.",
+    "Décidez à qui vous pourriez demander un autre avis."
+   ],
+   [
+    "Décidez de ce que vous aimeriez finir en premier.",
+    "Décidez d’une chose dont vous pouvez vous passer."
+   ]
+  ]
+ ]
 }

@@ -49,6 +49,8 @@ h1:focus { outline: none; }
 .dt-reading > div { min-width: 0; }
 .dt-reading .dt-spot { color: var(--t-accent-ink); font-weight: 700; }
 .dt-reading h2 { margin: 2px 0 4px; }
+.dt-place { margin-top: 8px; padding-inline-start: 12px; border-inline-start: 2px solid var(--t-accent-ink); }
+.dt-ask { margin: 16px 0 4px; color: var(--t-accent-ink); font-size: 16px; line-height: 1.4; }
 @keyframes rise { from { transform: translateY(12px); opacity: 0; } }
 .dt-box { margin: 20px 0 14px; padding: 18px 16px; border: var(--x-card-border); background: var(--t-surface); }
 .dt-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
